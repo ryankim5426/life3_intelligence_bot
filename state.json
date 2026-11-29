@@ -1,5 +1,13 @@
 {
  "seen": {
+  "news:acc19ec2bb3eb081": 1795985816,
+  "news:760d61f1577bab09": 1795985816,
+  "news:c87c52de741dcd7f": 1795985816,
+  "news:675edc00c70b2419": 1795985816,
+  "news:7130b8aa42058793": 1795985816,
+  "news:fb848bbba95a1347": 1795985816,
+  "news:a6aeba7e1d631638": 1795985816,
+  "news:57f2c79802a7277a": 1795985816,
   "news:e44fea72200e87a4": 1795955978,
   "news:c5f3d861f6a7517c": 1795955978,
   "news:3b43597f59e3de92": 1795955978,
@@ -2991,27 +2999,9 @@
   "news:334b389c129d833f": 1788852331,
   "news:835eb64bbfb29ccb": 1788852331,
   "news:aa4a76d2782f814e": 1788852331,
-  "news:3f3193d3fa10cb11": 1788850873,
-  "news:6023a0611f3c39a1": 1788850873,
-  "news:2cd85abe0099e24e": 1788850872,
-  "news:daa19dff255a8b9f": 1788848397,
-  "news:3713dfb482b52b2d": 1788848397,
-  "news:52dc52203cb485e4": 1788848397,
-  "news:b347700e09317c50": 1788844479,
-  "news:b47f94b2edaab09b": 1788844479,
-  "news:41ff9a52a8b7ff79": 1788844479
+  "news:3f3193d3fa10cb11": 1788850873
  },
  "stories": {
-  "교보생명 교보교육재단, 소년보호교육 공로 대통령 표창 수상": 1795707625,
-  "한화생명금융서비스, KCPI 우수기업 선정… GA 부문 소비자보호 최고 지수": 1795707625,
-  "[MD포커스] 몸집 키운 교보생명, 순익은 반토막…신창재 ‘지주사 전환’ 가시밭길": 1795707625,
-  "선두 질주하는 신한은행, 삼성생명 상대 설욕과 시즌 5연승 도전": 1795707625,
-  "[26일 보험주 마감시황] 삼성생명 급락 딛고 반등·현대해상 3거래일 연속↑…인카 3.66% '뚝'": 1795707625,
-  "삼성생명 고윤상 삼성화재 조번형 황상민 부사장으로 승진, \"업무 전문성과 리더십 검증된 인물\"": 1795707625,
-  "삼성생명·화재·카드 임원 인사 단행...보험 해외사업·카드 수익원 확대 초점": 1795707625,
-  "[보험업계 동향] 삼성생명ㆍ삼성화재ㆍDB손해보험ㆍDB생명(11.26)": 1795707625,
-  "삼성생명 임원 승진 9명서 6명으로…부사장엔 '자산운용통' 고윤상": 1795707625,
-  "[프로필] 삼성생명 고윤상 부사장…재무심사·자산운용 거친 투자통": 1795707625,
   "삼성생명, 해외시장 공략 잰걸음…자본확충 등 실탄 마련": 1795737944,
   "[인사] 삼성생명·화재·카드 정기 임원인사": 1795737944,
   "삼성생명, AI 전환 이끌 경영진 확대…정기 임원인사 6명 승진": 1795737944,
@@ -3087,7 +3077,11 @@
   "[보험·카드] 한화손해보험, 소아환자·보호자 지원 병원학교 확대…신한카드, 백두대간 자생식물 10종 종자 약 1만개 보존…교보생명, 표준협회 지속가능성지수 생명보험 부문 17년 연속 1위": 1795955978,
   "[AI상보] '5명 두 자릿수 득점' BNK, 삼성생명 꺾고 3위 도약": 1795955978,
   "[현장인터뷰] 부산 BNK에 완패. 삼성생명 하상윤 감독의 진단 \"밀려 다녔다. 리바운드 단속 못했다. 이해란과 모모나 의존도, 정리가 필요하다\"": 1795955978,
-  "[현장분석] 박혜진 최이샘 결장, 리카 부진. 뉴 에이스 바네사 20득점 폭발! BNK 호화라인업 과시. 공동선두 삼성생명 84-72 완파. 단독 3위 등극": 1795955978
+  "[현장분석] 박혜진 최이샘 결장, 리카 부진. 뉴 에이스 바네사 20득점 폭발! BNK 호화라인업 과시. 공동선두 삼성생명 84-72 완파. 단독 3위 등극": 1795955978,
+  "한화생명에 패한 ‘세인트’ 강성인 “제우스 막아야 했는데…” [쿠키인터뷰]": 1795985816,
+  "딜라이트 보내고 커리어 받았다...한화생명 2027 완성": 1795985816,
+  "단독 선두 좌절, 삼성생명 하상윤 감독이 짚은 패인": 1795985816,
+  "BNK, 삼성생명 잡고 3위 등극…바네사 20점": 1795985816
  },
  "news_queue": [
   {
@@ -3189,6 +3183,46 @@
    "date": "Sun, 29 Nov 2026",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOXNXZDRNS1pRNHphdDEteDh3OUl5SGU2VVRycER1ZjVlTDFFRmZ4SGlHQVRuU0RDbmp0U3EwQy1XdmVlTU1iOXY2bjg4MFRaZFNVdlp4UzdsbURvbV9iYk92NUV1Y2RKN0ZOY2JVYXZnaGJkLVRGLWhGYy1CNmtWcXB2MVpXdw?oc=5",
    "sort_key": "Sun, 29 Nov 2026 10:59:00 GMT"
+  },
+  {
+   "id": "news:7130b8aa42058793",
+   "kind": "news",
+   "company": "한화생명",
+   "title": "한화생명에 패한 ‘세인트’ 강성인 “제우스 막아야 했는데…” [쿠키인터뷰]",
+   "source": "쿠키뉴스",
+   "date": "Sat, 28 Nov 2026",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mcExzRm1YOGVPNzBXVVkwMGdMTS0ya3dmSmhNVzQxQ3hTOHF0RmtpSWFWMTA2Ri1oc2EyZEY4czh6YlZlQUhYdXdSeW5nam53WEhWa0V6b0dtUVg5UlhyV1piNA?oc=5",
+   "sort_key": "Sat, 28 Nov 2026 22:38:22 GMT"
+  },
+  {
+   "id": "news:fb848bbba95a1347",
+   "kind": "news",
+   "company": "한화생명",
+   "title": "딜라이트 보내고 커리어 받았다...한화생명 2027 완성",
+   "source": "게임와이",
+   "date": "Sun, 29 Nov 2026",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QQ1hOVGZVaVNQRFVwNnUwY3EzZDZ0Uk5nRmMyRVlVYkxHTFBKTEdGVGFDcUVNcmZwXzI5clhhSTM4Z1VUX3pYRVJ5WEU4Y2lLcnlQc3ZPU2lXdVYtcVYxNEJnN2NKZ9IBakFVX3lxTE5mVnBEQjBBVkRzRG5ERmIwRFY3b3R2dU1IbFgwYmJTZFgzWVk5UVQ5Ml83ZGM4R3pNc0NQQnJHM1dIb2hnMFJBRFlWVTY5WTNaYW5IY29nQlVzbG0ycjY3bU9qdWZ6amUxcUE?oc=5",
+   "sort_key": "Sun, 29 Nov 2026 12:54:57 GMT"
+  },
+  {
+   "id": "news:a6aeba7e1d631638",
+   "kind": "news",
+   "company": "삼성생명",
+   "title": "단독 선두 좌절, 삼성생명 하상윤 감독이 짚은 패인",
+   "source": "바스켓코리아",
+   "date": "Sun, 29 Nov 2026",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE10LWlOOUREX1JBb053dWF4WlB5UVdreldRb0N5cllWLWVld0xILUZQRWRsUndrYURveFI1QzU2YWh2LXc1bWY2UnhyVFpIY1REN1BsZk5fSHVkQWZwLVhHQ0piSmxVdnpxN0lnS19MQW43UQ?oc=5",
+   "sort_key": "Sun, 29 Nov 2026 13:35:57 GMT"
+  },
+  {
+   "id": "news:57f2c79802a7277a",
+   "kind": "news",
+   "company": "삼성생명",
+   "title": "BNK, 삼성생명 잡고 3위 등극…바네사 20점",
+   "source": "연합뉴스TV",
+   "date": "Sun, 29 Nov 2026",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92ekFyUEhISjhCQkpjWTQ2NTJDaXd1TWxudDBQSFY2SlZVdEZiNHhfV04zVUJsQTAxdmFXaVRUTWdaR3FTUkJMbFlSZGUyX01uVUd5R0Vyc1hqN1NBWXdNUVB3VXJzT0E?oc=5",
+   "sort_key": "Sun, 29 Nov 2026 20:38:00 GMT"
   }
  ],
  "initialized": true,
