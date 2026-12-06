@@ -1,5 +1,10 @@
 {
  "seen": {
+  "news:16a6a7fea8269506": 1796543474,
+  "news:4a584d79cd4727e3": 1796543474,
+  "news:725d12a8625f9714": 1796543474,
+  "news:0bf41c9173830d30": 1796543474,
+  "news:7cbaf36c3f3d1394": 1796543473,
   "news:32107d5ff12b4bab": 1796516179,
   "news:b2b17deca9ad1cc1": 1796516179,
   "news:72618a79b38554ac": 1796516179,
@@ -2994,12 +2999,7 @@
   "news:fdbc875f2d34c7c7": 1789352441,
   "news:722b76ab0646df9c": 1789351166,
   "news:6eac88104c90e1b6": 1789351166,
-  "news:a98137ae4854cfc7": 1789350143,
-  "news:672c334d9a3e0a7d": 1789350143,
-  "news:f2a0f248cbb127ce": 1789349027,
-  "news:b2307eaed213006d": 1789349027,
-  "news:c7e98fd7b9556e08": 1789347704,
-  "news:ec4305829b06e3b2": 1789347704
+  "news:a98137ae4854cfc7": 1789350143
  },
  "stories": {
   "[보험맞수] \"내수 1위론 한계\"…삼성생명·화재, 조단위 '해외영토' 개척": 1796321189,
@@ -3087,9 +3087,54 @@
   "사진=교보생명": 1796494287,
   "[카드] 교보생명, 우수고객 초청 문화공연…고객 접점 확대": 1796516179,
   "국내 보험사 해외법인 10년새 28→40곳…한화생명 3배 확대, DB손보 美 확장": 1796516179,
-  "[BK 프리뷰] ‘상위권 싸움’ 신한은행-삼성생명, 놓칠 수 없는 한판 대결": 1796516179
+  "[BK 프리뷰] ‘상위권 싸움’ 신한은행-삼성생명, 놓칠 수 없는 한판 대결": 1796516179,
+  "[핀포인트] [한화생명] 월 8만원 3년 버티기…돌봄청년 97% '완주'": 1796543474,
+  "한화생명 퇴직연금 저위험 상품 수익률 선두": 1796543474,
+  "저PBR 명단 오른 한화생명·흥국화재…": 1796543474,
+  "한화생명도 50.1% 턱걸이…내년 기본자본 K-ICS 규제 앞두고 보험사 ‘자본의 질’ 시험대": 1796543474
  },
- "news_queue": [],
+ "news_queue": [
+  {
+   "id": "news:16a6a7fea8269506",
+   "kind": "news",
+   "company": "한화생명",
+   "title": "[핀포인트] [한화생명] 월 8만원 3년 버티기…돌봄청년 97% '완주'",
+   "source": "DealSite경제TV",
+   "date": "Fri, 04 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoNHl6Z0ZMT0hwdGlTdUJBdjBmWTM0M0VtaDk1dVFteWQ0VDFHdWpya1htZTV2NGx0M0M5RzRKd1F6aDRBMzBZak56Tm9kSC1XdEZkLThn?oc=5",
+   "sort_key": "Fri, 04 Dec 2026 22:00:00 GMT"
+  },
+  {
+   "id": "news:4a584d79cd4727e3",
+   "kind": "news",
+   "company": "한화생명",
+   "title": "한화생명 퇴직연금 저위험 상품 수익률 선두",
+   "source": "스페셜경제",
+   "date": "Sat, 05 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tSk90S0xub0p0emxHd2lvYzJHZDNfOUlIeFB2aVY4dFN6Y3FTY0hyTm1fUzdwbWc2WUMzQ05GMlNNanItOW5LMEZIck16YnlEcXZBTnFKeU50aFN1Mi0wZTVyVnB4QnBpT2lFeQ?oc=5",
+   "sort_key": "Sat, 05 Dec 2026 07:23:20 GMT"
+  },
+  {
+   "id": "news:725d12a8625f9714",
+   "kind": "news",
+   "company": "한화생명",
+   "title": "저PBR 명단 오른 한화생명·흥국화재…",
+   "source": "이투데이",
+   "date": "Sat, 05 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vN093Z3FxY0VuYmhlLTFqSUxJTzdfVmtJUGhXZUExNEhBX1BqZUdEc3FuTVBCQkhwUWFKcTRUQ3NXRHZwalNVMDJKZUgzZGxDWjRuNnpneEhrbXEwTWVHdjhBdHFEWWVy?oc=5",
+   "sort_key": "Sat, 05 Dec 2026 17:51:54 GMT"
+  },
+  {
+   "id": "news:0bf41c9173830d30",
+   "kind": "news",
+   "company": "한화생명",
+   "title": "한화생명도 50.1% 턱걸이…내년 기본자본 K-ICS 규제 앞두고 보험사 ‘자본의 질’ 시험대",
+   "source": "스포츠서울",
+   "date": "Sun, 06 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HdmYxNE5ENjdHMzU0Zm51WXZOUWsxU3FSVlpPcVI1Z3FBeUdFQ3ExOG5jRjJnU3A2SHNvc2FyMkhPSjNZMkZmMFBQWWVZQUh2SG90QnV2SlI?oc=5",
+   "sort_key": "Sun, 06 Dec 2026 06:20:10 GMT"
+  }
+ ],
  "initialized": true,
  "last_digest": "2026-12-06"
 }
