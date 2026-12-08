@@ -1,5 +1,17 @@
 {
  "seen": {
+  "news:ae2f1d4c71053784": 1796745552,
+  "news:dd0fbc0ce4f86bdf": 1796745552,
+  "news:12120163e4d96f1b": 1796745552,
+  "news:dc841a1dccc16b48": 1796745552,
+  "news:114712c4eab6dc6a": 1796745552,
+  "news:089feceb7e393346": 1796745552,
+  "news:5e59ca8809055478": 1796745552,
+  "news:d8b81f05ffca85d2": 1796745552,
+  "news:923b11f15312b996": 1796745552,
+  "news:d1124b92556718a2": 1796745551,
+  "news:8841ee6b51027ff6": 1796745551,
+  "news:e97370923bc48c66": 1796745551,
   "news:a15d78a702e47034": 1796704796,
   "news:4f79c52d66ceff53": 1796704796,
   "news:76031e1e45ec4f3a": 1796704796,
@@ -2987,24 +2999,9 @@
   "news:4bde5c946590a4c1": 1789482828,
   "news:e737108a74631a46": 1789481785,
   "news:3d3647411e76a4d8": 1789478209,
-  "news:bb8f209ac5f05caa": 1789473009,
-  "news:46c2e20f57e0bdd2": 1789473009,
-  "news:0ac7e950f4b648cd": 1789472143,
-  "news:08147a089008e297": 1789472143,
-  "news:172c7de924ee6780": 1789472143,
-  "news:0ba27b213743f706": 1789471162,
-  "news:da3ef7241653cf0e": 1789469966,
-  "news:47f9b6eaada63a56": 1789469966,
-  "news:d7df42cd504283fe": 1789469011,
-  "news:686d4db09ff4e3d9": 1789469011,
-  "news:7598747025d66c89": 1789469010,
-  "news:ff99f9d66489f3ec": 1789469010,
-  "news:ac8c919ec7683465": 1789469010
+  "news:bb8f209ac5f05caa": 1789473009
  },
  "stories": {
-  "지난달 26일 서울 종로구 교보생명 광화문 본사 대산홀에서 열린 우수고객 초청 예술문화 프로그램 '살롱 드 교보'에서 연주자들이 '광화문에서 만나는 비엔나의 겨울'을 주제로 공연을 펼치고 있다.(사진=교보생명)": 1796462058,
-  "안정성 추구하며 수익률 높였다...한화생명, 저위험 상품 97개 중 1위": 1796462058,
-  "26일 서울 영등포구 63빌딩에서 이한샘 한화생명 기획실장(맨 왼쪽)과 이민혁 대한암협회장(맨 오른쪽), '위케어리셋' 3기 대표 청년들이 기념촬영을 하고 있다.(사진=한화생명)": 1796462058,
   "한화생명, 이익체력 '껑충'···상반기 순익 2배 커졌다": 1796494287,
   "사진=교보생명": 1796494287,
   "[카드] 교보생명, 우수고객 초청 문화공연…고객 접점 확대": 1796516179,
@@ -3082,9 +3079,109 @@
   "한화생명, 보험설계사 상담·고객관리 지원에 AI 도입": 1796704796,
   "한화생명, 설계사에 'AI 비서'…약관·보험금 지급 조건 24시간 조회": 1796704796,
   "삼성전자 주가 20% 급등락 가정한 삼성생명 자본비율 공시한다": 1796704796,
-  "“약관 뒤지던 시대 끝, 밤낮없이 묻고 바로 답한다”… 한화생명, ‘FP AI 비서’ 출격": 1796704796
+  "“약관 뒤지던 시대 끝, 밤낮없이 묻고 바로 답한다”… 한화생명, ‘FP AI 비서’ 출격": 1796704796,
+  "[삼성전자 소각의 셈법]㊦ 1월 이사회만 보는 삼성생명…보통주 소각되면 또 '조 단위' 블록딜": 1796745552,
+  "한화생명, ‘설계사 AI비서’ 오픈…24시간 상담 지원": 1796745552,
+  "삼성화재, 삼성생명 출신 송상진 영업 수장으로 영입": 1796745552,
+  "[보험 NOW] 동양생명·한화생명·교보라이프플래닛생명·현대해상": 1796745552,
+  "삼성에스알에이자산운용, 계열사 삼성생명보험과 1000억원 규모 수익증권 거래": 1796745552,
+  "[더밸류 브리핑] 오늘의 생명보험사 소식...한화생명· 동양생명": 1796745552,
+  "선두 달리는 신한은행의 숙제…삼성생명전 열세 벗어날까": 1796745552,
+  "[보험家소식] 한화생명·현대해상·삼성화재 등": 1796745552,
+  "대구광역시의사회, 교보생명·대한적십자사와 도시락 나눔 행사": 1796745552
  },
- "news_queue": [],
+ "news_queue": [
+  {
+   "id": "news:ae2f1d4c71053784",
+   "kind": "news",
+   "company": "삼성생명",
+   "title": "[삼성전자 소각의 셈법]㊦ 1월 이사회만 보는 삼성생명…보통주 소각되면 또 '조 단위' 블록딜",
+   "source": "블로터",
+   "date": "Tue, 08 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45LUo3TXliVk5ET3E3Qlh6ZWxmWkg3cEt0Qjk3bmFkSjdiZWZWOWJjYlNmLWNNQ3VPSGN5aWNidkE4b05DNzh3cDNfZ2JoZ3RkaFlrVUVnb2FkZERoZDhuejdfcnFSbU000gFsQVVfeXFMT3NUcVZaWUQtYjh6bjBSb2Rta1ZMSU42dXdKVGNFdXBDYWJrS21yMERoWUpOb0h5N01xOVlic25adWZvakdncDVnbU93c3RGUTdPZEt0VWlDS0RleTZFY1ZTSlU0c3M5ZTBQLXpZ?oc=5",
+   "sort_key": "Tue, 08 Dec 2026 05:03:34 GMT"
+  },
+  {
+   "id": "news:dd0fbc0ce4f86bdf",
+   "kind": "news",
+   "company": "한화생명",
+   "title": "한화생명, ‘설계사 AI비서’ 오픈…24시간 상담 지원",
+   "source": "글로벌이코노믹",
+   "date": "Tue, 08 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcmlKQzkxV1BreUhKUVBLMmdQcW5DTEJrMDZiSFIxOEIwSUJUcTUtdFJkUXpMTVotdkEtdVoyNWJKeC1hbFU1aDV3Q3gtMXNVOFNJYktEdTFCYzRiMGQ3bS0zZjNnUy1sZTFTQzZ2aUtSX09zRXBVSVBMdmVqMzh2QW9hOA?oc=5",
+   "sort_key": "Tue, 08 Dec 2026 06:06:01 GMT"
+  },
+  {
+   "id": "news:12120163e4d96f1b",
+   "kind": "news",
+   "company": "삼성생명",
+   "title": "삼성화재, 삼성생명 출신 송상진 영업 수장으로 영입",
+   "source": "PRESS9",
+   "date": "Tue, 08 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1d204T0dtRjhiem10WENsRkRIOXROTThCU2QxaEFnak9Qb1pEc0NWcDlzcWhadERiYWl2OEVlbnFEb3FXbHJTT1djMm9ySjN5bUdFLXFqekNJSHZieWtKTEFMcjRXUQ?oc=5",
+   "sort_key": "Tue, 08 Dec 2026 06:55:39 GMT"
+  },
+  {
+   "id": "news:dc841a1dccc16b48",
+   "kind": "news",
+   "company": "한화생명",
+   "title": "[보험 NOW] 동양생명·한화생명·교보라이프플래닛생명·현대해상",
+   "source": "위키리크스한국",
+   "date": "Tue, 08 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpcDNXR3pNd0tnUl9Lc05HY3dyMDJUb0NEMV9KSF9VWVNIYkgteko4TDcxNWRYZnpmeklvQ0tmQ0lhb1J2bkNKV2VZSHVXTW5XWG1VS016aGk0dlp6enRYZnZ0SFR1b2tYc05ieE9Lblo?oc=5",
+   "sort_key": "Tue, 08 Dec 2026 07:11:50 GMT"
+  },
+  {
+   "id": "news:114712c4eab6dc6a",
+   "kind": "news",
+   "company": "삼성생명",
+   "title": "삼성에스알에이자산운용, 계열사 삼성생명보험과 1000억원 규모 수익증권 거래",
+   "source": "디지털투데이",
+   "date": "Tue, 08 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBIUmJGMlFMS194U0V5RW05Y2RYMnBLanNiakpxOEZiSVVkbHprTjJvLVNuWWtaazRRekVNVDREdzcxQTFKWFJqa2JhMXNLZUJIRjAzOTl0Z1ZQcnlsdy0wMG9ZVllqRDNCSU9NNlZoSXNqcWJ0Xy1JSlljSQ?oc=5",
+   "sort_key": "Tue, 08 Dec 2026 07:20:02 GMT"
+  },
+  {
+   "id": "news:089feceb7e393346",
+   "kind": "news",
+   "company": "한화생명",
+   "title": "[더밸류 브리핑] 오늘의 생명보험사 소식...한화생명· 동양생명",
+   "source": "더밸류뉴스",
+   "date": "Tue, 08 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1iTEtnX3JVR19rQWFaWUw2b3VUMjh5cmo1d3pPWmUzYXB0amZ3OWFvb1FLV0JrT1NlWHBOVVlLV1lmWTZXY2VwMG5HRG8tc3VWcjRVUw?oc=5",
+   "sort_key": "Tue, 08 Dec 2026 07:43:47 GMT"
+  },
+  {
+   "id": "news:5e59ca8809055478",
+   "kind": "news",
+   "company": "삼성생명",
+   "title": "선두 달리는 신한은행의 숙제…삼성생명전 열세 벗어날까",
+   "source": "경인일보",
+   "date": "Tue, 08 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWUDhuZzM4bWJCdHY3cGM2UEJwQ3MyelpwTkNFQTdBVWxGN1dwY1B3MTV4MFNOaGJNZkxwUlFQVVU5RjdudG1fVEtUSjdXY19INVE?oc=5",
+   "sort_key": "Tue, 08 Dec 2026 07:44:40 GMT"
+  },
+  {
+   "id": "news:d8b81f05ffca85d2",
+   "kind": "news",
+   "company": "한화생명",
+   "title": "[보험家소식] 한화생명·현대해상·삼성화재 등",
+   "source": "이지경제",
+   "date": "Tue, 08 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10cVZHUlAwNTloclZSWlFHbUJ6aXRuVmJzQ2RoVl9rcFlHRWhhWWpIbzJsNVVlNGZlOEV2eTljZ2lHMUdZZm5jRWdnQTY2ejZWMmg0cU5oQTVKTEhkWXV6eUtfbW1RWE9ucGl2ak1n?oc=5",
+   "sort_key": "Tue, 08 Dec 2026 08:03:41 GMT"
+  },
+  {
+   "id": "news:923b11f15312b996",
+   "kind": "news",
+   "company": "교보생명",
+   "title": "대구광역시의사회, 교보생명·대한적십자사와 도시락 나눔 행사",
+   "source": "MEDI:GATE NEWS",
+   "date": "Tue, 08 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXUHpCZ2wwN0NqMkZpSW04SWxwVDFOTEswcVVlQUlpUk9UUGlXVk82MmNLWDE0RjI0NkRlTnhSWTYzYWN0TmJfME9fQXMzTlA5ZG9JS3FLWQ?oc=5",
+   "sort_key": "Tue, 08 Dec 2026 10:33:00 GMT"
+  }
+ ],
  "initialized": true,
  "last_digest": "2026-12-08"
 }
