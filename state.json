@@ -1,5 +1,9 @@
 {
  "seen": {
+  "news:27f701a4e30a61ad": 1797460873,
+  "news:9f4e10c5385e6214": 1797460873,
+  "news:77d4775698a2bf42": 1797460873,
+  "news:b1520570e9e17855": 1797460873,
   "news:58fcbfa7cdb594b3": 1797434165,
   "news:4a02e3586a1e0447": 1797434165,
   "news:97103ffbcb5e7266": 1797434165,
@@ -2995,11 +2999,7 @@
   "news:23ce0210214541b4": 1789975559,
   "news:dfe8086faee8a981": 1789973337,
   "news:9b8ca61d6692e630": 1789971694,
-  "news:a33715688a0ab685": 1789971694,
-  "news:d08fe6352dbb047c": 1789969848,
-  "news:9ce4de98a50e2427": 1789969848,
-  "news:8a04d4f86ea609d2": 1789969848,
-  "news:6373771886522d75": 1789967704
+  "news:a33715688a0ab685": 1789971694
  },
  "stories": {
   "교보생명 대산문화재단, 제34회 대산문학상 시상식": 1797205267,
@@ -3100,7 +3100,9 @@
   "삼성생명, 2026 사업연도 결산 배당기준일 '정기주주총회 이후'로 지정": 1797434165,
   "63빌딩 퐁피두센터가 아이들의 아틀리에로…한화생명, 지역 아동에 예술 크리스마스 선물": 1797434165,
   "[AS 매치레이더] 진안 트리플더블의 위력…삼성생명, 하나은행 돌풍 잠재울까": 1797434165,
-  "[사진] 최고의 1분 주인공 한화생명, 환하게 웃고 있는 ‘제카’-‘구마유시’": 1797434165
+  "[사진] 최고의 1분 주인공 한화생명, 환하게 웃고 있는 ‘제카’-‘구마유시’": 1797434165,
+  "교보생명, 체육꿈나무 14명에 장학금 지원… 내일의 국가대표 꿈 키운다": 1797460873,
+  "교보생명, 6년간 체육꿈나무 84명 선발…올해 14명 추가": 1797460873
  },
  "news_queue": [
   {
@@ -3322,6 +3324,26 @@
    "date": "Wed, 16 Dec 2026",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NYXg5bkM0YmlWSnZoalN4YWhTWVg4dVlzLUcwRWxfbndLYzBqRXJaMlR4bFBJWExEazFVU2lYR1gtQ1FBMUNYT1U0TF9jUU5kRlJoRw?oc=5",
    "sort_key": "Wed, 16 Dec 2026 15:04:00 GMT"
+  },
+  {
+   "id": "news:77d4775698a2bf42",
+   "kind": "news",
+   "company": "교보생명",
+   "title": "교보생명, 체육꿈나무 14명에 장학금 지원… 내일의 국가대표 꿈 키운다",
+   "source": "한국보험신문",
+   "date": "Wed, 16 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XUkdma0prVmI3Y1JTZlY0THVIRjV6WXh5ckl5VXNIeXJCTVlta2xHMWRSdGNCdjRhSlpxbE5Ea0xidlFlaURVS3o0V09FR1RwT0d1eE03VHJabjFsUmNDQVlWYVVzRV9uMFhR0gFvQVVfeXFMT1ZTTlpXamY1MVc1SzZpMWdJeF9iNEhjTGtoTTdyTFF6UklxWm90WTFMQ1lSWTVIeXNLNi1uTWxuLVNoVFNsZmJlRHdSV1FkR1NrNUxMdmUxRkNuRVpKNUc5NWpkbFEteFl0ZWxnb2w4?oc=5",
+   "sort_key": "Wed, 16 Dec 2026 01:56:40 GMT"
+  },
+  {
+   "id": "news:b1520570e9e17855",
+   "kind": "news",
+   "company": "교보생명",
+   "title": "교보생명, 6년간 체육꿈나무 84명 선발…올해 14명 추가",
+   "source": "뉴스케이프",
+   "date": "Wed, 16 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GVlA0TGJDenRFdHhzblA3MTRJUklRM213dC1kTGo2Tk4xSV9OSU15NVh0NzcwcTdMX0NwVmFBenBPWUNCOVMyR05QR2d5elVkQWRvT2R3Q2MyNE9oWC1RQ3JDSWZZd1BsTnl1OWNR0gFwQVVfeXFMT3pOMl95VWhycHN1S01GaS0tcWdBaGtyRTNQd1drZXc4c0RmeUtiNDVId0xnNTVXcGl6QjRyMlpsSkcwSW5nM2lPdmJnUk5GUjgycm5QUWU0a3ZWWDZTS3l1NzNienpXTUVEa2Z5U3dXZw?oc=5",
+   "sort_key": "Wed, 16 Dec 2026 06:24:06 GMT"
   }
  ],
  "initialized": true,
