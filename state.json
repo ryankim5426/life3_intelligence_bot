@@ -1,5 +1,9 @@
 {
  "seen": {
+  "news:4f9f7aecc63e00a5": 1797539414,
+  "news:41ef834656963cc8": 1797539413,
+  "news:364c1c789c175d03": 1797539413,
+  "news:fbd595392ced186c": 1797539413,
   "news:7d741de4739db1be": 1797523211,
   "news:78e04ef59003b9ca": 1797523211,
   "news:d1f055418a3bb6ab": 1797523211,
@@ -2995,11 +2999,7 @@
   "news:fa447b77e741142e": 1790140436,
   "news:43f1d68288ea10b3": 1790140436,
   "news:0b0c71c60403d6d6": 1790140436,
-  "news:7a7a7cd4f0f75194": 1790139035,
-  "news:5c0c4f6a221671a4": 1790139035,
-  "news:8c9f8236150f53dd": 1790139035,
-  "news:96d843db37e26baf": 1790139035,
-  "news:47398e409c9d9ab3": 1790138027
+  "news:7a7a7cd4f0f75194": 1790139035
  },
  "stories": {
   "교보생명 장남 신중하 상무 그룹 AX 전면에...경영 보폭 넓힌다": 1797323775,
@@ -3123,7 +3123,8 @@
   "삼성생명·화재 연금상품, 모니모서 한눈에": 1797523211,
   "한화생명, 건강보험 상품설명서에 암 분류 그림 추가": 1797523211,
   "한화생명, 고객패널 의견 반영해 암 분류 안내 개선": 1797523211,
-  "코스피 2.26% 상승 5,153…SK하이닉스 5.8%·삼성생명 7.5% 상승": 1797523211
+  "코스피 2.26% 상승 5,153…SK하이닉스 5.8%·삼성생명 7.5% 상승": 1797523211,
+  "아이 40명과 봉사자 40명, 미술관서 짝 이뤘다…한화생명·월드비전 오렌지 산타": 1797539414
  },
  "news_queue": [
   {
@@ -3405,6 +3406,16 @@
    "date": "Thu, 17 Dec 2026",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lalAwQkhpZ2lON1VsaUktNDRpZ1hRMlA5Qk1PMWJFYi1NMVB5TG5zSU9EclY3NUZBWGZkQklQUk1fNXktaXJMbUI5U2tjblZNY3Q0RTJrbEozQnRLcUNUdnBGSkhHekow?oc=5",
    "sort_key": "Thu, 17 Dec 2026 15:25:00 GMT"
+  },
+  {
+   "id": "news:4f9f7aecc63e00a5",
+   "kind": "news",
+   "company": "한화생명",
+   "title": "아이 40명과 봉사자 40명, 미술관서 짝 이뤘다…한화생명·월드비전 오렌지 산타",
+   "source": "뉴스탭",
+   "date": "Thu, 17 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pcXBRTVhodGR2UmF1U28yQlpWSlZlTVlkSDFKdS1OS05pRHIzUVIwTkY1c0xKUmFia21GbG1yTWNnNlVfS1pGc2gtQVdhZjlrTUtscVJRekRGRWc2dF9ydFpjREpaUzNqcEF0Vw?oc=5",
+   "sort_key": "Thu, 17 Dec 2026 05:11:07 GMT"
   }
  ],
  "initialized": true,
