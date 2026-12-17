@@ -1,5 +1,17 @@
 {
  "seen": {
+  "news:7f373a7a13552eb0": 1797551462,
+  "news:1e9505f8bc3e5d17": 1797551462,
+  "news:74f00302b67ec852": 1797551462,
+  "news:e68fc7f0b841d4ec": 1797551462,
+  "news:2f8aeaabb83e5710": 1797551462,
+  "news:bf9a02128cec5819": 1797551462,
+  "news:b03c74404dd6f6a4": 1797551462,
+  "news:d2dc45542e7f27a2": 1797551462,
+  "news:6ef31fd15b1924a1": 1797551462,
+  "news:588306f93db9cee7": 1797551462,
+  "news:76e2bbb0347b4a1c": 1797551462,
+  "news:fc8cd00177dda1a6": 1797551458,
   "news:4f9f7aecc63e00a5": 1797539414,
   "news:41ef834656963cc8": 1797539413,
   "news:364c1c789c175d03": 1797539413,
@@ -2987,19 +2999,7 @@
   "news:74fc0a38cd622ce8": 1790169934,
   "news:bab25e24ed25926a": 1790154916,
   "news:f4a4bee0740fcf7d": 1790154916,
-  "news:7973c33136e35739": 1790149864,
-  "news:0e3f44c8503e2e37": 1790149864,
-  "news:443442f55fcba328": 1790147759,
-  "news:ff86590d0ba0f9d3": 1790147759,
-  "news:f5abfab26b75bcdd": 1790147759,
-  "news:9750ec3c31743a4c": 1790144993,
-  "news:06c29a234c999169": 1790143527,
-  "news:189f0e02cb09d096": 1790141542,
-  "news:20082c24af92001e": 1790141542,
-  "news:fa447b77e741142e": 1790140436,
-  "news:43f1d68288ea10b3": 1790140436,
-  "news:0b0c71c60403d6d6": 1790140436,
-  "news:7a7a7cd4f0f75194": 1790139035
+  "news:7973c33136e35739": 1790149864
  },
  "stories": {
   "교보생명 장남 신중하 상무 그룹 AX 전면에...경영 보폭 넓힌다": 1797323775,
@@ -3124,300 +3124,20 @@
   "한화생명, 건강보험 상품설명서에 암 분류 그림 추가": 1797523211,
   "한화생명, 고객패널 의견 반영해 암 분류 안내 개선": 1797523211,
   "코스피 2.26% 상승 5,153…SK하이닉스 5.8%·삼성생명 7.5% 상승": 1797523211,
-  "아이 40명과 봉사자 40명, 미술관서 짝 이뤘다…한화생명·월드비전 오렌지 산타": 1797539414
+  "아이 40명과 봉사자 40명, 미술관서 짝 이뤘다…한화생명·월드비전 오렌지 산타": 1797539414,
+  "교보생명, 관계사와 AI 역량 공유⋯그": 1797551462,
+  "‘삼전 효과’ 삼성생명 순익 4조 돌파...보험사 7곳 중 6곳 실적 훈풍, 미래에셋생명 홀로 역성장": 1797551462,
+  "[11월 생보사 GA M/S] 한화피플라이프…한화생명 72.1% 압도적 독주, 메트라이프 8계단 급등 2위 도약": 1797551462,
+  "[11월 생보사 GA M/S] 한화라이프랩…메트라이프생명 42.5% 독주 유지, KB·삼성생명 상위권 도약": 1797551462,
+  "[11월 생보사 GA M/S] 한화생명금융서비스…KB라이프 23.3% 나홀로 20%대 선두 유지, 메트라이프·IBK연금보험 뒤이어": 1797551462,
+  "지주사 전환 추진 교보생명, 전무 승진은 준법·인사만": 1797551462,
+  "한화생명, 내년 이름값 472억 낸다…올해보다 74억↑": 1797551462,
+  "교보생명 부실 메우고 또 M&A, 신창재 '확장경영' 적신호": 1797551462,
+  "한화생명, 보험 가입부터 청구까지 고객 의견 듣고 안내문 개선 추진": 1797551462,
+  "교보생명, 베트남서 해외봉사…저소득 가정 주택 4채 건립": 1797551462,
+  "체험 행사·해외 봉사·지역 나눔까지…빙그레·교보생명·고려아연·소노인터내셔널 등 연말 소식 모아보니": 1797551462
  },
- "news_queue": [
-  {
-   "id": "news:bfed412692f4c30c",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "[Epic Why] 교보생명, 임원 16명 ‘대거 물갈이’ 왜?",
-   "source": "글로벌에픽",
-   "date": "Thu, 17 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pVmptY1ZzOGx5OGtCQXFncGhwWWlBRlBuTjRxV3Z4WDQyWGNoTHI0cnNZYThxYXJsUjlIZHN6YWMzR09DZUxmMWw0dGJLbkNQRU42WVFzT3VmM1RDeWFZc2ljZ2EtREhsZUhFdkVla1FJajFWb2RFQ3E3MDg?oc=5",
-   "sort_key": "Thu, 17 Dec 2026 00:39:52 GMT"
-  },
-  {
-   "id": "news:310e6f3c318ec240",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "삼성화재, 사람 살리는 금융 릴레이 캠페인 동참…홍원학 삼성생명 사장 지목",
-   "source": "퍼블릭뉴스통신",
-   "date": "Thu, 17 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xRzMzV2FMamJJMF9ELW1FZXpUenFMQk03V1p1RXNfQW5hNzRmeFRrNHM5Ml9ZLVVvU0hWVWtPMjJFdDZSdDN0bHlQeWFvdUpHdlpjb253RlZKWUFxMDRzZHM4YWtNVGVYT2RB?oc=5",
-   "sort_key": "Thu, 17 Dec 2026 00:41:26 GMT"
-  },
-  {
-   "id": "news:b5391aa93ec4065b",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "\"고객 의견이 상품설명서 개선\"…한화생명, 패널 성과공유회",
-   "source": "글로벌이코노믹",
-   "date": "Thu, 17 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUmdUSUs4Um4zTFF5SHp0N1BoUkRUYVhtS0h1YmJ6SlZucE9DWVBhMTlwZGFvWWJXdUFfTXVKQ3Y5b3h1UmNpcVltbUUtUHFDQUhqVU04UjFaMW95NnBIeENyTnZ0WHJSTTRBU2c3MVdqZHpTU2tUQ2VQR2tzb2tzMU40YVE?oc=5",
-   "sort_key": "Thu, 17 Dec 2026 02:52:49 GMT"
-  },
-  {
-   "id": "news:527db1e0d549d145",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "한화생명, 건강보험 설명서에 인체 그림 도입…전이암 기준 직관화",
-   "source": "NSP통신",
-   "date": "Thu, 17 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mQ0dHaEh3U2xOdktiYlF3bUM4aFo4NDNIZnNGOHd3ZEJ4Z0xENVlySS1VckhING5aenlieVZPaUZsZnNUWVlEQ0VNYWlXcGY4WE5fR0lpNGlvRHdGYXpBRQ?oc=5",
-   "sort_key": "Thu, 17 Dec 2026 02:58:31 GMT"
-  },
-  {
-   "id": "news:8b7c451e2e374884",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "영국계 펀드, 신세계에 삼성생명 지분 현금화 요구 [블룸버그]",
-   "source": "SBS Biz",
-   "date": "Thu, 17 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZdkhLMUctR3BXZE0yYXVnR2VjdjZpQXhWV0dpX0djclcyZnpHOVI1VGkxa0p6TmJKMmt5N2ZYTzJmVWRiNFdRZC1SM1dlR1pJZjBF0gFYQVVfeXFMT3p2anNzb0Q1ODBrZS1JUFdxQmtrR2lLdFdNTWJmUWdtOFBVQTFpYnlucy1CV3pyVTE4ZW1sU3Z3Zmk3eEZ5RFhEbm5UTnZ1Z1VOTzRmQ2NBYQ?oc=5",
-   "sort_key": "Thu, 17 Dec 2026 03:10:00 GMT"
-  },
-  {
-   "id": "news:6e6af982d453b302",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "[포토] 이경근 한화생명 사장, 고객패널 성과공유회 참석",
-   "source": "FETV",
-   "date": "Thu, 17 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DQ2x6RlJqN0hpVXE5cFEwbTFKS2JGYnJjeXUwa2k5MnZCMFM0WjBKdzN5QTd0MWtTbEdjcUEwQW9yNmhmRVl1TTdJUEN5MENvSzA0UzJXOG10Nlh3cUN5M0lqUEtKbnJE?oc=5",
-   "sort_key": "Thu, 17 Dec 2026 03:41:08 GMT"
-  },
-  {
-   "id": "news:7b3d38db03bfa3f6",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "영국 행동주의 펀드, 신세계 지분 3% 확보 … 삼성생명 지분 팔고 주주환원 늘려라",
-   "source": "뉴데일리",
-   "date": "Thu, 17 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iS3pIR2RJb1RtYzZqS0tyMzdmQnJ0cUlmVGVJbVRxTkN4QkFzRnJQWEdCMU41ZE9RR2t1RjZRQ1YxWTd3UVo5aHhfeWlfLXhCeEUxdFJyZEVwR05fRmppNmJxWnp0eVd3VWtVdlpxNS0wNWpiSEFjdVZLQdIBgAFBVV95cUxQVEZQcmtHVE92cXFvUVVlT3hyWGM5d29ScXNVZjIwMkI2M0M4SjhLVS1yOTZuWVVGWHFzVmJmQzlUREJYdHM0aElPeG1TV1NJcjQwYjRQZW1UM252ZjBRTG5kMTFLaVJ2ZDQtTERaWkJjeWtQSVFNOGVuUDRRSVF6aQ?oc=5",
-   "sort_key": "Thu, 17 Dec 2026 04:14:09 GMT"
-  },
-  {
-   "id": "news:32f19af9976ed2af",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "‘리카·바네사·이소희 맹활약’ BNK, 이해란·모모나 분전한 삼성생명 제압",
-   "source": "점프볼",
-   "date": "Thu, 17 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SX005dHdoTDZ3Q1lyemR6S0M5Z0s1UjV1WExCY2FsNlFjUkN1RGlzNTNPZjhhRVVsbVhjYkxZcWpfeG5ONGdRUVh6OVJvdXFjNnA4QTBvY2RLRmg4NkpTYUExMWpwaW5RVExpaEI3dGVlb1JUWEk4?oc=5",
-   "sort_key": "Thu, 17 Dec 2026 04:42:06 GMT"
-  },
-  {
-   "id": "news:8d7440b7ca085dd1",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "내년 초 밸류업 예고한 삼성생명…이재용, 배당부터 상속·증여까지 영향권",
-   "source": "팝콘뉴스",
-   "date": "Thu, 17 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaRHNJZjZoeGp1Z19RMzRtYU55TE1xajlrZWM0UVMwWEo3eUNUV09kaWF4T3ZDeUFOYTc5bDZTalZ6U1BFRllPX1dOUkdfbEFqb1RHWGlWcFF6ZFBGRzN6ZEZCWnNDMWZ5SFU4UFQxMNIBckFVX3lxTFBBN2lLbkdKRkUxXzZONGVxOVZvaXB0UURDUlR3M2c2VXhJRVpPd3hFSWs3cFB0RjQ4UHIwV294eHdENjBZOGVHcHJqN0NVeGhqOU5vOTdieUpQbDBwTW4xWlFjX19DUmctMWdPdTBlREwwQQ?oc=5",
-   "sort_key": "Thu, 17 Dec 2026 05:01:08 GMT"
-  },
-  {
-   "id": "news:c96327a62bd7d7b3",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "배당 확대?..삼성생명·삼성화재·한화생명·현대해상 '장중 급등'",
-   "source": "초이스경제",
-   "date": "Thu, 17 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yZVJaMUIxbi1pMzF2YnVwM3JHYlRkcXo1NnE3QmJaYWFZQ1RkN0V2QU5PTDMtRmZJY1RQY21wWXBUUUtDRmJNU21ST1UwSzl0NEo1MGI0U2FBMjlGNUx4WlBiWjd4ZkE2ejQ1eFp6b3LSAXNBVV95cUxNakxmRk1XSkhTYloydTd4VTR6Z3JoQzBTelowM2gzZ2JCUmZ1WkxOQUU3RkVNdEdIUUJlTVJwd1lBZm4td0szMjRHTjMtNVIteDBpMHp2M1l5WVd0U3ZBSUF5S0tQcWFORkpZQkJDMjU4eV9V?oc=5",
-   "sort_key": "Thu, 17 Dec 2026 05:05:39 GMT"
-  },
-  {
-   "id": "news:02934fcebada1b1f",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "임원 16명 물갈이·대팀제 전환…교보생명 인사에서 읽히는 '신창재식 승부수'",
-   "source": "보험저널",
-   "date": "Thu, 17 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zSm8tc1NFNmxUQ3VqUk93dWptY3MxLV9qZ3M0UFRpdnItS2Z6Vlp4c3ZtaC1CandnN0VFT1RydDkyUGJzSmEyaGpJZGVXd3JnTFZYcV9YV25VNnpid0FYclVfX0RlUEJXU3ZIU2s1VQ?oc=5",
-   "sort_key": "Thu, 17 Dec 2026 05:39:03 GMT"
-  },
-  {
-   "id": "news:8e2566320f6214e4",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "배당 길 열고 자본 문턱 세우는 금융위…한화생명 배당 재개, 완화안에 달렸다",
-   "source": "녹색경제신문",
-   "date": "Thu, 17 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CRTQ5WC10QnFHS2lKRWMwZUpKR3RueVRPYzViOTBzbWgta3hlTDFjelpRanQtYTFRTnVWZWNaaE90eHRkTnA0V01lU05kUko1N0hGY3NiQ2tXdkR4MVRGdHA3R2Z4SjYy?oc=5",
-   "sort_key": "Thu, 17 Dec 2026 05:40:07 GMT"
-  },
-  {
-   "id": "news:52d32d845a91321e",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "한화생명, 고객패널 성과공유회",
-   "source": "메트로신문",
-   "date": "Thu, 17 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PQkYtQ0J2OEMwdEZBeEpIbk9NNjlLbkJfYURxRDVHRlYxaElzVHRoNGhQVlZRSUhlZUhEVHY3XzhDeXhLR0h3aUZsRmxRc2Roem9KejI0MTNrckMzdWdHRA?oc=5",
-   "sort_key": "Thu, 17 Dec 2026 06:18:34 GMT"
-  },
-  {
-   "id": "news:fc59b6c15c4ed2a6",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "한화생명, 고객패널 의견으로 건강보험 설명서 바꾼다",
-   "source": "비즈월드",
-   "date": "Thu, 17 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNR3UtMGV1MjBEMVB3ZjdCTmFNOFM1c0FQdjBGV2RQMlp0VVNxQ043UUltaWlubWlwQWRZNDNLZkNuWGh6V2M3OTVraHZ2RzdEcVptNXB1WUtKY0hubFlDNXpoTUZiOEp3b2c?oc=5",
-   "sort_key": "Thu, 17 Dec 2026 06:23:00 GMT"
-  },
-  {
-   "id": "news:40694c958941b33b",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "교보생명, 베트남 해외봉사…보호아동 사회참여 확대",
-   "source": "라이센스뉴스",
-   "date": "Thu, 17 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOLUg2cm9kRUxHVUpIaTV5SUp1YzRUWjB4LUNOMmRFZXgzbHZyMURtZVNDMVpLenpqNHNRdG13UWR1MkRGRWw3cjJfajhTNTVmbHVtYjdkTkRQSkhYbnBrZFdadGd0Nm05SlBj?oc=5",
-   "sort_key": "Thu, 17 Dec 2026 07:19:54 GMT"
-  },
-  {
-   "id": "news:95c2edac0eea70b5",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "한화생명, 2026년 4분기 ESG위원회서 ‘WE CARE’ 추진결과 등 4건 보고",
-   "source": "디지털투데이",
-   "date": "Thu, 17 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xUmVtb3dKaVhzWFFMQ3NRbG94c3VGTklCb3Y5Z2Uxc3VBVmdWTlFidVk0ZE44RUd3bUNxMmJjc3VBSkJWYkhLcGY4UEVJbmp3eVowdkd1LV8zbE1jTnZlM0JoRk1ZZGFyaDBWeHhta0xOZzNYd25hUm1XSQ?oc=5",
-   "sort_key": "Thu, 17 Dec 2026 07:32:02 GMT"
-  },
-  {
-   "id": "news:9cd25eb6f0be4bdb",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "권혁웅·이경근 한화생명 대표, 설계사 교육부터 실무까지 AI 접목…판매 경쟁력 강화 [보험사 AI 영업 혁신]",
-   "source": "한국금융신문",
-   "date": "Thu, 17 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82SnlaSzhiSjZzZGw5NWZyZ2VGbnVZd2RSWnZ4Vm93eW85YU40bzdQM0Z2MldFYUlYREJrUlBYX3JWYlJJemUtWTR5VGt1T1N2QW1ZUmx0TC1PRVJ5X3pzUFFNS2xKM195bG8tNWtnQmxqR0JxX1pHOHFYTQ?oc=5",
-   "sort_key": "Thu, 17 Dec 2026 07:43:12 GMT"
-  },
-  {
-   "id": "news:3df85e5bac9d947c",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "한화생명, 고객패널 320명 투입...가입부터 청구까지 점검",
-   "source": "파이낸셜포스트",
-   "date": "Thu, 17 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ncDNHQktxT0NsbzdmY21vWkZrQ01MZGlDQmxUZ190SjIydlQycW9sMU5EZ1podXIzWDFBa1I3djNLRUVlLUlMZWQ2ejBUdGc2ajM1aTJKS3M3M0Z6TVpuZnJjRE9kenl4eUdzT0k0UWx1NXRS?oc=5",
-   "sort_key": "Thu, 17 Dec 2026 07:49:51 GMT"
-  },
-  {
-   "id": "news:024fbdbde8169e86",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "[보험 NOW] 삼성화재·현대해상·AIA생명·한화생명·iM라이프·DB생명",
-   "source": "위키리크스한국",
-   "date": "Thu, 17 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wVmNJc25nZ1IyNnVvRVdHdDVLNUcwbXlJLS0tN3FuLS0xX2NrMjg4bUFVc0xMUjFiR1VhODhuSGhvN2o2enJKNGUzLXBGWEw5Qll1QThHeG4wSmM1NFk1OVNjTHpxQzQyYUE4U3RmYkU?oc=5",
-   "sort_key": "Thu, 17 Dec 2026 08:59:18 GMT"
-  },
-  {
-   "id": "news:23f8ed7ca5b9b99e",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "관악구, 교보생명·글로벌비전과 취약계층 100가구에 ‘사랑의 성품’ 전달",
-   "source": "관악신문",
-   "date": "Thu, 17 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HaF8zS21EVDFVSlhkcVktQ1JaYmhQVktzc21aUXUtei1aSjFLYUIzVFplc1RBNVVxTlc5STFzbkhwak1RbWV2MGktWFpMZlEzd2F1azhtaGZmTWdoVUlWSmlFRXZFcVY5blE?oc=5",
-   "sort_key": "Thu, 17 Dec 2026 09:10:29 GMT"
-  },
-  {
-   "id": "news:7d741de4739db1be",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "[장중수급포착] 삼성생명, 기관 5일 연속 순매수행진... 주가 +5.91%",
-   "source": "뉴스핌",
-   "date": "Thu, 17 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE92RG5uM3RjMkVZWi12T0ZVSmJmUk0tNFpTZGRyQWRjWWxZT2FUN0RuemFid0hVMXpFSExrUk9LZzdiejU0MWVJM0hZcGhqVGVURUJfdnJRd0FULW9N?oc=5",
-   "sort_key": "Thu, 17 Dec 2026 01:15:00 GMT"
-  },
-  {
-   "id": "news:78e04ef59003b9ca",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "성촌의집, 교보생명 경인권역과 장애인거주시설 지원 나서…후원금 200만원 전달받아",
-   "source": "경기일보",
-   "date": "Thu, 17 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WM09DeDc4VHBvRGRaZ0prYVJJVDM5XzlSNDRLbXFuWnpZanB1TmluR0tqODVPc1U1OTA0SnlmcTdkeThRajk4TmJMZEw5dGg4ZW1nVmFBOGx2WFE?oc=5",
-   "sort_key": "Thu, 17 Dec 2026 10:02:56 GMT"
-  },
-  {
-   "id": "news:d1f055418a3bb6ab",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "코스피, 2%대 상승에 5100선 회복...SK하이닉스, 삼성생명 등 상승",
-   "source": "이코노뉴스",
-   "date": "Thu, 17 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zYmU1QUNjZ2NjZlYyQmNPX2p0THJxR3FjWDFTM21BQzhXTTg3YlpvUlVZMmVuTGhmSmVfMGpJYllNTXpBWGdXaWxNVi1SR3EwRVJqSHhpQ2toVldVOXFGRkY3TmY4dFpWMWFDN0VqRQ?oc=5",
-   "sort_key": "Thu, 17 Dec 2026 12:30:00 GMT"
-  },
-  {
-   "id": "news:4316e276df115c61",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "한화생명, 고객패널 의견 반영해 보험 서비스 개선 나서",
-   "source": "비즈트리뷴",
-   "date": "Thu, 17 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12UUt4MGl4bVp0OWZuSEVENjhqR1B0MXBKblphMHlZeDVTVkFxaG5RSTg4aW1WWVJGbzhsLURoaWh4TVVUOWtzN2IwcVI1TTVEM19TNVBYTmlaZkEyLUpVX2tkdTVSZGh0MnpuTktCcDU?oc=5",
-   "sort_key": "Thu, 17 Dec 2026 14:03:19 GMT"
-  },
-  {
-   "id": "news:eab0ea8957f9d081",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "삼성생명·화재 연금상품, 모니모서 한눈에",
-   "source": "보험매일",
-   "date": "Thu, 17 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xRUhzZUpJUmE2b0E4dGZKdHhHYUNtNjNDenVjbml2UUJnMmJIT1hHT2RpTW9mT2xxNHN3VldtcnJPVl9vSnZ6czJyR2VtWHZpd2M5WUdYaWNJejA3Wm5Qd2NCSEc0a3Ru?oc=5",
-   "sort_key": "Thu, 17 Dec 2026 14:06:41 GMT"
-  },
-  {
-   "id": "news:a0a85c89db42d20a",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "한화생명, 건강보험 상품설명서에 암 분류 그림 추가",
-   "source": "코리아리포트",
-   "date": "Thu, 17 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tLTBkTFNOY0xrbks2ZG9Cem1ob3FMYnFCMFNIcHl0NHZESGJfQXdXSGtVUWFvYmd5REVVNUVoRWxLamdmeWpOWnhWbW9fUERpSUVzaUFMOGJzMUVBMHVhMlRnYlEzZ0VCWERzNmRfMGo?oc=5",
-   "sort_key": "Thu, 17 Dec 2026 14:28:41 GMT"
-  },
-  {
-   "id": "news:e7226b8e89af6f15",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "한화생명, 고객패널 의견 반영해 암 분류 안내 개선",
-   "source": "로이슈",
-   "date": "Thu, 17 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TQUxuMm9LQzI4OFh5dllHY3hFRkFUS0d1enY1U0x2UEdrbXl6U0g4bjRjWTZoanpCb0pVbTZMbW9zTVlzeHpFTlNnZ1V2a2k5RTBGMTNtemxnLTdiOXYyQUtHUFBHWmFjS1RKVG8zUk1YODJEc2tFcm9B?oc=5",
-   "sort_key": "Thu, 17 Dec 2026 14:41:19 GMT"
-  },
-  {
-   "id": "news:68108f8d6373ccfa",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "코스피 2.26% 상승 5,153…SK하이닉스 5.8%·삼성생명 7.5% 상승",
-   "source": "CBC뉴스",
-   "date": "Thu, 17 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lalAwQkhpZ2lON1VsaUktNDRpZ1hRMlA5Qk1PMWJFYi1NMVB5TG5zSU9EclY3NUZBWGZkQklQUk1fNXktaXJMbUI5U2tjblZNY3Q0RTJrbEozQnRLcUNUdnBGSkhHekow?oc=5",
-   "sort_key": "Thu, 17 Dec 2026 15:25:00 GMT"
-  },
-  {
-   "id": "news:4f9f7aecc63e00a5",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "아이 40명과 봉사자 40명, 미술관서 짝 이뤘다…한화생명·월드비전 오렌지 산타",
-   "source": "뉴스탭",
-   "date": "Thu, 17 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pcXBRTVhodGR2UmF1U28yQlpWSlZlTVlkSDFKdS1OS05pRHIzUVIwTkY1c0xKUmFia21GbG1yTWNnNlVfS1pGc2gtQVdhZjlrTUtscVJRekRGRWc2dF9ydFpjREpaUzNqcEF0Vw?oc=5",
-   "sort_key": "Thu, 17 Dec 2026 05:11:07 GMT"
-  }
- ],
+ "news_queue": [],
  "initialized": true,
- "last_digest": "2026-12-17"
+ "last_digest": "2026-12-18"
 }
