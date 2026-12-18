@@ -1,5 +1,16 @@
 {
  "seen": {
+  "news:12dfd002901e3a42": 1797569213,
+  "news:06446d811d24065e": 1797569213,
+  "news:87c0491ad2cd7df2": 1797569213,
+  "news:88030097bfc557ca": 1797569213,
+  "news:96b7e6e020847ce2": 1797569213,
+  "news:9a181e5c79414e68": 1797569213,
+  "news:9ba4c7e9971e7eaa": 1797569213,
+  "news:069b1636f6e0e67d": 1797569213,
+  "news:b943e6c035f1e025": 1797569213,
+  "news:09b3622075e09487": 1797569213,
+  "news:c69fbbca98362893": 1797569211,
   "news:7f373a7a13552eb0": 1797551462,
   "news:1e9505f8bc3e5d17": 1797551462,
   "news:74f00302b67ec852": 1797551462,
@@ -2988,18 +2999,7 @@
   "news:f822e0d60bbabd4d": 1790288625,
   "news:d7e6ffcc02349728": 1790285475,
   "news:7d2a61a5d8161527": 1790284481,
-  "news:aff92544864c33d7": 1790238066,
-  "news:e910e6f117385254": 1790230781,
-  "news:131aae086c355874": 1790226864,
-  "news:e4708b419c95c711": 1790210829,
-  "news:d409ab053459777e": 1790198300,
-  "news:3c84c59fb7f179d4": 1790171869,
-  "news:fb970a58caa39622": 1790171073,
-  "news:9a93ad70c7e10960": 1790169934,
-  "news:74fc0a38cd622ce8": 1790169934,
-  "news:bab25e24ed25926a": 1790154916,
-  "news:f4a4bee0740fcf7d": 1790154916,
-  "news:7973c33136e35739": 1790149864
+  "news:aff92544864c33d7": 1790238066
  },
  "stories": {
   "교보생명 장남 신중하 상무 그룹 AX 전면에...경영 보폭 넓힌다": 1797323775,
@@ -3135,9 +3135,120 @@
   "교보생명 부실 메우고 또 M&A, 신창재 '확장경영' 적신호": 1797551462,
   "한화생명, 보험 가입부터 청구까지 고객 의견 듣고 안내문 개선 추진": 1797551462,
   "교보생명, 베트남서 해외봉사…저소득 가정 주택 4채 건립": 1797551462,
-  "체험 행사·해외 봉사·지역 나눔까지…빙그레·교보생명·고려아연·소노인터내셔널 등 연말 소식 모아보니": 1797551462
+  "체험 행사·해외 봉사·지역 나눔까지…빙그레·교보생명·고려아연·소노인터내셔널 등 연말 소식 모아보니": 1797551462,
+  "교보생명, 퇴직연금 평가 보험업계 1위…10년 수익률도 선두": 1797569213,
+  "스타트업 육성 힘준 보험사...삼성금융·교보생명·DB손보, '신성장동력·디지털생태계' 주도권 확보에 속도": 1797569213,
+  "교보생명, 퇴직연금 선두 굳혀…50년 운용력·DC형 수익률 ‘쌍끌이’": 1797569213,
+  "[Q4 전망] “누적 순익 2.68조·투자손익 40%↑” Q3 삼성생명…‘자본건전성 우위·보험 본업 수익성 회복’ 과제": 1797569213,
+  "한화손해보험·삼성생명·한화생명 주가 상승…흥국화재 하락": 1797569213,
+  "교보생명 퇴직연금, 업계 1위 ‘우수사업자’ 선정": 1797569213,
+  "교보생명, 퇴직연금 수익률 전 구간 1위…장관상 영예": 1797569213,
+  "교보생명, 퇴직연금사업자 평가 보험업계 1위…운용·컨설팅 역량 인정": 1797569213,
+  "교보생명, ‘퇴직연금 우수사업자’로 고용노동부 장관상": 1797569213,
+  "한화생명, 내년 브랜드 사용료 472억원…생보사별 산정 기준 제각각": 1797569213
  },
- "news_queue": [],
+ "news_queue": [
+  {
+   "id": "news:12dfd002901e3a42",
+   "kind": "news",
+   "company": "교보생명",
+   "title": "교보생명, 퇴직연금 평가 보험업계 1위…10년 수익률도 선두",
+   "source": "더트래커",
+   "date": "Fri, 18 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFWTJlZFkxLUhfaTBhbE4xWUlqSlNHMjV0YzVuamJZSC1TeFNfX2pLN2VvajFuaEZ1VmV5UkotQnZXZ0xPNkV0WXRkOWFLN1BKM2FFMmI0Q0M?oc=5",
+   "sort_key": "Fri, 18 Dec 2026 00:32:12 GMT"
+  },
+  {
+   "id": "news:06446d811d24065e",
+   "kind": "news",
+   "company": "교보생명",
+   "title": "스타트업 육성 힘준 보험사...삼성금융·교보생명·DB손보, '신성장동력·디지털생태계' 주도권 확보에 속도",
+   "source": "녹색경제신문",
+   "date": "Fri, 18 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIM1Zud3ZucVN6cXVzTnR6emYzdUFaNXQ0dzFyLVU5OEYzQzRwczZnRGNET2F3U1lhT1JYTnp0Nmg4VGNxejJDdXVHbWJkS0RpbU1LVlFUYkQyV1dyTTlveEhoZzdhaEww?oc=5",
+   "sort_key": "Fri, 18 Dec 2026 01:20:00 GMT"
+  },
+  {
+   "id": "news:87c0491ad2cd7df2",
+   "kind": "news",
+   "company": "교보생명",
+   "title": "교보생명, 퇴직연금 선두 굳혀…50년 운용력·DC형 수익률 ‘쌍끌이’",
+   "source": "글로벌에픽",
+   "date": "Fri, 18 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5RN2hTOS1SekthZG9KOVBrU01SMlp6V1dxR3hWbWVnbGpxcXJ5bDFLelBiMU1WVHBSeDZpMWVvcDFQbkt1bkRSNlY1cmpjN002REdfZGxTOHNQT01VY2YyTDNkSzhCYUxBZWtZY2UyTENjQ3lNei1mTm02WWo?oc=5",
+   "sort_key": "Fri, 18 Dec 2026 01:22:50 GMT"
+  },
+  {
+   "id": "news:88030097bfc557ca",
+   "kind": "news",
+   "company": "삼성생명",
+   "title": "[Q4 전망] “누적 순익 2.68조·투자손익 40%↑” Q3 삼성생명…‘자본건전성 우위·보험 본업 수익성 회복’ 과제",
+   "source": "이코노미톡뉴스",
+   "date": "Fri, 18 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rMkY2YWtraVJqU29nRU1HNFgtZk5Fa3o5XzF1UHJISDh5cnc3T1IxbmZyemtwQy1HYnp1UTBRZy0tQ2NTRWhudmc1NHR6UGZvNk5fMUpkRHRHbFJ3RmdlUEU1R1g1aDRYaG1QcFFB?oc=5",
+   "sort_key": "Fri, 18 Dec 2026 01:24:57 GMT"
+  },
+  {
+   "id": "news:96b7e6e020847ce2",
+   "kind": "news",
+   "company": "삼성생명 · 한화생명",
+   "title": "한화손해보험·삼성생명·한화생명 주가 상승…흥국화재 하락",
+   "source": "CBC뉴스",
+   "date": "Fri, 18 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SUTRLSGJBQTBNeTBxbEVfY185c29VdEwwcjUxUnNJeWpiMS1WZEktYVdhY0xWaGh5dEFhSXhBbHU4a2l2QUpLc1Z3QzBSQjRsQ254RVVsZTNXc3oyMjI1WEFaZ0VqeHdX?oc=5",
+   "sort_key": "Fri, 18 Dec 2026 01:51:42 GMT"
+  },
+  {
+   "id": "news:9a181e5c79414e68",
+   "kind": "news",
+   "company": "교보생명",
+   "title": "교보생명 퇴직연금, 업계 1위 ‘우수사업자’ 선정",
+   "source": "매일일보",
+   "date": "Fri, 18 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TMzVrY1pyampES3RMb2o4UUJYZE5nV29HdTVEYkkzT1ZvNjFKZWNlQVNYMEJ5c05CSERRYXdBQk5Zd0E5UFo0RHYtLVdISVhSTTF4aUQ1NlRYbk5peFNFaWhrYXI?oc=5",
+   "sort_key": "Fri, 18 Dec 2026 01:54:09 GMT"
+  },
+  {
+   "id": "news:9ba4c7e9971e7eaa",
+   "kind": "news",
+   "company": "교보생명",
+   "title": "교보생명, 퇴직연금 수익률 전 구간 1위…장관상 영예",
+   "source": "포인트데일리",
+   "date": "Fri, 18 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfV1pNVlNPT0FyRC1vOEF5MDVSUzRNVXg4NzRsbXQ1UkJkbXhxbnB3cTQ3MXA3VF90RnBZdkpRZmFhby0weVVjRFNzUHBfQ19SVzBvTTVyU29MUFRybGxDY3JyNjBkTi1zem1VYXlZbFXSAXRBVV95cUxOS2JTUHpDY1NlNkRzN1FMYU5Gb2k3MVdhTS1MakRhSVozSUJkcW9tZWl2Z05GdFpkS2paYWVrcUd1WEd2b3o2UEVJdDY1ZDRVTWlKbWdrNjNuNWNRaFVzN1plZnNLWXhaVnV1VWxpenZLdEZMdQ?oc=5",
+   "sort_key": "Fri, 18 Dec 2026 02:07:39 GMT"
+  },
+  {
+   "id": "news:069b1636f6e0e67d",
+   "kind": "news",
+   "company": "교보생명",
+   "title": "교보생명, 퇴직연금사업자 평가 보험업계 1위…운용·컨설팅 역량 인정",
+   "source": "뉴스핌",
+   "date": "Fri, 18 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MOFFISW81U016Y2V4NnIzVkdJVXVhZWNKUWNhcng0YXJmYTdyRHRod2NZdTBxdkxtR3BJNFEyazNyUlFSQ0RueVlhWmdxSjFkQi0yZnEzNi1sRUZu?oc=5",
+   "sort_key": "Fri, 18 Dec 2026 02:13:00 GMT"
+  },
+  {
+   "id": "news:b943e6c035f1e025",
+   "kind": "news",
+   "company": "교보생명",
+   "title": "교보생명, ‘퇴직연금 우수사업자’로 고용노동부 장관상",
+   "source": "글로벌이코노믹",
+   "date": "Fri, 18 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORkFEcWY2c2N5aVBvXzlWMkJNYmdRV2w5T3RSeUFfaWplLUVMQWVna2NRMDZOanZlWkg0aHdPc3JtNUFualdXbmRkTTdzaEhrOG9KSXlIZ09HLVIyUmJTWHNjbWw3dURkaW5nRm9zMFcxQk95bThiOU5nUEU5blQzdlFUMnc?oc=5",
+   "sort_key": "Fri, 18 Dec 2026 02:42:16 GMT"
+  },
+  {
+   "id": "news:09b3622075e09487",
+   "kind": "news",
+   "company": "한화생명",
+   "title": "한화생명, 내년 브랜드 사용료 472억원…생보사별 산정 기준 제각각",
+   "source": "뉴스저널리즘",
+   "date": "Fri, 18 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBORnNtYkFIYXdpcEV2QVVPeEFqOVVINHR0Yk1wR0JSMFB3RkM4bEpySHZ1eWJTUm1HazBxY0FqeWNqaEpIV0l2alR2b2EtVVIwZjdCS3A3eHVFVWIydlJORjA1ejhnSHZJdFpn?oc=5",
+   "sort_key": "Fri, 18 Dec 2026 04:06:38 GMT"
+  }
+ ],
  "initialized": true,
  "last_digest": "2026-12-18"
 }
