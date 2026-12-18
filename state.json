@@ -1,5 +1,19 @@
 {
  "seen": {
+  "news:0743b014f9a3f6c8": 1797612011,
+  "news:aabe65a542458771": 1797612011,
+  "news:9d382fb9ef986516": 1797612011,
+  "news:666cae9c338f81b6": 1797612011,
+  "news:b8475eddac366168": 1797612011,
+  "news:d85c360cb9f35546": 1797612011,
+  "news:f37030cb9b6edfc0": 1797612011,
+  "news:0a4f378ef934ba60": 1797612011,
+  "news:02173c2352fdd1d6": 1797612011,
+  "news:a9da7cd5d29b57d8": 1797612011,
+  "news:ffa453f640ad5746": 1797612011,
+  "news:cbc54044d6fe0a7a": 1797612011,
+  "news:97c9e3228604a5e5": 1797612011,
+  "news:0d608e9d3364312c": 1797612009,
   "news:a2fa18804347b934": 1797591054,
   "news:8a6cfff26d67662b": 1797591054,
   "news:9239a045e34e9859": 1797591054,
@@ -2985,21 +2999,7 @@
   "news:114526d9e07745e9": 1790556911,
   "news:52215f9e4f50df5e": 1790556911,
   "news:3113e330729ad603": 1790556911,
-  "news:666c2899de7a4f55": 1790556911,
-  "news:7590f755fe28f697": 1790555594,
-  "news:560acba84cf56855": 1790555594,
-  "news:6d3cd5382abf39dd": 1790555594,
-  "news:fd849f643cbcf499": 1790553726,
-  "news:468b988aecf75fc7": 1790550835,
-  "news:33f5fdd8d273c8bf": 1790546256,
-  "news:859e18433391c136": 1790545308,
-  "news:1e3e6fed9a8b3fc4": 1790545308,
-  "news:fdb70c9b68cf3f5c": 1790543059,
-  "news:a86de5c31186ddc2": 1790521375,
-  "news:22cb0c1aeb0c5ffe": 1790520548,
-  "news:9f772da1348f2552": 1790519614,
-  "news:2fc93214f1ba2044": 1790418158,
-  "news:deecb761e2d59ef6": 1790405317
+  "news:666c2899de7a4f55": 1790556911
  },
  "stories": {
   "교보생명, 준법·소비자보호에 힘 싣는다…베테랑 전진배치": 1797393429,
@@ -3135,7 +3135,20 @@
   "[오늘의 보험] 현대해상·교보생명": 1797591054,
   "교보생명, DC형 퇴직연금 수익률 23.3%…운용 성과 가시화": 1797591054,
   "[포토] 삼성생명 vs 하나은행, '경기 시작을 알리는 점프볼": 1797591054,
-  "삼성생명, 생보사 중 '보험 특허' 1위": 1797591054
+  "삼성생명, 생보사 중 '보험 특허' 1위": 1797591054,
+  "\"신세계, 삼성생명 지분 매각해 주주환원 하라\"": 1797612011,
+  "[포토] 삼성생명 치어리더, 팬들과 함께하는 응원": 1797612011,
+  "[BK 리뷰] ‘연장전 만든 사키+승부 끝낸 진안’ 하나은행, 삼성생명 격파 … 14경기 만에 시즌 첫 연승+삼성생명전 5연패 탈출": 1797612011,
+  "코스피, 약보합세로 5100선 방어...현대차, 삼성생명 등 상승": 1797612011,
+  "[AI상보] '사키 극적 동점포' 하나은행, 연장 혈투 끝에 삼성생명 꺾고 시즌 첫 연승": 1797612011,
+  "13점차 뒤집은 하나은행, 시즌 첫 연장 혈투 끝 삼성생명 제압! 2연승으로 반등 신호탄": 1797612011,
+  "'최하위'의 반란! '진안 19득점→사키 더블더블' 하나은행 2연승 질주...삼성생명, 이해란 24득점 맹활약에도 3연패 수렁": 1797612011,
+  "‘진안 19점·사키 동점 레이업’ 하나은행, 연장 접전 끝 삼성생명 86-81 제압": 1797612011,
+  "[SPO 현장] '0.1초 차이로 날아간 승리' 삼성생명, 13점 차 리드에도 연장서 고개 숙였다…하상윤 감독 \"중요한 순간에 경기 관리 못해\"": 1797612011,
+  "'10점 차 열세도 뒤집었다' 최하위 하나은행, 삼성생명에 86-81 역전승...시즌 첫 2연승 질주": 1797612011,
+  "‘진안 연장 9점’ 하나은행, 삼성생명에 극적 역전승…최하위 탈출 희망": 1797612011,
+  "하나은행, 삼성생명에 연장 끝 제압 86-81 승리…시즌 첫 2연승": 1797612011,
+  "하나은행 삼성생명에 86-81 역전승…2연승": 1797612011
  },
  "news_queue": [
   {
@@ -3417,6 +3430,136 @@
    "date": "Wed, 16 Dec 2026",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PdTdZaG1QM0N4cTZVeUNjMV9BeDN2OEZmUlRwWDM0Sk9VYXQ3UW5UNzZUVXE1UUNqXzNzQU5HLUFCRmZVdEZvLU5EemlaQmRsTHM2cFFB?oc=5",
    "sort_key": "Wed, 16 Dec 2026 22:00:00 GMT"
+  },
+  {
+   "id": "news:0743b014f9a3f6c8",
+   "kind": "news",
+   "company": "삼성생명",
+   "title": "\"신세계, 삼성생명 지분 매각해 주주환원 하라\"",
+   "source": "중기이코노미",
+   "date": "Fri, 18 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VRVFDTU95YUtOakFKdlRFV3VzSHNDOWp3N25EbkU1QmpaZG1paEdJOFVRNmVxcGt0cU4yd0pMU3lRdTlBa0JQOTJadjZ2ZVRuN1FPSVJCQ0ExZDhnaVRINTctNlkwMHZCQ3c?oc=5",
+   "sort_key": "Fri, 18 Dec 2026 05:02:22 GMT"
+  },
+  {
+   "id": "news:aabe65a542458771",
+   "kind": "news",
+   "company": "삼성생명",
+   "title": "[포토] 삼성생명 치어리더, 팬들과 함께하는 응원",
+   "source": "폴리뉴스 Polinews",
+   "date": "Fri, 18 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KUGhnZU1sODhJTE96cVZ2WjlJVERmUE1KRkNXbkZBV2E2czJNOGtVTDZRbWJuU0VPbEFyS0Q3MzBWX3J0M0ZyTmdfemc0U3Foc3hHYklYenhrY0J1bHZyYnZoTm54Ukk0eDhRYVR3?oc=5",
+   "sort_key": "Fri, 18 Dec 2026 10:51:20 GMT"
+  },
+  {
+   "id": "news:9d382fb9ef986516",
+   "kind": "news",
+   "company": "삼성생명",
+   "title": "[BK 리뷰] ‘연장전 만든 사키+승부 끝낸 진안’ 하나은행, 삼성생명 격파 … 14경기 만에 시즌 첫 연승+삼성생명전 5연패 탈출",
+   "source": "바스켓코리아",
+   "date": "Fri, 18 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1abU1VemxrMmxNdE5sSElLazIzU3pHR0h0ZFJlZDltWkU1V2w0S1hVV0M3ZkdQZWNNaWpZdmRpdi1kak5aTGdldFpjVl9GVmk5YU9pbHFkOTdOaEpCMVVnWnctY0cxYXZMV3lVTFc5SWNYZw?oc=5",
+   "sort_key": "Fri, 18 Dec 2026 12:10:05 GMT"
+  },
+  {
+   "id": "news:666cae9c338f81b6",
+   "kind": "news",
+   "company": "삼성생명",
+   "title": "코스피, 약보합세로 5100선 방어...현대차, 삼성생명 등 상승",
+   "source": "이코노뉴스",
+   "date": "Fri, 18 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tekprQXRQY1V1ZzdHVGxKakZBcFBONUw0ODJOc2Y1QUJrbG9rd2RTTEtNZ0RvaGw5S1U2RjRPWUJJeVVFUnBrOHVrRFdUd3dZWFRNZXE4VS1sM1hNM1BnWk01TFNnZ0Vja3pYUGlYVQ?oc=5",
+   "sort_key": "Fri, 18 Dec 2026 12:30:00 GMT"
+  },
+  {
+   "id": "news:b8475eddac366168",
+   "kind": "news",
+   "company": "삼성생명",
+   "title": "[AI상보] '사키 극적 동점포' 하나은행, 연장 혈투 끝에 삼성생명 꺾고 시즌 첫 연승",
+   "source": "뉴스핌",
+   "date": "Fri, 18 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iVU82ZHZkTjhKYW5zZ0JSU2dIdm1CdkVqc2tKeFhSV1lxd0NTYU1odVY2c2RBc3NtNDkzMGtxNEVtNlNPbzZYamJtejdtT0s5NjVsaGFEM1ZMR3RS?oc=5",
+   "sort_key": "Fri, 18 Dec 2026 12:32:00 GMT"
+  },
+  {
+   "id": "news:d85c360cb9f35546",
+   "kind": "news",
+   "company": "삼성생명",
+   "title": "13점차 뒤집은 하나은행, 시즌 첫 연장 혈투 끝 삼성생명 제압! 2연승으로 반등 신호탄",
+   "source": "머니투데이",
+   "date": "Fri, 18 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zWGxUT3pVZUMzZkhnTU8zcG1jZFBDV1RzZXBfR2dGR0JQeTYxY0ZYRWtQSlp6dUNmMUtTWVpnS2xZZzJFWXNxenczTzB4Yk1McEdGYzFRT2ZGMXd4dmk2a3dqU1ppZFdUWmfSAW9BVV95cUxPSVprZ0Q2OTA4Zy1JZUxMUDVyUGFfQzgzbkxnT1A1ZHpuemlIYm84VnJrX1d3eU96OEpvZ1NxMlU3Zk8tTVFfeXhFajVobHR4Y29MdE96RFpNM0ZHMGxZUGllZHZCamxpWHJYNURZNHM?oc=5",
+   "sort_key": "Fri, 18 Dec 2026 12:45:00 GMT"
+  },
+  {
+   "id": "news:f37030cb9b6edfc0",
+   "kind": "news",
+   "company": "삼성생명",
+   "title": "'최하위'의 반란! '진안 19득점→사키 더블더블' 하나은행 2연승 질주...삼성생명, 이해란 24득점 맹활약에도 3연패 수렁",
+   "source": "마이데일리",
+   "date": "Fri, 18 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tNUhSZHRJbFpNZ3Y5ck9IRFJjTVpRWjFRYklfSG9weEVUTXRvbGZscEg5YjR4UVd6LW45NDZycTRpZnpWdzV4XzlZTk5oTk13RzJkR3lYc2tKZ01QcFFJQg?oc=5",
+   "sort_key": "Fri, 18 Dec 2026 12:49:09 GMT"
+  },
+  {
+   "id": "news:0a4f378ef934ba60",
+   "kind": "news",
+   "company": "삼성생명",
+   "title": "‘진안 19점·사키 동점 레이업’ 하나은행, 연장 접전 끝 삼성생명 86-81 제압",
+   "source": "제민일보",
+   "date": "Fri, 18 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wRmljalBUd2RWZjVmUW9oRDJuMXhlbnUzX2hnNElueFpJeUNvMXRWN1RKSkJRX0RzTndlSDBoLVdxaEVnM3o4dVdnZDF3bDZTcFZjd2h0SGNDczRyX3p0cGxnOTJOY00?oc=5",
+   "sort_key": "Fri, 18 Dec 2026 13:10:44 GMT"
+  },
+  {
+   "id": "news:02173c2352fdd1d6",
+   "kind": "news",
+   "company": "삼성생명",
+   "title": "[SPO 현장] '0.1초 차이로 날아간 승리' 삼성생명, 13점 차 리드에도 연장서 고개 숙였다…하상윤 감독 \"중요한 순간에 경기 관리 못해\"",
+   "source": "SPOTV NEWS",
+   "date": "Fri, 18 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMT0lKWGItUV9UbHliQ3VldFBCWk1VMjBZd0Y2MzRPczd2c251UFc0NmJ6QjJnQXVURkhtZEJrYUdRN1RWUW55c3FLVHdEeEF3cUF5SFRfYUtDR3hCNnV2QXRORThqc2VVNElHVmFBS20?oc=5",
+   "sort_key": "Fri, 18 Dec 2026 13:15:00 GMT"
+  },
+  {
+   "id": "news:a9da7cd5d29b57d8",
+   "kind": "news",
+   "company": "삼성생명",
+   "title": "'10점 차 열세도 뒤집었다' 최하위 하나은행, 삼성생명에 86-81 역전승...시즌 첫 2연승 질주",
+   "source": "머니투데이",
+   "date": "Fri, 18 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sWkN2R3FObTBTclJ0V21EdWxnSWRCaENKa0F0VkdYck1TRFA5Qng2TndPb1RhR01wb0RXWDNHVXJJbzZqd09XS2NJLVZzdXhQc2NtVW9HOGhLNUZCdlp0eFlOLU9Hd1ZPanfSAW9BVV95cUxOMzVkenV6eElQRDg0Mkxob2ZMbXI4T09UYnZTcVlWUk1WYldQNzAwTkNuQ2RRYXI2VWhWNEw1a05zNi02SHI3ZVZxb0p0N0kwZ3NJeHh4dUFGTC0zZkZ3MDdMWFJZZEM2cHRPY3lDUUU?oc=5",
+   "sort_key": "Fri, 18 Dec 2026 13:17:00 GMT"
+  },
+  {
+   "id": "news:ffa453f640ad5746",
+   "kind": "news",
+   "company": "삼성생명",
+   "title": "‘진안 연장 9점’ 하나은행, 삼성생명에 극적 역전승…최하위 탈출 희망",
+   "source": "한국연예스포츠신문",
+   "date": "Fri, 18 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xSDk5dmVRMW5zYVh5MktFclRYa0VMV2xabWtDM3dWbE1VTHpzT3J6c3BhNjFVR3BOTG9MNVRyTlhLT0FFSTNqcEptTkJKOHhiUHRYTXRsa1pPcGZDX3ZES1hVNEozNmw0RWc?oc=5",
+   "sort_key": "Fri, 18 Dec 2026 13:25:00 GMT"
+  },
+  {
+   "id": "news:cbc54044d6fe0a7a",
+   "kind": "news",
+   "company": "삼성생명",
+   "title": "하나은행, 삼성생명에 연장 끝 제압 86-81 승리…시즌 첫 2연승",
+   "source": "재경일보",
+   "date": "Fri, 18 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9POFQ1bzVCX3Z0NlRGbG91R1VUU3kxb3FPNU93am0yOXNKUS1FY0VjaEw3bUdPellEN3Q2WHY1dW50LXVhM18xMDVScw?oc=5",
+   "sort_key": "Fri, 18 Dec 2026 13:28:00 GMT"
+  },
+  {
+   "id": "news:97c9e3228604a5e5",
+   "kind": "news",
+   "company": "삼성생명",
+   "title": "하나은행 삼성생명에 86-81 역전승…2연승",
+   "source": "재경일보",
+   "date": "Fri, 18 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE84X3NVdC1naXZhcUF2Rm9DMnpXVTc1S3MyeVRONkQ0bWdZM2lGcjA3X05lNlZZY3BxZllOcjlIRDF5dlpVdHBsaGZvTQ?oc=5",
+   "sort_key": "Fri, 18 Dec 2026 14:18:35 GMT"
   }
  ],
  "initialized": true,
