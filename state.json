@@ -1,5 +1,8 @@
 {
  "seen": {
+  "news:ca305890ab23ecb4": 1797626993,
+  "news:dcad7d34d3ac2c82": 1797626993,
+  "news:7a7ef29c7ce0f3f5": 1797626993,
   "news:0743b014f9a3f6c8": 1797612011,
   "news:aabe65a542458771": 1797612011,
   "news:9d382fb9ef986516": 1797612011,
@@ -2996,10 +2999,7 @@
   "news:266cf3a471801566": 1790558107,
   "news:6aa6ac22ee65be29": 1790558107,
   "news:8032348bf355d458": 1790558107,
-  "news:114526d9e07745e9": 1790556911,
-  "news:52215f9e4f50df5e": 1790556911,
-  "news:3113e330729ad603": 1790556911,
-  "news:666c2899de7a4f55": 1790556911
+  "news:114526d9e07745e9": 1790556911
  },
  "stories": {
   "교보생명, 준법·소비자보호에 힘 싣는다…베테랑 전진배치": 1797393429,
@@ -3148,7 +3148,8 @@
   "'10점 차 열세도 뒤집었다' 최하위 하나은행, 삼성생명에 86-81 역전승...시즌 첫 2연승 질주": 1797612011,
   "‘진안 연장 9점’ 하나은행, 삼성생명에 극적 역전승…최하위 탈출 희망": 1797612011,
   "하나은행, 삼성생명에 연장 끝 제압 86-81 승리…시즌 첫 2연승": 1797612011,
-  "하나은행 삼성생명에 86-81 역전승…2연승": 1797612011
+  "하나은행 삼성생명에 86-81 역전승…2연승": 1797612011,
+  "‘아쉬운 역전패’ 삼성생명 하상윤 감독 “중요할 때의 자유투가 아쉽다”": 1797626993
  },
  "news_queue": [
   {
@@ -3560,6 +3561,16 @@
    "date": "Fri, 18 Dec 2026",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE84X3NVdC1naXZhcUF2Rm9DMnpXVTc1S3MyeVRONkQ0bWdZM2lGcjA3X05lNlZZY3BxZllOcjlIRDF5dlpVdHBsaGZvTQ?oc=5",
    "sort_key": "Fri, 18 Dec 2026 14:18:35 GMT"
+  },
+  {
+   "id": "news:7a7ef29c7ce0f3f5",
+   "kind": "news",
+   "company": "삼성생명",
+   "title": "‘아쉬운 역전패’ 삼성생명 하상윤 감독 “중요할 때의 자유투가 아쉽다”",
+   "source": "루키",
+   "date": "Fri, 18 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsbFhGWWt4SExQN1h3OE5xQlRublBGaVdGSGRmQjRTVlFNZHVwdVdjZ0pqRzdBSklfZTcxb3ZlNXpGcGpXcHhrbU5lT0VNWE5pMEhBNjZZVDdpTE1TN1NDRXMxQ1dMNVFjanpR?oc=5",
+   "sort_key": "Fri, 18 Dec 2026 12:25:45 GMT"
   }
  ],
  "initialized": true,
