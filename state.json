@@ -1,5 +1,8 @@
 {
  "seen": {
+  "news:17a02e4e22f73aea": 1797718971,
+  "news:4bcde689fdad063e": 1797718970,
+  "news:7aef1c782b9facd9": 1797718970,
   "news:5c50ab0a5240f67d": 1797707873,
   "news:346cd0619444623e": 1797707873,
   "news:f0e096b65964e4bf": 1797707873,
@@ -2996,10 +2999,7 @@
   "news:5b20a04fbfecb1fc": 1790574733,
   "news:84144b93514be275": 1790574733,
   "news:89c02ac4279077c5": 1790572548,
-  "news:1dfb682e6f47aadb": 1790572548,
-  "news:b07740ac0122b4a2": 1790570240,
-  "news:85b9d83238372a95": 1790569011,
-  "news:ad9c08747be63913": 1790567658
+  "news:1dfb682e6f47aadb": 1790572548
  },
  "stories": {
   "교보생명, 체육꿈나무 14명에 장학금 지원… 내일의 국가대표 꿈 키운다": 1797460873,
@@ -3117,7 +3117,8 @@
   "삼성생명·삼성화재·삼성카드·삼성증권 애플리케이션을 하나로 합친 통합 앱 '모니모'가 제공하는 간편결제 서비스 '모니모페이'에서 삼성페이를 통한 현장결제가 가능해졌다. 서울의 한 카페에서 모니모페이 사용자가 삼성페이 서비스로 결제하고 있다. 이동근기자 foto": 1797694582,
   "20일 서울 강동구 강동경희대학교병원에서 조규식 교보생명 부사장(오른쪽)과 이형래 강동경희대학교병원장이 업무협약 체결 기념촬영을 하고 있다.(사진=교보생명)": 1797707873,
   "교보생명, 퇴직연금 운용 경쟁력 보험업계 1위": 1797707873,
-  "이미지=한화생명": 1797707873
+  "이미지=한화생명": 1797707873,
+  "한국장애인고용공단-한화생명보험(주) ‘장애인 고용을 통한 ESG경영 실천’ 업무협약 체결": 1797718971
  },
  "news_queue": [
   {
@@ -3219,6 +3220,16 @@
    "date": "Sat, 19 Dec 2026",
    "url": "https://news.google.com/rss/articles/CBMipARBVV95cUxPX1ZGcTJrY0Zzek1PZ3BLM25WVHlsZUFBZHNnNm5uM1lzUEY1ME80cmlZUG9yU2JsY1JqOEZCeFhZN3dwRk1aTTlBTDZjSHZUWmJ3aXk2Z0NfeW00WFRlRUl1d1RCRXExZEtyd2ltbXNVZ3ZtYzFVRW81TlJrR2NVb2RlcFY4VkNpaTVaYzVKWnRpc1EwbE5zWDFEc3A1djJUdkNHRkt3aVl6dUVhOFBJSm5UWnFVaUthTUd1ak1mdTY3Mm5BN3BWV25kYndrQXJ4ZF9ibjNyMUh4Y3p1QWFHWjM4aEtEbWNheGRwWHBDOTYxTkcyRW43S1FHaDNfTFRJcVpHQThxNTBvWmlKVXVaT0N0UkJ0V3B3SDB2UGltaFAzb1hvQ19oaUdCQVBlWFNOMTRqTURvOTg4WGVkV2JQR3JKY19zdzF3bVlmRDlSaVUzSHF0czNnZjFmd3BwOU1FZEQ0LVVZZVZuSGR6elpVQjFFR1QxbEhyTk9lNXlCN25oUUU3QUpvSHZlT09tQWVtT1NBTnlKZDZ3Q3h6UU0tQTJDNHB2S2o4YThqcUx5RHN1YktkSG1hM0xpeWN1V3U5RmJfbWxQTEZqcVVKdW9Ya0ZlRkhLWG13YTU0ekxjOHNWTC1GUlF2dERsaVQ2N1VlSE5CQ2kzZmdKWEk0X0dYQjN3S3pHcWl4YXVPWFdua2szWF9hQi1mRDBZOUdaOE5sYnNYbQ?oc=5",
    "sort_key": "Sat, 19 Dec 2026 15:07:44 GMT"
+  },
+  {
+   "id": "news:17a02e4e22f73aea",
+   "kind": "news",
+   "company": "한화생명",
+   "title": "한국장애인고용공단-한화생명보험(주) ‘장애인 고용을 통한 ESG경영 실천’ 업무협약 체결",
+   "source": "서울Pn",
+   "date": "Thu, 17 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10b3d3OFBNMnJBMTJ1dkM0TjlRLTl1Z3JacHNDaWxoVF9hcVhyM3E3bzBhWUk4M3p4NnpJT01PZWlUbkEyUG1wckczT1BIQ3VWbkpxVXdXcUxaa3NwLU1qVEU2aGFRaW5GLW82YWdoazJ4V3BtbzJ6amZNdw?oc=5",
+   "sort_key": "Thu, 17 Dec 2026 23:47:48 GMT"
   }
  ],
  "initialized": true,
