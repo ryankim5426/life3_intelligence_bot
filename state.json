@@ -1,5 +1,9 @@
 {
  "seen": {
+  "news:81100e66577e1fdd": 1797676590,
+  "news:726cb9b0b5b8ec51": 1797676590,
+  "news:819d6a85dcaa69c0": 1797676590,
+  "news:7cc4f9648c398511": 1797676590,
   "news:3dc4c6bf9e86d191": 1797656177,
   "news:17ec3d87e184da86": 1797656177,
   "news:1eb95d6019757223": 1797656177,
@@ -2995,11 +2999,7 @@
   "news:24c36f99b20030a2": 1790565397,
   "news:9c8bf054d054c4a8": 1790565397,
   "news:b369c41c871b914e": 1790561728,
-  "news:6b1af5b5c21e0e33": 1790560246,
-  "news:ff47306ced59a8a4": 1790559194,
-  "news:c3fcb36d5dc25385": 1790559194,
-  "news:65e3bb1251109807": 1790559193,
-  "news:b67493508cd30184": 1790558108
+  "news:6b1af5b5c21e0e33": 1790560246
  },
  "stories": {
   "교보생명, 유소년 스포츠 인재 육성…국가대표 성장 기반 마련": 1797434165,
@@ -3133,7 +3133,9 @@
   "[수비수의 시선] 최상의 전반전, 버티지 못한 후반전 … 삼성생명이 받은 성적표는?": 1797656177,
   "보험사 장애인 직원 3년 새 3.7%↓…삼성화재 고용규모 ·한화생명 증가폭 ‘최다’": 1797656177,
   "미래에셋생명 8%대 내림…생명보험주 희비 갈려, 삼성생명만 상승": 1797656177,
-  "[교보운용 홀로서기] 배당 15년치 1075억 투입…교보생명은 '지배력' 샀다 : 네이버 블로그": 1797656177
+  "[교보운용 홀로서기] 배당 15년치 1075억 투입…교보생명은 '지배력' 샀다 : 네이버 블로그": 1797656177,
+  "14일 여의도 63빌딩에서 열린 'WE CARE DREAM 저축보험 계약 체결 및 약정식'에서 안준상 함께만드는세상 상임이사(왼쪽 첫번째), 김중원 한화생명 경영지원부문장(왼쪽 여섯번째), 김순이 월드비전 국내사업 본부장(왼쪽 여덟번째) 및 관계자들이 기념촬영을 하고": 1797676590,
+  "DB생명, 소비자보호 평가 2회 연속 ‘양호’…한화생명, 상품설명서 개선": 1797676590
  },
  "news_queue": [
   {
@@ -3175,6 +3177,26 @@
    "date": "Sat, 19 Dec 2026",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ0MwNWIxNElLWmpodHM4UXJKRURNbXU2UWd1bVdCRURQMFM5SFZIQXFaWk1SZVBNSHZZSlpSWlVxVGJwTEU0bUYxM0o1ZHlETU9qbkI0X3g1b0xnTTVaUzNteTA3UVdLandndDk4eDFoTlk2NVhJUTI5el9qRnUxRlR5bWNET0JERTJUb2txcw?oc=5",
    "sort_key": "Sat, 19 Dec 2026 03:33:38 GMT"
+  },
+  {
+   "id": "news:819d6a85dcaa69c0",
+   "kind": "news",
+   "company": "한화생명",
+   "title": "14일 여의도 63빌딩에서 열린 'WE CARE DREAM 저축보험 계약 체결 및 약정식'에서 안준상 함께만드는세상 상임이사(왼쪽 첫번째), 김중원 한화생명 경영지원부문장(왼쪽 여섯번째), 김순이 월드비전 국내사업 본부장(왼쪽 여덟번째) 및 관계자들이 기념촬영을 하고",
+   "source": "전자신문",
+   "date": "Sat, 19 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMilhBBVV95cUxQWHhfT0tHMlFxX2pEbFJjbFRzN3g0NDk3Tlp0elpFTlJ0Wjk5UHpGQmlkaDZlWjdVWjdRcFRGaGpWd1BiWW1RN2VmT0VPZmZsNmJoMTc1ck9OSnJ2UFhxSG56MXV3TmlNbU9fQTA4ZUk5ODNZbl9qNVd5TUhzb3Zfa2JHQXZnd2d0QTM2dlN2WFFhX1VuMEZDRDRhQnVDTjVfMDhpcktWWnc5cjNaaHBiNGN5ZEN5Y3ZkVWo3QS1wVk9lNV9aRUQ0eTV4cER3UVJBSFFNQUQ5RWg2RUJONTROaVpVMkI1TWxjaGN1djJmU3dEYmhna3g3T0VTdXVVU21CMkNtRUtncXJJWEN4dEpISGs3QW82dEx3blBxOHU5QU1aUUU0QWpWZDhXTTdQOTZuU0h0QzFOYlpRV2Q3bFZKWTc3Z2NsUVR3THRtQk44dzAxUHBURWVlZGtJUlZUNWlDVDNYdHhSM3lqRDZKNF9STzl2ZlNTNk1nT1o4M21UdVg1NDJnQTlCY0loUDJ5TmpXVlpOOWhCVGdRNFpsTjc1bEc0aFBLY1BJWjRRTUlYWGpXMmF4cWFvekh2c2dNUVRhckZzTUp4MWVQWERhaXBkZlZzdm45dlJRM3RxclpUa2VpV0xWMThPYnM5WHJTaFNQeUNCUFhCZzZzNThFSUQwNTBXU2ZqcmE4TXpOSUlVa1drQ1FOS0lhUUJueHBtUktUVmdVMmpWR1Q5cU9QTktEMGhDcXhKMVNnT0stUDUwQ29nLWctdnh3RVVPSEZWSGZpY2dlb2RmZ1Y3cnJobTIteDFNY2h3ZU5zeENna3E1eldxeEZUelpMQnN1NGJKcFdWTlJ6UlhZMkNZVEZDTlprMmJXMWJFQlBRMkRPY3hsUWNvblhTLUh5LTFSaG5XN3daaU1lM0tIOHZQUzFVS0k5T3g4UzhDbWRTcTFSR0t3Q0d5Zk1LQ214ZWdJTGM2TzlHLVo2eW54Z0hoc2ZTdTJXeUhYMWdxenltdGYzYzRZUTlZQUJPVGZLQkN0M1BoODA3NGZhU0U0amZzUXp1Q2c5cmJRVU9fRUd4eXl5SmxwNmlLbXhIYXpRUHJDTDdQOTJqSktwWU9VWHpNcTVwLUxuTGRPYzdpZllLNldTY3FJMUFSNEg0Qkt5dVZNa2I0ZFh6akU2YlhrX2c4OFUwb2w4U3BrSVBnUjBZWmFkMDB4MjE4aFRtenhFbThXTGJoa3huQm40Z1lTbnNyT1UwbW5XN3A3MXk4YVYtS2pJUTVjT1BXUFZ2b0czSmVTSF9UZ2lxQWN6cUFFb3huTFlDSF9EckVuSHZvNjl4cHFzQzRydkwwWEg1em1wRGxZcDZ3RmZLYnF3cjNSZ1VTdy1kcDV1Wl9jZVpPR2FLYmxURm55X3Q4Y2hoMndnLXZIaGtnSmktWHJoVlNiRGxpZ0U1aXVfQkprTXYyZGhnb2FFNTBxOFFsWFEtRV9ZeDZndnlaaGI4dmxEUE9heGR4TmVXQ29hUVg2dDVwUElfY1N2bVFWN1c5V2N4dVNrZGxuSW11V2lQaGU5dFZwYV8zTElCT3V3X3libmtZcUxPVzcxTk54SnNWOUFaZTU2MVpCWXVlWWV3aTN5U2RKS0VNZmpHdEU2eFdLai1rWnhrOEhZNUFmR2NoUEM0TXozZHNnRGYtUTNJWTluUlJwR3NsLU9XVTVwMGJBeXRjdFQ4U3ljYnUtWnJsVUNOQjMwYWhfV2tmY1JJN3lOSV8xSTBUbW9iNndVbVhmNklxRm45RXVDLUFsYjZDZFJBaElCNWVlUlBaQ1hrVG1lbEp6Z04tSDhad0F3LW40UFU2MnRXZ0I3cEw1RkprNGh1UzNWUHd2TjZYcWlNd3FqaHpfd0tPajBBcjFGVzdhYlplTU1Makg1dlZxUmZFOWpxSmotVGdoZlF6Y0tESnpKeUdzSEhiSVhsVGdpOU5KanNhOTZqZDJEYk43a1hlWWFKV2UxRmlyblA0SXZYOVFRMW4tM1RMbU1iSXlISlFMcmhFSmRRelk1dEhYLXVpbGQ3TVlHbU1YYkZIY2FLbU91ZkxvZEZQUVZrcFNmUDRTeE1DN21xQXJfZUh6MXhab0ZlMFdCX3prYXFZN3JfVUVtOEdkeXRwa1ZENHZ6UHg4amRZb1lUSzR6bUZNR0IyMnE1X0xsY2F6RW1YT3h1R2ZFWWRxOWRidjAxM1Zsb1pobzBsNkpfdEdBQUlVRUYxS2xrNlAwWUl1eVZWSGU4WWZaWURiOFdhWW5PaXFnOGlHYnFnWmp4WDZEUW5XWGVLdDdYMFpVck5IblViclJlRmZkdEVKTnVkUjNDNUVQcWRJXzdTLTc1VnI0MlF2aF9Rc2FGU3cySFJ6ZERaeko2Z1VWT3MwVHpGeUU2akphbktZTmo1UlZQS3F5ZFNmQ0hGYkRlNzREbzNxc3lRSzdvaW9SNi12aVlkQk8zMklMVVlqdXlZd3V0eUZSRHJTLUduVEUzNUFTb3JSdzhfZW9QZ3MwbE1USVRraEg5Qnl2VDhwRTkxd19QUkJXOVNnd3Y5RUQ4eGx3SnZ2Qk9UczZkUmpIUXFIWThVZm1YRXpVR21VRjRBcm9ZVUNsMktteUZPYWl1a0U3Y0hsQmRxRVRFMDJ2UG1YVEIyLWEteDZoR2pUZnN0aWVaSEc5R1dMd3BvSXFWUlhvbnh5dzdkcmlPUzJiRXRPbENOR1lNSVVjak9DZ0w0TzUxYUFJRVpTS0poaGRDcWc?oc=5",
+   "sort_key": "Sat, 19 Dec 2026 08:57:30 GMT"
+  },
+  {
+   "id": "news:7cc4f9648c398511",
+   "kind": "news",
+   "company": "한화생명",
+   "title": "DB생명, 소비자보호 평가 2회 연속 ‘양호’…한화생명, 상품설명서 개선",
+   "source": "토요경제",
+   "date": "Thu, 17 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91ZHJQZ012SlNvanpPQ0JzbG5hbDRDaVdXdzBvWHNNc0JuekR2MEk5bmR6Snh5RmszZm1zcDZLRFBHdE1zbkp4Q1Q0UGxlN091dzgtd2V5Q052a1ppVEFYMNIBb0FVX3lxTFBtRVV6YlRRbjN1RDJjQWkzd1llWU90YWxjbHM4TGg0OGZjb1lfekFBenBSQWlpSFBfUjVfQ251VndUSnNGMUdXTWNYNEdrTUJkY1NjdnJhVko3V3pHTVM4UWcxTHg0cC1URjRGSHZCQQ?oc=5",
+   "sort_key": "Thu, 17 Dec 2026 14:11:52 GMT"
   }
  ],
  "initialized": true,
