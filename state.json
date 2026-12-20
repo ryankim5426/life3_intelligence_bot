@@ -1,5 +1,9 @@
 {
  "seen": {
+  "news:75b230d384817218": 1797799561,
+  "news:40feec5634973666": 1797799561,
+  "news:8d7a07dd514fdb82": 1797799561,
+  "news:603d593dda4a4c31": 1797799561,
   "news:4e09c43f1bc76b96": 1797788359,
   "news:3306ce2383dc3d78": 1797788359,
   "news:78bd1c85f3495350": 1797771320,
@@ -2995,14 +2999,9 @@
   "news:8224f949eef42ded": 1790670500,
   "news:fd39cd396ee6fabb": 1790668967,
   "news:a0d3f8b49bb2be76": 1790665378,
-  "news:fc77d7cb0536f585": 1790665378,
-  "news:a04a3e0096291619": 1790656518,
-  "news:554515536119edf2": 1790656518,
-  "news:c3cc428eb5ed195c": 1790656518,
-  "news:9c5db63bdd9cc2e7": 1790650349
+  "news:fc77d7cb0536f585": 1790665378
  },
  "stories": {
-  "아이 40명과 봉사자 40명, 미술관서 짝 이뤘다…한화생명·월드비전 오렌지 산타": 1797539414,
   "교보생명, 관계사와 AI 역량 공유⋯그": 1797551462,
   "‘삼전 효과’ 삼성생명 순익 4조 돌파...보험사 7곳 중 6곳 실적 훈풍, 미래에셋생명 홀로 역성장": 1797551462,
   "[11월 생보사 GA M/S] 한화피플라이프…한화생명 72.1% 압도적 독주, 메트라이프 8계단 급등 2위 도약": 1797551462,
@@ -3090,7 +3089,11 @@
   "삼성생명, 우리은행 잡고 3연패 탈출하며 단독 3위…이해란 22점으로 김단비와 매치업에서 승리": 1797771320,
   "[현장인터뷰] 3연패 끊어낸 삼성생명 하상윤 감독, \"수비 약속 잘 지켰다…선수들 의지가 만든 승리\"": 1797771320,
   "이해란 22점 활약…삼성생명 3위 도약": 1797788359,
-  "권혁웅·이경근 한화생명 대표, 정기보험·인출형 종신 주력 [700종신 이후 생보사 전략]": 1797788359
+  "권혁웅·이경근 한화생명 대표, 정기보험·인출형 종신 주력 [700종신 이후 생보사 전략]": 1797788359,
+  "18일 서울 강동구 신명초등학교에서 열린 교보생명의 '1사1교 금융교육'에 참여한 학생들이 수업에 참여하고 있다.(사진=교보생명)": 1797799561,
+  "17일 서울 중구 웨스틴 조선 서울에서 삼성생명이 '100년 기업 차세대 CEO 과정' 4기 수료식을 개최했다.(사진=삼성생명)": 1797799561,
+  "20일 서울 중구 웅진프리드라이프 본사에서 삼성생명과 웅진프리드라이프가 전략적 업무제휴 협약(MOU) 체결 기념촬영을 하고 있다. (사진=삼성생명)": 1797799561,
+  "[핌in아산] 삼성생명에 패배, 우리은행 전주원 감독 \"실책 너무 많아\"": 1797799561
  },
  "news_queue": [
   {
@@ -3302,6 +3305,46 @@
    "date": "Sun, 20 Dec 2026",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHNnBCb3pmb0g3M1hOeEVqdTVTTWdHYkRWRFpUbTFYUEV6SXY4UXd4QVVlRmRlUVExVEFZNWJOLWxuS0t1ZUdfQ0tackg1Q04yRGNoSWp5NXZzRlVuWmhZbE9vX0FybXFSYy1Nc19hZHVyRnpybDVUdGFuWks?oc=5",
    "sort_key": "Sun, 20 Dec 2026 15:00:00 GMT"
+  },
+  {
+   "id": "news:75b230d384817218",
+   "kind": "news",
+   "company": "교보생명",
+   "title": "18일 서울 강동구 신명초등학교에서 열린 교보생명의 '1사1교 금융교육'에 참여한 학생들이 수업에 참여하고 있다.(사진=교보생명)",
+   "source": "전자신문",
+   "date": "Sun, 20 Dec 2026",
+   "url": "https://support.google.com/websearch/answer/86640",
+   "sort_key": "Sun, 20 Dec 2026 05:47:49 GMT"
+  },
+  {
+   "id": "news:40feec5634973666",
+   "kind": "news",
+   "company": "삼성생명",
+   "title": "17일 서울 중구 웨스틴 조선 서울에서 삼성생명이 '100년 기업 차세대 CEO 과정' 4기 수료식을 개최했다.(사진=삼성생명)",
+   "source": "전자신문",
+   "date": "Sun, 20 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMi3AhBVV95cUxNM3l6ZTV3NV9sd3piTmIySGtTSnpuTXItQjNsR2hGYXFHdnVOUmFkeHdVcnc1enY5eE85LXN3bUxyaUJiZVZuNUNZQl9hbE01T0wwZHN6YXlMc05FN1F0dVJQNlpmd2xsTTVRaGY3VEFCaUdmYXRkTGVRcndvRkdSaDlvb0o1aWlWaU1mRk9aUG5xYlpLVl9lTHJYVVVfRXotQXg1N2dPb2dVaXllYkhKNmtZaF9DMGg1Y3V5dDNHZEtGa1lEd3lHUjZsQU1pQ2ROa1R2cF9rek1hc3NpMG93emJtczY1UXp6LTJ0Ry1TQ3I2YXoxRF9LMkVsWTJzUU5BNUIwLXl5RFJXanpzVFF3ZndtUGdJQWlkd1laejZIbURmX2p4bHgyMkxZbnV6cVJTdEQ0RFBhcHc5Slp2Umk2OUp1dVc3N3BlSEpFYTlwTTNrQXlQWkVSS0EzOVJfWUJMN0duRmNzLUJkajhISTB3a1dYVmJzcXk3dHM0TFdVUVJJYjJpTjdqTXZvaDhDaENKLWtxVHplWFFOblhrM2hCeU9Ld1VlY003S3I4MV9hclEteVlZcnBVaHdCTXoxelI0YnRrRzVMM20yWTRXUWYtd3h2cEpoWVhWVWZla2FTOW9qLTl6NUlfdGZ2OF9yWlRLTG9ITmxHQnI5UVp0OFlHQk5sRmNGU3JzUnZoYkE0NThNNi12emtSdFhNTnF0SHVZNndVd2tzVVNSa245T0hYaVhDYndELU1mZzZfcFN2cXdNaWJKUnhBVEcxRW1OdmdWczYwU1ktVU5YM3pScEU1LUZ0ckJDMlJpRUt4LWo5R1ZJVVBTaXlDX29qaXcyRDViakRjWnFWb1I3REJWVzBzckZEemRnMU5hb2N4bEFIdnp1aWRKRjlEa094a1ctYnpsZUJfVzNYMFhXNC1KcEY3c3B2TnFIdEpLOVRHVVpvV0VCQlJUczB1RlN2T3VwWEcyOHlNZTRxTE1IbVFaOUZ5TUp3aTdfQ1ZtYm9ESW9kUUJwRFdWY2JVMF9ZNHplTjFjbEVNQVlIX1BnNFcxdi1ZR0I3MXlNajhRQ1g2aU5ldmpQSTZGVVdNTDFsSl96d3pGMGlEOGpIX2JRUFBWMk9WNHFxamFLNG9TdXVPNUpVS004OXgyd0I2QWpBZUVXeEI4UE1VclF3V3NkX1FaNF9sSmFJbWFmVDFadmNGVzQxd1NHdXpNeUlDMEtXMzlwRmJWUHppTWRjSjZBazlfZ3JyQk9GSU9wM3JYTkhGWDBRODNQZEdmRDFLY0RMTEpadnl2ZkhxMi1mMzV1YzFDQm1EbUNlRURDbVE1Wkx1VnYtYThlQ3Z5VXJDNXZNTDFFLTNXRlJBN3NUZHFiYjZibFI3ZGRiSEZTdXl6RHNDTWY4dGlGRVNYc1FjS3BGTHd4OVo3ZXJrS291aHNZZTRTcHFsNjBWbndjOTdpYjZsOHA3TUd3TU41UFpLel9Vbkk?oc=5",
+   "sort_key": "Sun, 20 Dec 2026 18:04:40 GMT"
+  },
+  {
+   "id": "news:8d7a07dd514fdb82",
+   "kind": "news",
+   "company": "삼성생명",
+   "title": "20일 서울 중구 웅진프리드라이프 본사에서 삼성생명과 웅진프리드라이프가 전략적 업무제휴 협약(MOU) 체결 기념촬영을 하고 있다. (사진=삼성생명)",
+   "source": "전자신문",
+   "date": "Sun, 20 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMinApBVV95cUxPWmhrLU94eC1vQldlYVZ2VW5Sdkt5alpnLUh5blhQSVBreUh4UGZuMXBuVnZYU3JnR0dIZzVVMHFqMTVuS3JPUmY4UW5fRmRlcDF3bnB2VkxxUFNIaFZXTE81UHNyMjBwdmNyQkJIZ3pDSTdTN19wQzJYeGhDMGRTSS15amNHLUNoQ3lyT1BVR282NlpUcEMxbHcwZU1ZbXRha01tRmNFMGlxS05DM3pRa0ZvSWdvVllSbjBMUDF2TzJLZTV3OFF5RUZETE9RSjUzTTdPcjYwRnNTRzNMaHQxU2I5Q2RTR092bmpRQWF6NHE5eG1UcG9sREZpc2xOQXY2RUI2WW9sZThtcmxkRFcxLVRhdUZUUFpOX3E5VF9wS2dLczFOOVMwSWFBcjk1Tjg4VGk2YlplUHBaVC01NGlaMnZjTUFCWi12TzFWQzQ5MUdVdlhuS1M0d3kyZGhIS2taQWhXeUE3cG9vb2djZENmVzdvaVN4YnVRY1JYbWF1Tm5ITl9tY01zbjN0TmFUVERUaVh2WEJHdVRCOUhCUm11R3ZUZ2VUUVBJTlJsVUt4SzE2bGxYVUhxbkpXSHBBejAzTjh4dVprVXp2WlZ4MTM2SWNJaWJKLWR1TG12OW5qbFJQQzBTU2NHTlpVcFhNWGRUM3VZR3AtRUY2S2RDSDJZUWFITXFTSUNuRk1lWnVZVFBpWEdxdFZ3dDhfelppeTJlWkhlQ2tsUkdlV0JLQ2VYcnF5M2JLSDRsUGU5bzBnSGxjbVg0aDhnXzdCaTFHSlpUOVVXNkUyZFd4N0RpUDBIY3h2UXJyZlFNSUtNb1V5R0NLTnJBUm1rMWoyMlhlWEJ6TFpMWjNxVXZ6TExTSVluc3VCcUpJNFVfdlk1cVhIdnJXQ2gzVFo0dGlHaXBpTVRiWkNnVXVhbFE5bUUyTlB3RmtjQXpCLUUzdGZOdVpWRDd5dlEwRk5VVGVXTkkzelEtdnNNZGlPNm42Z3Zsdm5pOENpZ0hOQnFDSVR1bkxmOTdWMkJvNTUtTTIyak9kZ2pWT2U4MWlBLTExMnFMZHM5bVBFSGhSMjFjX0d2RmF0YjZDaFV1dEtLQlAxQmd6SFM0dUpMZXExR21yY0VaNHZ3R1FGLTNoVVpXMnpPVlM2WlhRc1dmWWw5OEt0TVVDMC1GRXcyX1BGa3FLdDFjMWJ4R1Q0UmNQQl8xU1ctSngwRFZNVjR3TW0tT29yelpfUWd6eDdOQ1JSVk5ZWGJsUE53UU1MNmNQakhGamJrQVVrNG5SOG1ZamVhY25qZU9Fb1dzN0RqMVI5UzEyeEUxc01DVjF5Vks5QUN1aXRueHF2ZXljeUFUaTVOZzVhem16TDFxcDlPdEdEM1o3SEoyOFJTRnZ0M1NjbVc0QzBuYjdUN2dqTk5CRUIxV0VUbHdjakgxbkhXTFAyS2F4aWNZREZDektJTWY5d1JHWjVwbGxLMWZXYlhvRzlYRGFVcVpVQnU1U3dMS2pkNVlOdVJWVktjR1JPRExFRGQzZDFYcS1ZQ1NlVlFCbG1XZjl6TkFSb29abHhkcHF6TGgxdWR2WkJEWG5jSnpPMHhfdHpEZDlIeDFrVG5fN3czbjR5d2xKRDhhUG1ZNjAtNTEzMTRhaFYwX2NVNVZJM1ViUldzbE5YRE9Udi0xQUtXbGNwRExxeEgzVjJEVjZHdk9VcEx1S2JpYmRDUUJYeGNrUjhpUm9WenYwTjhpeEtmUVNWMWI?oc=5",
+   "sort_key": "Sun, 20 Dec 2026 18:50:10 GMT"
+  },
+  {
+   "id": "news:603d593dda4a4c31",
+   "kind": "news",
+   "company": "삼성생명",
+   "title": "[핌in아산] 삼성생명에 패배, 우리은행 전주원 감독 \"실책 너무 많아\"",
+   "source": "뉴스핌",
+   "date": "Sun, 20 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1eUw0WmxYUjRQOGduNmp0cXVfc3R6NjdQdWVELTc1UlNrcHAyWmlzSHlmOUVtS25qTmFQQjlmVEZlZjQtZktEcGV4QjBpU2pfOHdnWFJ3V1RzbzBL?oc=5",
+   "sort_key": "Sun, 20 Dec 2026 20:00:00 GMT"
   }
  ],
  "initialized": true,
