@@ -1,5 +1,9 @@
 {
  "seen": {
+  "news:1a6205254734ce0e": 1797811073,
+  "news:d4c2129cf4b6ac82": 1797811073,
+  "news:66bad32538bce5b7": 1797811073,
+  "news:f8efacdeb8012355": 1797811073,
   "news:75b230d384817218": 1797799561,
   "news:40feec5634973666": 1797799561,
   "news:8d7a07dd514fdb82": 1797799561,
@@ -2995,24 +2999,9 @@
   "news:14cd357658f79098": 1790728534,
   "news:1eb41d0fc4c12e44": 1790707257,
   "news:9e94e205e3890ab8": 1790695804,
-  "news:93e1923c218fc7f1": 1790676224,
-  "news:8224f949eef42ded": 1790670500,
-  "news:fd39cd396ee6fabb": 1790668967,
-  "news:a0d3f8b49bb2be76": 1790665378,
-  "news:fc77d7cb0536f585": 1790665378
+  "news:93e1923c218fc7f1": 1790676224
  },
  "stories": {
-  "교보생명, 관계사와 AI 역량 공유⋯그": 1797551462,
-  "‘삼전 효과’ 삼성생명 순익 4조 돌파...보험사 7곳 중 6곳 실적 훈풍, 미래에셋생명 홀로 역성장": 1797551462,
-  "[11월 생보사 GA M/S] 한화피플라이프…한화생명 72.1% 압도적 독주, 메트라이프 8계단 급등 2위 도약": 1797551462,
-  "[11월 생보사 GA M/S] 한화라이프랩…메트라이프생명 42.5% 독주 유지, KB·삼성생명 상위권 도약": 1797551462,
-  "[11월 생보사 GA M/S] 한화생명금융서비스…KB라이프 23.3% 나홀로 20%대 선두 유지, 메트라이프·IBK연금보험 뒤이어": 1797551462,
-  "지주사 전환 추진 교보생명, 전무 승진은 준법·인사만": 1797551462,
-  "한화생명, 내년 이름값 472억 낸다…올해보다 74억↑": 1797551462,
-  "교보생명 부실 메우고 또 M&A, 신창재 '확장경영' 적신호": 1797551462,
-  "한화생명, 보험 가입부터 청구까지 고객 의견 듣고 안내문 개선 추진": 1797551462,
-  "교보생명, 베트남서 해외봉사…저소득 가정 주택 4채 건립": 1797551462,
-  "체험 행사·해외 봉사·지역 나눔까지…빙그레·교보생명·고려아연·소노인터내셔널 등 연말 소식 모아보니": 1797551462,
   "교보생명, 퇴직연금 평가 보험업계 1위…10년 수익률도 선두": 1797569213,
   "스타트업 육성 힘준 보험사...삼성금융·교보생명·DB손보, '신성장동력·디지털생태계' 주도권 확보에 속도": 1797569213,
   "교보생명, 퇴직연금 선두 굳혀…50년 운용력·DC형 수익률 ‘쌍끌이’": 1797569213,
@@ -3093,260 +3082,12 @@
   "18일 서울 강동구 신명초등학교에서 열린 교보생명의 '1사1교 금융교육'에 참여한 학생들이 수업에 참여하고 있다.(사진=교보생명)": 1797799561,
   "17일 서울 중구 웨스틴 조선 서울에서 삼성생명이 '100년 기업 차세대 CEO 과정' 4기 수료식을 개최했다.(사진=삼성생명)": 1797799561,
   "20일 서울 중구 웅진프리드라이프 본사에서 삼성생명과 웅진프리드라이프가 전략적 업무제휴 협약(MOU) 체결 기념촬영을 하고 있다. (사진=삼성생명)": 1797799561,
-  "[핌in아산] 삼성생명에 패배, 우리은행 전주원 감독 \"실책 너무 많아\"": 1797799561
+  "[핌in아산] 삼성생명에 패배, 우리은행 전주원 감독 \"실책 너무 많아\"": 1797799561,
+  "[올해의 CEO] 홍원학 삼성생명 사장, 사상 최대 순이익 달성": 1797811073,
+  "'1Q 터진 최예슬→4Q 끝낸 미야사카' 삼성생명의 단독 3위 만든 숨은 주역들": 1797811073,
+  "준비금 규제 풀리면 현대해상·한화생명 연말 배당 재개": 1797811073
  },
- "news_queue": [
-  {
-   "id": "news:e1db1a941644b681",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "25일 서울 종로구 교보생명빌딩 대산홀에서 (왼쪽부터)백순근 서울대 교육학과 교수(심사위원장), 부은희 청소년과나란히 이사장, 송경애 월계초등학교 교장, EBS 문해력 시리즈 황별이 작가와 민정홍 PD, 최화정 교보교육재단 이사장이 제28회 교보교육대상 시상식",
-   "source": "전자신문",
-   "date": "Sun, 20 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiqxFBVV95cUxOVVE4N19QVEZZb1RIUnF0VEN3b19qR0NlSnFPUE5KNi1lZklOYjhocmpvUXdoWGg4R25xWUcyZTc5czl4alRkZnFleUxWMXZWWmVaNUJ5RlptT3VpWU11MHVqZ0JUQWJRU2E0REQ3SVlONnNpXy1HMHRTY1F2Q0FBUTA5c0tnbzd6dXdwMndEanpyd2VfVmtWUFBmckdTalFGRFdKQ0trU1ZjY3VYeElEOUtYc1ZDTUsyOENGXzByRmJTQjVUcGs2X18xT1p3QVVDczFTbzk2cm9Cb2tBVVBwQWhyX3ZfQk1WRDA4MGNReXIzWFVBNlQtM2lUYUwxQnBNVnlvcll0UDdQdGkwQ2ZmOTA1Mlk5Q2hPWWxFclU4RHZoS01LMm9VZWJlZTctSXFlbm14MHBoOWJSNFpybkkwZVFpZXJiMFljU0ZPT2RLOWlETzBYUzR6UEZ5TGZQMjJYOEd2cjBTSnY1LVF1bEdycnlSdlhvdGhDYlFlZUdPaS1FQVJrLTlUdVgwT0tzOGtnc1VyRUh5bFRYSGFFamcwUFV5UjZwU0lPajk5aHpkTGJPbUZUUkR3bDVqdDEwUXdYN1JLTkFsa0MzQ3pNRnZKQU9NSThWQmdjZ0ktQ1BtM2RTWGtTSl9QenhwWlBMUEVaMEV0MUNpb1JJZnZkQ1NMVHhoNVJnUVBabzJEQ2RZdVlTd2x2aFJnTVUzd3ROcmRNUk4xcmdIR0FnRlpHcV9MTUg2WDNnQm1JVTlDR3ZaaGUwN1VPV2NXcWZrbzdFd3Jjd0FqU24zYXczSVAxUnRBcTNWa1o2alBlZTRjektYUHVGQVVubmNEWEgxTjYwXzRWN2F5d0paOVFiUzd6Wk1VNzU3LWxzeTM5NEM5NHk1VTV4bkdDTEpISUtFZHNBNFZMdVhJUENza0JVWk5hNC03VFRyVGpCblNjSF9FVGIyLVdXM0dvV2hfUzRodzhDNE5CYldSVTlwbW5LNVZoWUtWU1c0dzIyNnN6Vk1rN1ZFdGY4T19FODFWb0VCZUotVXA4ZUJTemJCN1VYaWhvcW5YdkpzNlUtMmQ2dmFLcEpjR0UxTjRqRmhyc2RJUVZwbndhXzd2UmFheUZQa1lfMGtOTTM4aDdKRWpCaTNGWHhiYTNmTTVLMW1ZUFA0YzZhaHlnUjUwbEh4TUdnVjhmR1NrN1JZZ3FyVU8yM3ZzRXowanZUYW1xTmFUWE5OQk02UVIxeTRLVDU5UXlaS0thMXBQUjNLaVlwRjBmSUJtS2l0X3k0NDhPQnZWTmVJN0U5ekk5QTZXRm5tX0Rqa3FPVUNBOXhma09XdUljeUVyeGphRGVPWUkyWEx6YzB0SXA2YTQzZDVad3JremNyUk5lcXVEeVlidE43N1NmTkNfbUw4SlpOcmItT1hYeWZSbzlnUDlOOHczNUUtTTVySzd5cWM5aUpzQ1RqVExUc3ROUFBoaXVvUzVsaVltal9lUkJ2YlozQlVzRV9faWZfNGtzb0taVFdEckwwdGhaSDZDYU9wdjVhLUl6TTZBSUtpT1QxaFN2bFZUOXJNNGk0ZEVfOUNPaGwxeDdIN1ljYlJBVkRpaGlQUjBPNTdJNWtVXzRmajc5QXhROGZvcldIY0JWRW9wZmFMRk9VQWtVUUZXZE5jTEJ2dTR3M0JIRkpENklLZ25wTEpCR2NFNWVON0ZoRGg3c1RhSjdFRk9rbTY4VEZmQWc1M2VYREJZblRIQW5sX3F5ZWxjNHZRcjMtRzdNcmdqRnpRMzVMeWVxOVpLTzhUVW1PTlRWRnRQejhWVnBad3VpQ2Fpc0tzYjMxSm5JbEZxMUhacVR6WU1ONS1VekFlR3pFMjctSm9VTC1CSkV0dTVIaW9zUkM5UWxRZ0ZuLUZRQ3hkOUxDZEh5dnotd0d0SjI4bVU3dE1zbXY1OEJRTFpCa0JLX2VFVWpLNjlKZzZtVFRyUXBZOWhmZTJKbFgwbzlpLWpvc1pqQzZrRGt4WC1vV29sSlJVUTkxbXotd3RiX2Qxa3hPemY1ak1Dc3JUX3BYRDU5NWRyLVFIYllxVFNFYk83SWwwS2Q2MVhLT1R0cDF4cWIyUlctNzA3cFFJbDZld0NVVUp0aWRNZ3JIYW80OVlmTVZYWEZiVlI4dmhmMTIzSGs3Nm5YVlkyY214dnVqMTR0VF8zeERRR2xuR2tBN0tVQ3ZzTlY2bWxOYzFWM3VvY2xJUDRISTJ0ejR5QktjRFFVY052WjItZEsxNXAxcUd6em5DRTVYbWdOdHhQenFXUGNxNHc5cUplZ0JQMzl0RzA2bmc0aDM0aDMtaktpZ1RHVUExdUhQZUxhb1dsSFp1c1BaYkJvaUJ5cGYwN1R6U2JxcEpTakZjeXNUM3hNS3VocXk1azFQREpYamRwWVpVbEl5X0JrV0ppbldDaDQ2dDFCXzVvZm9PV3RNZ1hXWVRzNXozMVFyUUs4UmpRTGZmT1pHZUhGVDc1MFBtUjQ0dHAtR2RJc2ZWNWhGMXYydnF4UV9OTHU0TFJSZllGdlJwb2FYUU44SHY4b3VWRmNfa3BFS3liUjJERnUwaFk0ckNMWklMX1VjdnBpeVdBdjUwNWNCNXFwUFNjdElpXzFJUWxwajRlMHU0NXZjYUF1d1hYeWltM2hvcTlJT2dmQm1RWDVhbUZnNEh6cU9fdUJSOU9SZ0JMUzhwYld0MUVoTXJ3VDkzUVdUcXRERC1xRzRwQUN2cGUzR3Vaa05RanlldHU5M05hQ3JCdVpuSHBHQkg3V3F0N0RUazZ6dWpUZFFuLWxGNFJNWE81MV82Mi1jVGh3ZU1DOGxQSm1Lay1VRnhaQVlZQllzYzdLOVlYbVp6XzVpVFpId2hpMGh1bEJrZVdtZDN4RngtcV9fR25KNDJ0bjFSWUpCYmJvYk0yLVhZbTlvdVF2dGVDV1BnZDd6Q19qVUxrd084MA?oc=5",
-   "sort_key": "Sun, 20 Dec 2026 02:49:50 GMT"
-  },
-  {
-   "id": "news:17e117acbeac685a",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "[보험브리핑]NH농협생명·현대해상·라이나생명·교보생명",
-   "source": "메트로신문",
-   "date": "Sun, 20 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TeWtFM0xUN1IzUmlLYmJGb01ES1RuOG9ENjliM1BhaWR3Ykp3YjlHamN2MDk3alVoeDN1UjRUWDQ2eWpoTFBsMFpUTkk5UGVkcjJoaDh4TFR3SGlBNHk4Rw?oc=5",
-   "sort_key": "Sun, 20 Dec 2026 03:33:35 GMT"
-  },
-  {
-   "id": "news:78bd1c85f3495350",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "[웜업터뷰] 삼성생명 하상윤 감독 “나나에게 새깅은 안 한다”",
-   "source": "점프볼",
-   "date": "Sun, 20 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wR2dGUGc1VE1RV2I4UEh3Ym1TRjlhMmhVWm9hTG9qa040NW1vZ25EdFNQaUFtNjRULU9ZbExqaDIyVXlteXo3NXpndmxSNk9aNDQ2S0RfWHFycVVHYjl2WEZLZ2dBemdKRnBWOU5sZGtGRFJM?oc=5",
-   "sort_key": "Sun, 20 Dec 2026 04:36:29 GMT"
-  },
-  {
-   "id": "news:51c7b54302d8c107",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "[핌in아산] 원정서 연패 탈출 노리는 삼성생명 하상윤 감독 \"이해란, 김단비와 붙이지 않을 것\"",
-   "source": "뉴스핌",
-   "date": "Sun, 20 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Wa0JEd0h0cWRaQXFvTHNlNzNSb3U2TU8tRDZlUnEyekRidDl2enJOVnBMWlpvRjdyVDBCMk5wZXFsTHZ1XzF3SzJZLTdJbE1felNsS0RsbEtRRHNY?oc=5",
-   "sort_key": "Sun, 20 Dec 2026 06:52:00 GMT"
-  },
-  {
-   "id": "news:9b10fd5d23ab0960",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "[BK 리뷰] 이해란의 ‘빛바랜 활약’ 끝! 삼성생명, 우리은행 잡고 3연패 탈출",
-   "source": "바스켓코리아",
-   "date": "Sun, 20 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYZkFEUVF1NTdOd3pUR3dsLXM5aEpnbzFCdTNIeE5WaDFQeDk4cGR2cW9GanJBSkkwS0R0cV91d0piejNXVnpCZERndEt3eFVMZEEtWk94UTh0ZTQ4S2cwNGtHYVh4d2tfbjNLczFHVHBqY0xsdVg4?oc=5",
-   "sort_key": "Sun, 20 Dec 2026 08:56:02 GMT"
-  },
-  {
-   "id": "news:c9810d4985e513cc",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "‘연패 탈출’ 접전 끝에 승리한 삼성생명, 우리은행 잡고 단독 3위 도약",
-   "source": "루키",
-   "date": "Sun, 20 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjdkxSdjh5T09ENjhMZFYtZ0daeDR2U2J5eHRrNlQ0SUVHWmJoZTVXTVVGODdXT0hTaURlbzdJRFgxVHBwT2xnWlRHUjV4WHl6UmxoRmhwdWo3Q1Q0Uk5HV2tMN1pXeWs?oc=5",
-   "sort_key": "Sun, 20 Dec 2026 08:59:57 GMT"
-  },
-  {
-   "id": "news:cde6fce91dd1f637",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "삼성생명, 우리은행 꺾고 단독 3위…이해란 통산 2000점 돌파",
-   "source": "뉴시스",
-   "date": "Sun, 20 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vVHRqRERPN0VpTzZHTFNzek5YbFlGVkNWZmtMSWZpYWhldEdqUzVPN1hROTFzM1pSeXloT3JRWVJiWEZ2cFlraXFiWVA2LXRZZUM5TkpIQ1lEUmM2MlNhbdIBeEFVX3lxTE1nUkZIajVBcnJWSkhxMFk4TWJHZWVteXRYeVV4OUwtZ1hhd3lnR20wV3dKRlNPcGx0Q3RDX0ZWMVphVHBWSGFTV1E5cUctWWpoaTh3NWd3aW5JMW9zUFNNcG96Q2FjcU9wZ3c5S2s0LWh2a1d5VjRJcg?oc=5",
-   "sort_key": "Sun, 20 Dec 2026 09:10:28 GMT"
-  },
-  {
-   "id": "news:c011189dc2c31c90",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "[AI상보] '이해란 22점' 삼성생명, 우리은행 68-58로 꺾고 단독 3위",
-   "source": "뉴스핌",
-   "date": "Sun, 20 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxeWVRVVJadDB2M09sTlJSdFZnMjQyblZhcV9pekhSZ2xUVXkwTmNvQy1xSHNLQUpnc3VXMzM3dzUzQjE1UllwV3VFS1hPcWF2SEJyUGJ2NkNTYWtO?oc=5",
-   "sort_key": "Sun, 20 Dec 2026 09:21:00 GMT"
-  },
-  {
-   "id": "news:de07f44488315b05",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "삼성생명 3연패 끊었다…우리은행은 공동 3위서 5위로",
-   "source": "재경일보",
-   "date": "Sun, 20 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5lTGo2OUI0aWx3MnVmNmkyc3BUU1ItNWRvbGRDUWlDQ25RbFNqN1NOYWhUVWNhR0tscFdycllMYWlhaTlBOE83ZWFSVQ?oc=5",
-   "sort_key": "Sun, 20 Dec 2026 09:36:16 GMT"
-  },
-  {
-   "id": "news:aac3d60bfe0ffcdb",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "역시 해란트! 이해란 22점 대폭발…삼성생명 3연패 탈출→단독 3위 등극 [SD 아산 스타]",
-   "source": "스포츠동아",
-   "date": "Sun, 20 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4YkFTaFZYUW1pOExqeTMyLTRYLThoQkRJVFk1UVNFQmZSX3Z4X1RscWtObXJ3SDhfMDJEUzhXV2EwUnFGTldtYlZTNlAzMDdfSXZiNG82UnAxbFMzUy1BaHBZMWdkbUJDNDdDeUVTdlJtdw?oc=5",
-   "sort_key": "Sun, 20 Dec 2026 09:42:45 GMT"
-  },
-  {
-   "id": "news:42528879c3f674e7",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "'22점+통산 2000점 돌파' 삼성생명 간판 이해란 \"단비 언니 앞에서는 어린 아이가 되는...\"",
-   "source": "점프볼",
-   "date": "Sun, 20 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EUDBkMDB0eUtsbWI1bk41TnZ2aWc2SUZFMWEzSVB3UTdQR0gzcF9vNU9ESmh4T2NNbTQzZERjNGFGRXJaSXBkQWk2TnNrd3h1R1pIV3Zqd2M3RVl5S1p1c2JZdEZWMVdkbncxU2ZlSHY?oc=5",
-   "sort_key": "Sun, 20 Dec 2026 09:46:45 GMT"
-  },
-  {
-   "id": "news:5e37deee54c9fa85",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "[승리뷰] ‘3연패 탈출’ 하상윤 삼성생명 감독, “내가 한 게 별로 없다(웃음)”",
-   "source": "바스켓코리아",
-   "date": "Sun, 20 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vdW5mWWliNE1VRUJNcW1TbEZWa2hvNFNMaC1Jc2lqQmtRZHlVS3lybzRKR0lZclNqVWpDQmlwcV9rQ0dxUS12bjRrbUNPakplenNhLWV3dm9FNlZ2bklKOEFwVEVRVl9vaHRZQl9QMFpLdjUzaU5B?oc=5",
-   "sort_key": "Sun, 20 Dec 2026 09:51:42 GMT"
-  },
-  {
-   "id": "news:734cc89e6307c90a",
-   "kind": "news",
-   "company": "교보생명 · 한화생명",
-   "title": "[보험] 교보생명, 베트남 저소득층 주택 건립…한화생명, 고객패널 320명 의견 수렴…삼성화재, 불법사금융 근절 캠페인",
-   "source": "웹이코노미",
-   "date": "Sun, 20 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTc0ZRd1ItNDZaTmFQM3V2Qklra3pZTFhrSXpzbjNYWnpLaUJkZzl2dzFPQ05SMERUNjB4aFg4aEhiSTU1ZVI4TkZ2ZmJPSUJfVG82R0hYSW92NHNtN0MzV3hZNmM5bTVSeDY0VkFXVldPUQ?oc=5",
-   "sort_key": "Sun, 20 Dec 2026 09:52:02 GMT"
-  },
-  {
-   "id": "news:a5d9d5f659f69a12",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "'이해란 22점 맹폭·통산 2,000득점 달성' 용인 삼성생명, 아산 원정서 우리은행 68-58 격파…3연패 끊고 단독 3위 점프",
-   "source": "데일리스포츠한국",
-   "date": "Sun, 20 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fZXZvbEctMVBpY21SU2R1WklxVHBhYjdNQVNFTzV6OHpRRk11VmVmYzJ3eWdldFYwN19QbGw4QmhPN1BxUGdSbXFmZTZIX3hhcUU0U1YyWnluaHZTc1BDVnlocG1OaVFVUGVxQjFFbm9sV3pKc0FfOW8ta9IBf0FVX3lxTE15dWEza3RvNG1kRjZxeEhoNXl2WllzNm5Jekw5NDN1dHdINjMxZnc0WTRwdjV4TVhweDB3UVU4RnBMRUtXQVA5cHpaXzV1VmRHLTQtNEJuOHZEaHNFSFpEQnRuMlRZamdLanU5S05jNWlGc3Y4clJReWVKYXVCcHM?oc=5",
-   "sort_key": "Sun, 20 Dec 2026 10:01:51 GMT"
-  },
-  {
-   "id": "news:a5ff4dd776f4d5bd",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "삼성생명 3연패 탈출…우리은행 68-58 제압",
-   "source": "재경일보",
-   "date": "Sun, 20 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tQkVEanA4ckVIeXBxa0NhcDdPR0lTTktmNkFaR1NMazVwOE05aDVTZnJ5Z0s3SlhwbDJvcXJWUGRYQ0UwaDJFWGducw?oc=5",
-   "sort_key": "Sun, 20 Dec 2026 10:10:49 GMT"
-  },
-  {
-   "id": "news:7bcb430902351f2a",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "'통산 2000득점' 이해란, 22득점 맹활약... 삼성생명 3연패 탈출",
-   "source": "머니투데이",
-   "date": "Sun, 20 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fa2Fwa2Y4LWNXSy1pTXh1cXZNSlMyRlFCMlI3QXE4cGtCUlFnLUNEdGhTdlN5U1MzdHVxUElMS0JJRkxpWElWdEU3Vi00clNLTnZ2WEhZWmoxUnZXUklCWmZIYjZxWlFobXfSAW9BVV95cUxPRlpJSGVLYWMzQVFCcUZFR3pOdTY4aWdyaUpYMjlaR2lOTGlGUzIxcXEwMDJ1UGk2Yl9HQUU5bzZ0bXE5M1NHNmdKYmRiVGljeS03MU1QcER0NERTOUc5cm9nV0w5blZGUVVIcWhaTXc?oc=5",
-   "sort_key": "Sun, 20 Dec 2026 10:19:42 GMT"
-  },
-  {
-   "id": "news:a706e85de1e71a3a",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "삼성생명, 우리은행 꺾고 3연패 탈출…이해란 22득점·모모나 막판 3점포",
-   "source": "국제뉴스",
-   "date": "Sun, 20 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uQjhiY2x0OFdhcU5MTnpJSmR0aFFPekVfUmNRS2dnQ3I5ZWhhUm5rcUdlU192aEJjMU0zWnl3T0ZkT1hBLVBBVFQ4UXAtMlExTnZOYnVsdnRYZFFKNmk0OF9KdUdnMDlUTWFiMkJR?oc=5",
-   "sort_key": "Sun, 20 Dec 2026 11:01:52 GMT"
-  },
-  {
-   "id": "news:a3263c59f0f70ba7",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "삼성생명, 우리은행 잡고 3연패 탈출하며 단독 3위…이해란 22점으로 김단비와 매치업에서 승리",
-   "source": "조선일보",
-   "date": "Sun, 20 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZFZvNDYzSHhqTEJYVU5KUGM2MkZ4b3dBSmswWl9WbDd1YXl2RWxRcWE1ekVsakRBeUMzQXd2bkEtZEk4ZEVzdkttWThQQmJydmhqOENvR1B5cnJXWEVqc1pXVFdvYzBWYmhDcERSdHlJNG94WXRORS1NR3B3dTBlRkpzMzdlUQ?oc=5",
-   "sort_key": "Sun, 20 Dec 2026 11:03:00 GMT"
-  },
-  {
-   "id": "news:d3fe85b39dfebdf7",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "[현장인터뷰] 3연패 끊어낸 삼성생명 하상윤 감독, \"수비 약속 잘 지켰다…선수들 의지가 만든 승리\"",
-   "source": "조선일보",
-   "date": "Sun, 20 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRFBldDFmUXZxQ3FmUkhobF9YZUJDNGIwbTdULVVxQThKYWlYMmJZazJ4S0c0dVhnNlN0cmh0c25Ocl9vWG9qRkw1SFdIY25OZjYxX0N5WW5Lb2QyX3dVdWlLcHlVOTBsRDVfT1B6YjJIT1VYM0Q2Z3czUXAwZjZwTzBvdWlVdw?oc=5",
-   "sort_key": "Sun, 20 Dec 2026 11:25:00 GMT"
-  },
-  {
-   "id": "news:4e09c43f1bc76b96",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "이해란 22점 활약…삼성생명 3위 도약",
-   "source": "재경일보",
-   "date": "Sun, 20 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5OSlNEYWpzQkhvQVhabUFGeF9ST1Nkc0RaLVkzaXZVRkZiVzlZVWpIUlBXdGU2MG1Eb3ZXSWpOa3F2bkpBVWd5S2N1Zw?oc=5",
-   "sort_key": "Sun, 20 Dec 2026 11:18:47 GMT"
-  },
-  {
-   "id": "news:3306ce2383dc3d78",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "권혁웅·이경근 한화생명 대표, 정기보험·인출형 종신 주력 [700종신 이후 생보사 전략]",
-   "source": "한국금융신문",
-   "date": "Sun, 20 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHNnBCb3pmb0g3M1hOeEVqdTVTTWdHYkRWRFpUbTFYUEV6SXY4UXd4QVVlRmRlUVExVEFZNWJOLWxuS0t1ZUdfQ0tackg1Q04yRGNoSWp5NXZzRlVuWmhZbE9vX0FybXFSYy1Nc19hZHVyRnpybDVUdGFuWks?oc=5",
-   "sort_key": "Sun, 20 Dec 2026 15:00:00 GMT"
-  },
-  {
-   "id": "news:75b230d384817218",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "18일 서울 강동구 신명초등학교에서 열린 교보생명의 '1사1교 금융교육'에 참여한 학생들이 수업에 참여하고 있다.(사진=교보생명)",
-   "source": "전자신문",
-   "date": "Sun, 20 Dec 2026",
-   "url": "https://support.google.com/websearch/answer/86640",
-   "sort_key": "Sun, 20 Dec 2026 05:47:49 GMT"
-  },
-  {
-   "id": "news:40feec5634973666",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "17일 서울 중구 웨스틴 조선 서울에서 삼성생명이 '100년 기업 차세대 CEO 과정' 4기 수료식을 개최했다.(사진=삼성생명)",
-   "source": "전자신문",
-   "date": "Sun, 20 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMi3AhBVV95cUxNM3l6ZTV3NV9sd3piTmIySGtTSnpuTXItQjNsR2hGYXFHdnVOUmFkeHdVcnc1enY5eE85LXN3bUxyaUJiZVZuNUNZQl9hbE01T0wwZHN6YXlMc05FN1F0dVJQNlpmd2xsTTVRaGY3VEFCaUdmYXRkTGVRcndvRkdSaDlvb0o1aWlWaU1mRk9aUG5xYlpLVl9lTHJYVVVfRXotQXg1N2dPb2dVaXllYkhKNmtZaF9DMGg1Y3V5dDNHZEtGa1lEd3lHUjZsQU1pQ2ROa1R2cF9rek1hc3NpMG93emJtczY1UXp6LTJ0Ry1TQ3I2YXoxRF9LMkVsWTJzUU5BNUIwLXl5RFJXanpzVFF3ZndtUGdJQWlkd1laejZIbURmX2p4bHgyMkxZbnV6cVJTdEQ0RFBhcHc5Slp2Umk2OUp1dVc3N3BlSEpFYTlwTTNrQXlQWkVSS0EzOVJfWUJMN0duRmNzLUJkajhISTB3a1dYVmJzcXk3dHM0TFdVUVJJYjJpTjdqTXZvaDhDaENKLWtxVHplWFFOblhrM2hCeU9Ld1VlY003S3I4MV9hclEteVlZcnBVaHdCTXoxelI0YnRrRzVMM20yWTRXUWYtd3h2cEpoWVhWVWZla2FTOW9qLTl6NUlfdGZ2OF9yWlRLTG9ITmxHQnI5UVp0OFlHQk5sRmNGU3JzUnZoYkE0NThNNi12emtSdFhNTnF0SHVZNndVd2tzVVNSa245T0hYaVhDYndELU1mZzZfcFN2cXdNaWJKUnhBVEcxRW1OdmdWczYwU1ktVU5YM3pScEU1LUZ0ckJDMlJpRUt4LWo5R1ZJVVBTaXlDX29qaXcyRDViakRjWnFWb1I3REJWVzBzckZEemRnMU5hb2N4bEFIdnp1aWRKRjlEa094a1ctYnpsZUJfVzNYMFhXNC1KcEY3c3B2TnFIdEpLOVRHVVpvV0VCQlJUczB1RlN2T3VwWEcyOHlNZTRxTE1IbVFaOUZ5TUp3aTdfQ1ZtYm9ESW9kUUJwRFdWY2JVMF9ZNHplTjFjbEVNQVlIX1BnNFcxdi1ZR0I3MXlNajhRQ1g2aU5ldmpQSTZGVVdNTDFsSl96d3pGMGlEOGpIX2JRUFBWMk9WNHFxamFLNG9TdXVPNUpVS004OXgyd0I2QWpBZUVXeEI4UE1VclF3V3NkX1FaNF9sSmFJbWFmVDFadmNGVzQxd1NHdXpNeUlDMEtXMzlwRmJWUHppTWRjSjZBazlfZ3JyQk9GSU9wM3JYTkhGWDBRODNQZEdmRDFLY0RMTEpadnl2ZkhxMi1mMzV1YzFDQm1EbUNlRURDbVE1Wkx1VnYtYThlQ3Z5VXJDNXZNTDFFLTNXRlJBN3NUZHFiYjZibFI3ZGRiSEZTdXl6RHNDTWY4dGlGRVNYc1FjS3BGTHd4OVo3ZXJrS291aHNZZTRTcHFsNjBWbndjOTdpYjZsOHA3TUd3TU41UFpLel9Vbkk?oc=5",
-   "sort_key": "Sun, 20 Dec 2026 18:04:40 GMT"
-  },
-  {
-   "id": "news:8d7a07dd514fdb82",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "20일 서울 중구 웅진프리드라이프 본사에서 삼성생명과 웅진프리드라이프가 전략적 업무제휴 협약(MOU) 체결 기념촬영을 하고 있다. (사진=삼성생명)",
-   "source": "전자신문",
-   "date": "Sun, 20 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMinApBVV95cUxPWmhrLU94eC1vQldlYVZ2VW5Sdkt5alpnLUh5blhQSVBreUh4UGZuMXBuVnZYU3JnR0dIZzVVMHFqMTVuS3JPUmY4UW5fRmRlcDF3bnB2VkxxUFNIaFZXTE81UHNyMjBwdmNyQkJIZ3pDSTdTN19wQzJYeGhDMGRTSS15amNHLUNoQ3lyT1BVR282NlpUcEMxbHcwZU1ZbXRha01tRmNFMGlxS05DM3pRa0ZvSWdvVllSbjBMUDF2TzJLZTV3OFF5RUZETE9RSjUzTTdPcjYwRnNTRzNMaHQxU2I5Q2RTR092bmpRQWF6NHE5eG1UcG9sREZpc2xOQXY2RUI2WW9sZThtcmxkRFcxLVRhdUZUUFpOX3E5VF9wS2dLczFOOVMwSWFBcjk1Tjg4VGk2YlplUHBaVC01NGlaMnZjTUFCWi12TzFWQzQ5MUdVdlhuS1M0d3kyZGhIS2taQWhXeUE3cG9vb2djZENmVzdvaVN4YnVRY1JYbWF1Tm5ITl9tY01zbjN0TmFUVERUaVh2WEJHdVRCOUhCUm11R3ZUZ2VUUVBJTlJsVUt4SzE2bGxYVUhxbkpXSHBBejAzTjh4dVprVXp2WlZ4MTM2SWNJaWJKLWR1TG12OW5qbFJQQzBTU2NHTlpVcFhNWGRUM3VZR3AtRUY2S2RDSDJZUWFITXFTSUNuRk1lWnVZVFBpWEdxdFZ3dDhfelppeTJlWkhlQ2tsUkdlV0JLQ2VYcnF5M2JLSDRsUGU5bzBnSGxjbVg0aDhnXzdCaTFHSlpUOVVXNkUyZFd4N0RpUDBIY3h2UXJyZlFNSUtNb1V5R0NLTnJBUm1rMWoyMlhlWEJ6TFpMWjNxVXZ6TExTSVluc3VCcUpJNFVfdlk1cVhIdnJXQ2gzVFo0dGlHaXBpTVRiWkNnVXVhbFE5bUUyTlB3RmtjQXpCLUUzdGZOdVpWRDd5dlEwRk5VVGVXTkkzelEtdnNNZGlPNm42Z3Zsdm5pOENpZ0hOQnFDSVR1bkxmOTdWMkJvNTUtTTIyak9kZ2pWT2U4MWlBLTExMnFMZHM5bVBFSGhSMjFjX0d2RmF0YjZDaFV1dEtLQlAxQmd6SFM0dUpMZXExR21yY0VaNHZ3R1FGLTNoVVpXMnpPVlM2WlhRc1dmWWw5OEt0TVVDMC1GRXcyX1BGa3FLdDFjMWJ4R1Q0UmNQQl8xU1ctSngwRFZNVjR3TW0tT29yelpfUWd6eDdOQ1JSVk5ZWGJsUE53UU1MNmNQakhGamJrQVVrNG5SOG1ZamVhY25qZU9Fb1dzN0RqMVI5UzEyeEUxc01DVjF5Vks5QUN1aXRueHF2ZXljeUFUaTVOZzVhem16TDFxcDlPdEdEM1o3SEoyOFJTRnZ0M1NjbVc0QzBuYjdUN2dqTk5CRUIxV0VUbHdjakgxbkhXTFAyS2F4aWNZREZDektJTWY5d1JHWjVwbGxLMWZXYlhvRzlYRGFVcVpVQnU1U3dMS2pkNVlOdVJWVktjR1JPRExFRGQzZDFYcS1ZQ1NlVlFCbG1XZjl6TkFSb29abHhkcHF6TGgxdWR2WkJEWG5jSnpPMHhfdHpEZDlIeDFrVG5fN3czbjR5d2xKRDhhUG1ZNjAtNTEzMTRhaFYwX2NVNVZJM1ViUldzbE5YRE9Udi0xQUtXbGNwRExxeEgzVjJEVjZHdk9VcEx1S2JpYmRDUUJYeGNrUjhpUm9WenYwTjhpeEtmUVNWMWI?oc=5",
-   "sort_key": "Sun, 20 Dec 2026 18:50:10 GMT"
-  },
-  {
-   "id": "news:603d593dda4a4c31",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "[핌in아산] 삼성생명에 패배, 우리은행 전주원 감독 \"실책 너무 많아\"",
-   "source": "뉴스핌",
-   "date": "Sun, 20 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1eUw0WmxYUjRQOGduNmp0cXVfc3R6NjdQdWVELTc1UlNrcHAyWmlzSHlmOUVtS25qTmFQQjlmVEZlZjQtZktEcGV4QjBpU2pfOHdnWFJ3V1RzbzBL?oc=5",
-   "sort_key": "Sun, 20 Dec 2026 20:00:00 GMT"
-  }
- ],
+ "news_queue": [],
  "initialized": true,
- "last_digest": "2026-12-20"
+ "last_digest": "2026-12-21"
 }
