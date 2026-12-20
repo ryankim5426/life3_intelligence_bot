@@ -1,5 +1,7 @@
 {
  "seen": {
+  "news:4e09c43f1bc76b96": 1797788359,
+  "news:3306ce2383dc3d78": 1797788359,
   "news:78bd1c85f3495350": 1797771320,
   "news:51c7b54302d8c107": 1797771320,
   "news:9b10fd5d23ab0960": 1797771320,
@@ -2997,19 +2999,9 @@
   "news:a04a3e0096291619": 1790656518,
   "news:554515536119edf2": 1790656518,
   "news:c3cc428eb5ed195c": 1790656518,
-  "news:9c5db63bdd9cc2e7": 1790650349,
-  "news:671b151b39c6596b": 1790649355,
-  "news:ff49d547a7b145e1": 1790648349
+  "news:9c5db63bdd9cc2e7": 1790650349
  },
  "stories": {
-  "[장중수급포착] 삼성생명, 기관 5일 연속 순매수행진... 주가 +5.91%": 1797523211,
-  "성촌의집, 교보생명 경인권역과 장애인거주시설 지원 나서…후원금 200만원 전달받아": 1797523211,
-  "코스피, 2%대 상승에 5100선 회복...SK하이닉스, 삼성생명 등 상승": 1797523211,
-  "한화생명, 고객패널 의견 반영해 보험 서비스 개선 나서": 1797523211,
-  "삼성생명·화재 연금상품, 모니모서 한눈에": 1797523211,
-  "한화생명, 건강보험 상품설명서에 암 분류 그림 추가": 1797523211,
-  "한화생명, 고객패널 의견 반영해 암 분류 안내 개선": 1797523211,
-  "코스피 2.26% 상승 5,153…SK하이닉스 5.8%·삼성생명 7.5% 상승": 1797523211,
   "아이 40명과 봉사자 40명, 미술관서 짝 이뤘다…한화생명·월드비전 오렌지 산타": 1797539414,
   "교보생명, 관계사와 AI 역량 공유⋯그": 1797551462,
   "‘삼전 효과’ 삼성생명 순익 4조 돌파...보험사 7곳 중 6곳 실적 훈풍, 미래에셋생명 홀로 역성장": 1797551462,
@@ -3096,7 +3088,9 @@
   "'통산 2000득점' 이해란, 22득점 맹활약... 삼성생명 3연패 탈출": 1797771320,
   "삼성생명, 우리은행 꺾고 3연패 탈출…이해란 22득점·모모나 막판 3점포": 1797771320,
   "삼성생명, 우리은행 잡고 3연패 탈출하며 단독 3위…이해란 22점으로 김단비와 매치업에서 승리": 1797771320,
-  "[현장인터뷰] 3연패 끊어낸 삼성생명 하상윤 감독, \"수비 약속 잘 지켰다…선수들 의지가 만든 승리\"": 1797771320
+  "[현장인터뷰] 3연패 끊어낸 삼성생명 하상윤 감독, \"수비 약속 잘 지켰다…선수들 의지가 만든 승리\"": 1797771320,
+  "이해란 22점 활약…삼성생명 3위 도약": 1797788359,
+  "권혁웅·이경근 한화생명 대표, 정기보험·인출형 종신 주력 [700종신 이후 생보사 전략]": 1797788359
  },
  "news_queue": [
   {
@@ -3288,6 +3282,26 @@
    "date": "Sun, 20 Dec 2026",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRFBldDFmUXZxQ3FmUkhobF9YZUJDNGIwbTdULVVxQThKYWlYMmJZazJ4S0c0dVhnNlN0cmh0c25Ocl9vWG9qRkw1SFdIY25OZjYxX0N5WW5Lb2QyX3dVdWlLcHlVOTBsRDVfT1B6YjJIT1VYM0Q2Z3czUXAwZjZwTzBvdWlVdw?oc=5",
    "sort_key": "Sun, 20 Dec 2026 11:25:00 GMT"
+  },
+  {
+   "id": "news:4e09c43f1bc76b96",
+   "kind": "news",
+   "company": "삼성생명",
+   "title": "이해란 22점 활약…삼성생명 3위 도약",
+   "source": "재경일보",
+   "date": "Sun, 20 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5OSlNEYWpzQkhvQVhabUFGeF9ST1Nkc0RaLVkzaXZVRkZiVzlZVWpIUlBXdGU2MG1Eb3ZXSWpOa3F2bkpBVWd5S2N1Zw?oc=5",
+   "sort_key": "Sun, 20 Dec 2026 11:18:47 GMT"
+  },
+  {
+   "id": "news:3306ce2383dc3d78",
+   "kind": "news",
+   "company": "한화생명",
+   "title": "권혁웅·이경근 한화생명 대표, 정기보험·인출형 종신 주력 [700종신 이후 생보사 전략]",
+   "source": "한국금융신문",
+   "date": "Sun, 20 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHNnBCb3pmb0g3M1hOeEVqdTVTTWdHYkRWRFpUbTFYUEV6SXY4UXd4QVVlRmRlUVExVEFZNWJOLWxuS0t1ZUdfQ0tackg1Q04yRGNoSWp5NXZzRlVuWmhZbE9vX0FybXFSYy1Nc19hZHVyRnpybDVUdGFuWks?oc=5",
+   "sort_key": "Sun, 20 Dec 2026 15:00:00 GMT"
   }
  ],
  "initialized": true,
