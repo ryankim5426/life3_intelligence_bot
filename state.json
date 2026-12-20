@@ -1,5 +1,9 @@
 {
  "seen": {
+  "news:6cae6e66fc1540f4": 1797729572,
+  "news:1317094fe6221891": 1797729572,
+  "news:2610d9649f1be90e": 1797729572,
+  "news:75c9576803fe8dd9": 1797729572,
   "news:17a02e4e22f73aea": 1797718971,
   "news:4bcde689fdad063e": 1797718970,
   "news:7aef1c782b9facd9": 1797718970,
@@ -2995,15 +2999,9 @@
   "news:563869b9c56594af": 1790583535,
   "news:c6a8b3d79c32414e": 1790582087,
   "news:595a6953071db5fd": 1790579856,
-  "news:1304c7d0eeafa2ba": 1790578247,
-  "news:5b20a04fbfecb1fc": 1790574733,
-  "news:84144b93514be275": 1790574733,
-  "news:89c02ac4279077c5": 1790572548,
-  "news:1dfb682e6f47aadb": 1790572548
+  "news:1304c7d0eeafa2ba": 1790578247
  },
  "stories": {
-  "교보생명, 체육꿈나무 14명에 장학금 지원… 내일의 국가대표 꿈 키운다": 1797460873,
-  "교보생명, 6년간 체육꿈나무 84명 선발…올해 14명 추가": 1797460873,
   "특징주, 삼성생명-S7(삼성전자/SK하이닉스 등) 테마 상승세에 5.03% ↑": 1797476018,
   "한화생명, 고객패널 제안 반영 상품설명서 개편": 1797476018,
   "한화생명, 고객패널 성과공유회 개최…'암 분류 기준' 그림 안내": 1797476018,
@@ -3118,120 +3116,12 @@
   "20일 서울 강동구 강동경희대학교병원에서 조규식 교보생명 부사장(오른쪽)과 이형래 강동경희대학교병원장이 업무협약 체결 기념촬영을 하고 있다.(사진=교보생명)": 1797707873,
   "교보생명, 퇴직연금 운용 경쟁력 보험업계 1위": 1797707873,
   "이미지=한화생명": 1797707873,
-  "한국장애인고용공단-한화생명보험(주) ‘장애인 고용을 통한 ESG경영 실천’ 업무협약 체결": 1797718971
+  "한국장애인고용공단-한화생명보험(주) ‘장애인 고용을 통한 ESG경영 실천’ 업무협약 체결": 1797718971,
+  "31일 서울 중구 충무스포츠센터에서 열린 '위케어리셋 크루 운동회'에서 참가자들이 기념촬영을 하고 있다.(사진=한화생명)": 1797729572,
+  "[BK 프리뷰] ‘백투백’ 치르는 우리은행과 ‘3연패’ 삼성생명, 단독 3위가 될 팀은?": 1797729572,
+  "롯데마트, ‘끝전기부금 나눔 행사’→한화생명, ‘2026 오렌지 산타’": 1797729572
  },
- "news_queue": [
-  {
-   "id": "news:3dc4c6bf9e86d191",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "[수비수의 시선] 최상의 전반전, 버티지 못한 후반전 … 삼성생명이 받은 성적표는?",
-   "source": "바스켓코리아",
-   "date": "Fri, 18 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE95ZFFQLTBaWkozaFVTaS1KXzliYzhQS1Y1aklSYXg3MHdFdXo5bVE2RGMyUzc1eTlnZnFNVFlTQ0JqZUFOdjZuMEhGdTFVdE5uWTktUGNDRUtpSThsenE0dnYwMEduY2hkclA5b1g3S3BrZw?oc=5",
-   "sort_key": "Fri, 18 Dec 2026 16:36:24 GMT"
-  },
-  {
-   "id": "news:17ec3d87e184da86",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "보험사 장애인 직원 3년 새 3.7%↓…삼성화재 고용규모 ·한화생명 증가폭 ‘최다’",
-   "source": "CEO스코어데일리",
-   "date": "Fri, 18 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TU0FEVTctRVZGRUp5bVQyclBPcEJDUnRQcXV1ZE8xYTh6b0FCUzlJcU5JMGhxX3RscDhpZnVwMFNlNEd2eE5wX01CRjdEMWNJbG1oQlA5Ml9aUlNBSVkteEttamdqbVpxclBR?oc=5",
-   "sort_key": "Fri, 18 Dec 2026 22:00:00 GMT"
-  },
-  {
-   "id": "news:1eb95d6019757223",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "미래에셋생명 8%대 내림…생명보험주 희비 갈려, 삼성생명만 상승",
-   "source": "CBC뉴스",
-   "date": "Sat, 19 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNNDRNOFl5TS1IOHkzdkNERVRLLTBXLTRXWmhIeGZCUFRZU0Q3djBJUkdxLTNhelBxY0wxMGdIOVVKWFBMT2hyMndMX0RfVmJZbzJHQzF4anZLN1VEaEQ3aGF2OUp1QS1Z?oc=5",
-   "sort_key": "Sat, 19 Dec 2026 02:20:00 GMT"
-  },
-  {
-   "id": "news:1631288d19bc1b22",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "[교보운용 홀로서기] 배당 15년치 1075억 투입…교보생명은 '지배력' 샀다 : 네이버 블로그",
-   "source": "Naver Blog",
-   "date": "Sat, 19 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ0MwNWIxNElLWmpodHM4UXJKRURNbXU2UWd1bVdCRURQMFM5SFZIQXFaWk1SZVBNSHZZSlpSWlVxVGJwTEU0bUYxM0o1ZHlETU9qbkI0X3g1b0xnTTVaUzNteTA3UVdLandndDk4eDFoTlk2NVhJUTI5el9qRnUxRlR5bWNET0JERTJUb2txcw?oc=5",
-   "sort_key": "Sat, 19 Dec 2026 03:33:38 GMT"
-  },
-  {
-   "id": "news:819d6a85dcaa69c0",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "14일 여의도 63빌딩에서 열린 'WE CARE DREAM 저축보험 계약 체결 및 약정식'에서 안준상 함께만드는세상 상임이사(왼쪽 첫번째), 김중원 한화생명 경영지원부문장(왼쪽 여섯번째), 김순이 월드비전 국내사업 본부장(왼쪽 여덟번째) 및 관계자들이 기념촬영을 하고",
-   "source": "전자신문",
-   "date": "Sat, 19 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMilhBBVV95cUxQWHhfT0tHMlFxX2pEbFJjbFRzN3g0NDk3Tlp0elpFTlJ0Wjk5UHpGQmlkaDZlWjdVWjdRcFRGaGpWd1BiWW1RN2VmT0VPZmZsNmJoMTc1ck9OSnJ2UFhxSG56MXV3TmlNbU9fQTA4ZUk5ODNZbl9qNVd5TUhzb3Zfa2JHQXZnd2d0QTM2dlN2WFFhX1VuMEZDRDRhQnVDTjVfMDhpcktWWnc5cjNaaHBiNGN5ZEN5Y3ZkVWo3QS1wVk9lNV9aRUQ0eTV4cER3UVJBSFFNQUQ5RWg2RUJONTROaVpVMkI1TWxjaGN1djJmU3dEYmhna3g3T0VTdXVVU21CMkNtRUtncXJJWEN4dEpISGs3QW82dEx3blBxOHU5QU1aUUU0QWpWZDhXTTdQOTZuU0h0QzFOYlpRV2Q3bFZKWTc3Z2NsUVR3THRtQk44dzAxUHBURWVlZGtJUlZUNWlDVDNYdHhSM3lqRDZKNF9STzl2ZlNTNk1nT1o4M21UdVg1NDJnQTlCY0loUDJ5TmpXVlpOOWhCVGdRNFpsTjc1bEc0aFBLY1BJWjRRTUlYWGpXMmF4cWFvekh2c2dNUVRhckZzTUp4MWVQWERhaXBkZlZzdm45dlJRM3RxclpUa2VpV0xWMThPYnM5WHJTaFNQeUNCUFhCZzZzNThFSUQwNTBXU2ZqcmE4TXpOSUlVa1drQ1FOS0lhUUJueHBtUktUVmdVMmpWR1Q5cU9QTktEMGhDcXhKMVNnT0stUDUwQ29nLWctdnh3RVVPSEZWSGZpY2dlb2RmZ1Y3cnJobTIteDFNY2h3ZU5zeENna3E1eldxeEZUelpMQnN1NGJKcFdWTlJ6UlhZMkNZVEZDTlprMmJXMWJFQlBRMkRPY3hsUWNvblhTLUh5LTFSaG5XN3daaU1lM0tIOHZQUzFVS0k5T3g4UzhDbWRTcTFSR0t3Q0d5Zk1LQ214ZWdJTGM2TzlHLVo2eW54Z0hoc2ZTdTJXeUhYMWdxenltdGYzYzRZUTlZQUJPVGZLQkN0M1BoODA3NGZhU0U0amZzUXp1Q2c5cmJRVU9fRUd4eXl5SmxwNmlLbXhIYXpRUHJDTDdQOTJqSktwWU9VWHpNcTVwLUxuTGRPYzdpZllLNldTY3FJMUFSNEg0Qkt5dVZNa2I0ZFh6akU2YlhrX2c4OFUwb2w4U3BrSVBnUjBZWmFkMDB4MjE4aFRtenhFbThXTGJoa3huQm40Z1lTbnNyT1UwbW5XN3A3MXk4YVYtS2pJUTVjT1BXUFZ2b0czSmVTSF9UZ2lxQWN6cUFFb3huTFlDSF9EckVuSHZvNjl4cHFzQzRydkwwWEg1em1wRGxZcDZ3RmZLYnF3cjNSZ1VTdy1kcDV1Wl9jZVpPR2FLYmxURm55X3Q4Y2hoMndnLXZIaGtnSmktWHJoVlNiRGxpZ0U1aXVfQkprTXYyZGhnb2FFNTBxOFFsWFEtRV9ZeDZndnlaaGI4dmxEUE9heGR4TmVXQ29hUVg2dDVwUElfY1N2bVFWN1c5V2N4dVNrZGxuSW11V2lQaGU5dFZwYV8zTElCT3V3X3libmtZcUxPVzcxTk54SnNWOUFaZTU2MVpCWXVlWWV3aTN5U2RKS0VNZmpHdEU2eFdLai1rWnhrOEhZNUFmR2NoUEM0TXozZHNnRGYtUTNJWTluUlJwR3NsLU9XVTVwMGJBeXRjdFQ4U3ljYnUtWnJsVUNOQjMwYWhfV2tmY1JJN3lOSV8xSTBUbW9iNndVbVhmNklxRm45RXVDLUFsYjZDZFJBaElCNWVlUlBaQ1hrVG1lbEp6Z04tSDhad0F3LW40UFU2MnRXZ0I3cEw1RkprNGh1UzNWUHd2TjZYcWlNd3FqaHpfd0tPajBBcjFGVzdhYlplTU1Makg1dlZxUmZFOWpxSmotVGdoZlF6Y0tESnpKeUdzSEhiSVhsVGdpOU5KanNhOTZqZDJEYk43a1hlWWFKV2UxRmlyblA0SXZYOVFRMW4tM1RMbU1iSXlISlFMcmhFSmRRelk1dEhYLXVpbGQ3TVlHbU1YYkZIY2FLbU91ZkxvZEZQUVZrcFNmUDRTeE1DN21xQXJfZUh6MXhab0ZlMFdCX3prYXFZN3JfVUVtOEdkeXRwa1ZENHZ6UHg4amRZb1lUSzR6bUZNR0IyMnE1X0xsY2F6RW1YT3h1R2ZFWWRxOWRidjAxM1Zsb1pobzBsNkpfdEdBQUlVRUYxS2xrNlAwWUl1eVZWSGU4WWZaWURiOFdhWW5PaXFnOGlHYnFnWmp4WDZEUW5XWGVLdDdYMFpVck5IblViclJlRmZkdEVKTnVkUjNDNUVQcWRJXzdTLTc1VnI0MlF2aF9Rc2FGU3cySFJ6ZERaeko2Z1VWT3MwVHpGeUU2akphbktZTmo1UlZQS3F5ZFNmQ0hGYkRlNzREbzNxc3lRSzdvaW9SNi12aVlkQk8zMklMVVlqdXlZd3V0eUZSRHJTLUduVEUzNUFTb3JSdzhfZW9QZ3MwbE1USVRraEg5Qnl2VDhwRTkxd19QUkJXOVNnd3Y5RUQ4eGx3SnZ2Qk9UczZkUmpIUXFIWThVZm1YRXpVR21VRjRBcm9ZVUNsMktteUZPYWl1a0U3Y0hsQmRxRVRFMDJ2UG1YVEIyLWEteDZoR2pUZnN0aWVaSEc5R1dMd3BvSXFWUlhvbnh5dzdkcmlPUzJiRXRPbENOR1lNSVVjak9DZ0w0TzUxYUFJRVpTS0poaGRDcWc?oc=5",
-   "sort_key": "Sat, 19 Dec 2026 08:57:30 GMT"
-  },
-  {
-   "id": "news:7cc4f9648c398511",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "DB생명, 소비자보호 평가 2회 연속 ‘양호’…한화생명, 상품설명서 개선",
-   "source": "토요경제",
-   "date": "Thu, 17 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91ZHJQZ012SlNvanpPQ0JzbG5hbDRDaVdXdzBvWHNNc0JuekR2MEk5bmR6Snh5RmszZm1zcDZLRFBHdE1zbkp4Q1Q0UGxlN091dzgtd2V5Q052a1ppVEFYMNIBb0FVX3lxTFBtRVV6YlRRbjN1RDJjQWkzd1llWU90YWxjbHM4TGg0OGZjb1lfekFBenBSQWlpSFBfUjVfQ251VndUSnNGMUdXTWNYNEdrTUJkY1NjdnJhVko3V3pHTVM4UWcxTHg0cC1URjRGSHZCQQ?oc=5",
-   "sort_key": "Thu, 17 Dec 2026 14:11:52 GMT"
-  },
-  {
-   "id": "news:78be50a9f606968f",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "삼성생명·삼성화재·삼성카드·삼성증권 애플리케이션을 하나로 합친 통합 앱 '모니모'가 제공하는 간편결제 서비스 '모니모페이'에서 삼성페이를 통한 현장결제가 가능해졌다. 서울의 한 카페에서 모니모페이 사용자가 삼성페이 서비스로 결제하고 있다. 이동근기자 foto",
-   "source": "전자신문",
-   "date": "Sat, 19 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiuhBBVV95cUxQUVdhdUFRMnNXSFJIN2RFWGVnX2JZVGpoOE0zU29mWDRiYm1ZQWFNcTJXcFg4U2dJLXNFSlViXzdBUHdVeUxTUkFYdFNYY3hWWEhjaGlvRVJuUzVwRWdsSmVnOVdNdElsZk0wVkVtdzd0TG9CVy1ZaG9lOTMweWtvUjNpSVpnYUJraUhYMkd1N3pFRERnbC0tNjVNMUUzOUVBclNUUVZiVjFsVHlQNEhUcW95Q0l4NmhfbTRMczRaN2hxUnBEVWdRbHhDcjJmWVh3ZEhsWVd1b0M4VVpmQ3Z2dWpvS0JLamtfRUtCLV9GWkVMaFlNNUtYbkZ5ZmMzR1ByWWR4UlFmdkpWTjdOZ2dJVmRnamJVM2d5dGVmYkhNVExYYWhFTHZPdU1GVm1JdGo2Ukl4WWt6cG9kNTgycDFKLVFhVlBBaldheklpbzVpMk1KN1AxTV9hdUVqQjAwRUtPZjNJVUdieDVqUExMUzZrdzJMcEwzV2NGQkNrR1lEVzFWQzkxLThVeFhUNWVDeUxJZU9nNVFHZ1hUSm13Vi04MWgxSTBNeGIxekVId05ZTDNuQnE4Tl95dllwNVM3OXdKeGVESWFueHBXOTRVSVVvWVhMVFBrVlNZVXRoc1RheFVnUDdHaFNZT1AwdkVDU181N1JKMVhGOGI0ekFpOVY0My10Q0lFQU9mWFdFTHdfWmRzUlNNRFJ1bHRlRURtTkVxZ00xZVI1NVBrX0I2Q2g5VUZnWW52d1dvXzJfbHN3LXhvTV8xT3FFcDBWakpqX25jLTVnTU9qSnFuWFZEOVN5dnJmU1FjWDZpb0QySnZGYTVDUmFiaGt1cmJkZmJSdjd6T3NPMTA2UU1iUDQwYWRDbFhWQTQtczV6ZWJ6U195UjhmWWhjX2p0VGFPOGotMkFWUXBYVVNsOGwwcFVZc3pqUVdMWXNzZGQ0MWtDZXBIY0VnUURjaDk5d0FEYTdNSUdCR2kwVDVXVVl2QnBNWjVMZ1NpTDY4c1NobGN6cC1ZXzc4QjIyQVlXeDlyUDI4MXkwSjMza25OcVZfYjF4V3p4OGhzQ0pmTURKd3MzS21pWUhnd3JnM2V3bW5qQkhxUU5EZ3ZvVmhlU0RnSGpialR2ZDFLTWxxa243djZsTWFRYVc3SkxtUWlmWE5FUHdXOUQ2dWdWVEJ2RHd6b1ZSU2dYbF9VZXhGVFJhaWVuTXA5NlE0UWlEc0ZSamxHbElUbmdvUWc4bVhLeUctZExlcVVSNGRtOF9IVXl4TEZwenhGZHhlMWRoRWg1ZllhLUpiRUFtVFNkWDczRzAwTGZrZks5NkNIaDRnTjJheFRoVDNab1AwXy1lbE9NZEkwaHN2bFNaNUgxeWd2ZHNhM1ZIQ0dzR1ZRbG9Wdy1JRDBGVnJZbVRQWXg2M3Jlc3F3QmJYVm83VnR3OGpyT3ZweWhtN1pyTF8xbnpEMnVTcHVHNU10UERrMkh2VjFITVBjSlZERkFabVdpVFM2UW1tX0xGWEZQS2NFTDh2QThTNFBNSmVYaWp5d0Mzb01DUk9SUk15WjhJU0xxT2VSR0diTTd1NWtudERIMXJiY29OeXQ4NkVBWTBJRXdWa2VOWXhBOWVrSUt6SVdSaEVNZExXU1pYdmJqb1VjUHdUZ0tCYzB5dE5HTDBYWHlZbko3elcwTzhocE1kTE1leWJlYnpSb3o3WHNYUjVHSFVxdGNWdGpHSjVIM3I4aHlIcnlTT0lsdU5MbTJodXVwaTZQZGJjR2hleTFGbnAzNjZKRUh0alQxWmNySkdBN05rdTFQRGZSUFl4SFk4S2RCZ0FjcTdueTBTMlEyUEtPdTRfWURoVlhyeE4xU096bFl3ZXA3eGt1Y004aWZiUjRRb0l6ZmYyU1BLSDFyRHo3bHhUSnpUQzF1cEVhSV9Sc1R3R1I5YlhuYjJWa1puQ2JfS1Y4LXVHbTlhMkNMUl9Vb2hURnJMc0Zad3JyTUNkTEpIdnp5SzdFZUNzUGR2XzBxMVpGSHBxWWdudHN1cDkxYVhKanJHLWxKeU85anFNSGdQQkZFMDFyY21GeVQyN0c1OGN1UFBpUG9GTVoySUtRd1FVbkNCeGNRTmZRbGQyazFfeElvNVJFUFRaNDNBUzFrLVBpOXpjNVo2cTU4dHgtMk5mSW14WHhVcTFBYnY3dzYxTDBFS3prdm9sbHU2UHJEcU5saHFxR0hxZ3VaMWFveGs3TnRhcjFlYTVaelgzR3REZmI2dDMtMjYyb0ZoQng5MTVROW9LTXdRbF81UlRLUC1BWTNLTHlQY3NMNEV3M1FzYjBNa2oyUG9wMjJ0NGtndGxzLTloRFdCTVR4YTkzb1NnWGQtZFhzYnB0c2dPZjN4bTNDZFM1VDByZWdrZ0RTQS1NSEh2T1V1SVRoRzZoVjBkTDZId042Wk1XVVJ2a3ZnbE9jUWRjcjRqQVppRnlwSllFVnRTSEJuWnZwLVZaOUltRjNJQTlVRTMycmFyendsU0ZZbGNFWmFkTUFILVc1UU9mT2huaVFXR2IwR2QxSUtvbXJubm9ycmN4ZDhkTlBwYndKbDFfVG5lRVQxd01IanpMN3VfQnFXejZ6TjliRnBRMkRNMW1YNk1XVmQ5X3c1SWdzNWdadEtnLUNCazFicF8tREwtbXkzQ3l5dkRsaHpjcWIwa2w1OTZKSTRSUDRKLUc2b0dUbUpYZTF4YmVDTHQ3ODZhdkMyTUd4c3BVQ1IycGczNm5FWkFrZ1dUTUc1WlhRU0JIWUFXNFZJQTZTdkd5MWZ1TThZWEtqYk5FNUFjRkNhRXc?oc=5",
-   "sort_key": "Sat, 19 Dec 2026 12:58:53 GMT"
-  },
-  {
-   "id": "news:5c50ab0a5240f67d",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "20일 서울 강동구 강동경희대학교병원에서 조규식 교보생명 부사장(오른쪽)과 이형래 강동경희대학교병원장이 업무협약 체결 기념촬영을 하고 있다.(사진=교보생명)",
-   "source": "전자신문",
-   "date": "Sat, 19 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMijwtBVV95cUxOOFlvV2l2SzhKc2xvYmdlZkxCVERJLTh4OE5McmNSYnVrMzdvMWtIUVUwa1E0dExEM2RCdjAyc0I0WE16M3I0elg0cWVIYWkxbFlLTlpFdkFSRjJmT3M5MUJNaVg1Sk9fZ21kdEZMMmJYSDlkeWFpY19Lc0xBQUxmb3czWkNsMGM2U2t1QlhQQTYyNm1Pdy1sX0xGM0doNGZVeE0tSmc1QmRxN2tiNlpwNGdkT1IzMllxSF82SlRGX3VnaktVei1PR0l4anhtWDlVbThfdU82cVFPY3BmaXJmbmZSTjQ5ZUgzX2xqUlhNdUxVNEdiRUlHZld3N2xITFZQXzdyWGtUM3Q4QjJSN0k0UEdrMHBMcXE3am5vNjg0Z0V1djAydUpHczRRaVppSE00c095VkQzMHJZSDk3Nk81NHJkYmxPcVNscmtzTURnQTB1bUh2VmVxbzRVa0tOSGJjYzJqSklFNWo2eWZITm9uOHprYkpwcW4wYVJJTmIyT3llNUo5SGFjRWh6Mm9MMlBXeHBNNjBiSzNiVWZ0Z19KeWEyQlJRZlAwRldUVm9tRDRYU2dvSndBQ1VmazdXVTZaWmc1emxycHk1NHRCLVg2d2R4T3JVWGZRejhVVDlsejdQQlJINEZSQXEtaHVFXzZuQmlTNzgxcXpfNHNLUS1BSUFOOEJlSThDYXB4MF91RmtSb0dMU0NhOGVic2VQajVHeFgyVWprM2hhVThmSVhtUjBlMEQyUWtfcTJxRFhIMUZ3WEU3STJxWTk2Tmg5VDNJN0l0SkQ4UHB4VC1OQlplTGM4bjl1S09KdWRvN1lXOTVweWNjdTBsRlpOb19nX2pJTmwwckxYMFAwSzlBV05IU2Q2SlNqeDBuMVlUQUV2OW5vSnZpTVBLZ2ZSTHhhT205cEZrcF9ROTNsWFJPczVDRUFHTEVDYUw5SXYzWGhvLVNJZ0I4Yi1WWGYzcUdJeW1oalUxcmpTYlk5XzVaN0pLZUZ3a2NuOVlKSXg0TGhXcjlzTFFFT1FpdF9FTVVwbklkTndRVkJmYktfOVFxdUp3U1RhcDFPVl9PcURLQ3d0eHpGeUxkbEFRMDYwZW43bVNUREExcjR5V1pvNm9QTkFlWm13R29JeXlBQWJMV2dkNkZlZGxBUW5Ia3JQRlpXcTFsakNoTXN6T1JDNVpnMS1zeDNVbmFEc2lHY3NZNHdaOS01ZlAteHVFSTlCaWI5Wm1zd21IU1p5NTlZd3JMRmdZVzRmbEZHSnZJMThkLTluN2d4MlhESDh2OGxQUkRfRlZ0dGtlY0NXZ0ZRLUdfaFBRX2FlZzZIc1c4cVdyNVRkT1d3OHBPN25zR2tCcHdDZkpRXzNIREtHd09rRFM0cGRUWmhqN2NHVzdsemY1cUhoZmFELUF1Z0NRekdpZDlGMENXT1cyM1F0VktjajlRajdQd25obXVFY0E4bUg4Q0RZS1A1c2pyaG5fR05xS0Q4aGozYmxIcnZRSXdUVEtvb3BQWWRrYmxhT28tREk5a1JPM20zdmROeVZnbmgyWmRJU01RWGNnc05EWXliQXdwbjl6WGJ1ZDBtY0pqaklNQXk4V1o4b09TZGxlUHFYUzFOUE42OXNuLUF0Y282TE9VckVWYzl3UmEyM1dNMHBYQ2tLamtHRmVuZHBTTXJXOTVRMTB1WVFKeVNrb0g1YmRTbzBxWm9tVTJNT0Vha1Y1SlV4bEg4bC13bDJ3WkJ2WUpuTUlTWjBhWjNBWnU5QVQ3ZlBGdjA2UHVOamxvNzlIQ2JWNGNPVE11YnJ6QW5iX1poZU03cGZlenZ4bi1OMFk0UTVtWE5nTzRlVkFuT3REVHBmakI1VlhHemxWTG85cG1zQldWd0RtSUpnX2o3S1loMEtB?oc=5",
-   "sort_key": "Sat, 19 Dec 2026 01:04:47 GMT"
-  },
-  {
-   "id": "news:346cd0619444623e",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "교보생명, 퇴직연금 운용 경쟁력 보험업계 1위",
-   "source": "스페셜경제",
-   "date": "Sat, 19 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5R2JJNEp6ckRLU2dsblIwRER6UDZZNGxBZmYxWm5KbW5pSnRlamJhZ0JFaFFqZXJvZ3Z2WDZGTks3OTBHUzFLOWFFUWJ2cE9wTk1Qa1d0NldId1NhR1ZEMUdENGtOT0hka1FHQQ?oc=5",
-   "sort_key": "Sat, 19 Dec 2026 06:54:16 GMT"
-  },
-  {
-   "id": "news:f0e096b65964e4bf",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "이미지=한화생명",
-   "source": "전자신문",
-   "date": "Sat, 19 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMipARBVV95cUxPX1ZGcTJrY0Zzek1PZ3BLM25WVHlsZUFBZHNnNm5uM1lzUEY1ME80cmlZUG9yU2JsY1JqOEZCeFhZN3dwRk1aTTlBTDZjSHZUWmJ3aXk2Z0NfeW00WFRlRUl1d1RCRXExZEtyd2ltbXNVZ3ZtYzFVRW81TlJrR2NVb2RlcFY4VkNpaTVaYzVKWnRpc1EwbE5zWDFEc3A1djJUdkNHRkt3aVl6dUVhOFBJSm5UWnFVaUthTUd1ak1mdTY3Mm5BN3BWV25kYndrQXJ4ZF9ibjNyMUh4Y3p1QWFHWjM4aEtEbWNheGRwWHBDOTYxTkcyRW43S1FHaDNfTFRJcVpHQThxNTBvWmlKVXVaT0N0UkJ0V3B3SDB2UGltaFAzb1hvQ19oaUdCQVBlWFNOMTRqTURvOTg4WGVkV2JQR3JKY19zdzF3bVlmRDlSaVUzSHF0czNnZjFmd3BwOU1FZEQ0LVVZZVZuSGR6elpVQjFFR1QxbEhyTk9lNXlCN25oUUU3QUpvSHZlT09tQWVtT1NBTnlKZDZ3Q3h6UU0tQTJDNHB2S2o4YThqcUx5RHN1YktkSG1hM0xpeWN1V3U5RmJfbWxQTEZqcVVKdW9Ya0ZlRkhLWG13YTU0ekxjOHNWTC1GUlF2dERsaVQ2N1VlSE5CQ2kzZmdKWEk0X0dYQjN3S3pHcWl4YXVPWFdua2szWF9hQi1mRDBZOUdaOE5sYnNYbQ?oc=5",
-   "sort_key": "Sat, 19 Dec 2026 15:07:44 GMT"
-  },
-  {
-   "id": "news:17a02e4e22f73aea",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "한국장애인고용공단-한화생명보험(주) ‘장애인 고용을 통한 ESG경영 실천’ 업무협약 체결",
-   "source": "서울Pn",
-   "date": "Thu, 17 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10b3d3OFBNMnJBMTJ1dkM0TjlRLTl1Z3JacHNDaWxoVF9hcVhyM3E3bzBhWUk4M3p4NnpJT01PZWlUbkEyUG1wckczT1BIQ3VWbkpxVXdXcUxaa3NwLU1qVEU2aGFRaW5GLW82YWdoazJ4V3BtbzJ6amZNdw?oc=5",
-   "sort_key": "Thu, 17 Dec 2026 23:47:48 GMT"
-  }
- ],
+ "news_queue": [],
  "initialized": true,
- "last_digest": "2026-12-19"
+ "last_digest": "2026-12-20"
 }
