@@ -1,5 +1,8 @@
 {
  "seen": {
+  "news:b5d2b8ca06b9e6ad": 1797830143,
+  "news:7e52b506fb9903c2": 1797830143,
+  "news:232dfd8a031fa91d": 1797830143,
   "news:1a6205254734ce0e": 1797811073,
   "news:d4c2129cf4b6ac82": 1797811073,
   "news:66bad32538bce5b7": 1797811073,
@@ -2996,22 +2999,9 @@
   "news:d5251c7e7d0ee4d3": 1790732322,
   "news:6142dd53ed91af0d": 1790732322,
   "news:5b12a59270eb1599": 1790729888,
-  "news:14cd357658f79098": 1790728534,
-  "news:1eb41d0fc4c12e44": 1790707257,
-  "news:9e94e205e3890ab8": 1790695804,
-  "news:93e1923c218fc7f1": 1790676224
+  "news:14cd357658f79098": 1790728534
  },
  "stories": {
-  "교보생명, 퇴직연금 평가 보험업계 1위…10년 수익률도 선두": 1797569213,
-  "스타트업 육성 힘준 보험사...삼성금융·교보생명·DB손보, '신성장동력·디지털생태계' 주도권 확보에 속도": 1797569213,
-  "교보생명, 퇴직연금 선두 굳혀…50년 운용력·DC형 수익률 ‘쌍끌이’": 1797569213,
-  "[Q4 전망] “누적 순익 2.68조·투자손익 40%↑” Q3 삼성생명…‘자본건전성 우위·보험 본업 수익성 회복’ 과제": 1797569213,
-  "한화손해보험·삼성생명·한화생명 주가 상승…흥국화재 하락": 1797569213,
-  "교보생명 퇴직연금, 업계 1위 ‘우수사업자’ 선정": 1797569213,
-  "교보생명, 퇴직연금 수익률 전 구간 1위…장관상 영예": 1797569213,
-  "교보생명, 퇴직연금사업자 평가 보험업계 1위…운용·컨설팅 역량 인정": 1797569213,
-  "교보생명, ‘퇴직연금 우수사업자’로 고용노동부 장관상": 1797569213,
-  "한화생명, 내년 브랜드 사용료 472억원…생보사별 산정 기준 제각각": 1797569213,
   "[BK 프리뷰] 삼성생명의 3경기 연속 완승? 하나은행의 삼성생명전 첫 승?": 1797591054,
   "[특징주] 외국인 삼성중공업·기관 한화생명 순매수…다비오·한국전력은 동반 순매도": 1797591054,
   "'빅3' 옛말 되나…신한라이프에마저 추월당한 교보생명, 짙어지는 신계약·영업 위기감": 1797591054,
@@ -3085,9 +3075,43 @@
   "[핌in아산] 삼성생명에 패배, 우리은행 전주원 감독 \"실책 너무 많아\"": 1797799561,
   "[올해의 CEO] 홍원학 삼성생명 사장, 사상 최대 순이익 달성": 1797811073,
   "'1Q 터진 최예슬→4Q 끝낸 미야사카' 삼성생명의 단독 3위 만든 숨은 주역들": 1797811073,
-  "준비금 규제 풀리면 현대해상·한화생명 연말 배당 재개": 1797811073
+  "준비금 규제 풀리면 현대해상·한화생명 연말 배당 재개": 1797811073,
+  "신한투자증권 \"한화생명 현대해상, 해약환급금준비금 개선되면 배당 재개 가능\"": 1797830143,
+  "삼성생명보험, 계열사 삼성자산운용 사모펀드 수익증권에 4억5000만달러 투자": 1797830143,
+  "상품도, 설계사 효율도 밀리지 않는데…'태생적 자금력 한계'에 발목 잡힌 교보생명": 1797830143
  },
- "news_queue": [],
+ "news_queue": [
+  {
+   "id": "news:b5d2b8ca06b9e6ad",
+   "kind": "news",
+   "company": "한화생명",
+   "title": "신한투자증권 \"한화생명 현대해상, 해약환급금준비금 개선되면 배당 재개 가능\"",
+   "source": "비즈니스포스트",
+   "date": "Mon, 21 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfN2U2Z1d5OE90NVNPOGlwemR4NWN4MXQxeHVnQXNDRlhYQUp2UVVKMGhZR3IyVmswTllvM01tWlBiZ2g4NUpzVEw0bk5CRjdjSU5HVTZHZGJoZFR6NVMwLVZTaDdocXJ0U01uRDVCZUk5d2c?oc=5",
+   "sort_key": "Mon, 21 Dec 2026 00:12:05 GMT"
+  },
+  {
+   "id": "news:7e52b506fb9903c2",
+   "kind": "news",
+   "company": "삼성생명",
+   "title": "삼성생명보험, 계열사 삼성자산운용 사모펀드 수익증권에 4억5000만달러 투자",
+   "source": "디지털투데이",
+   "date": "Mon, 21 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5fVzBHU0hUMmI5NDY0MThHZjFUck1yMkZCRm5HVXVUaUp5TlJYbHl0MExFNTZvNnFwVFdlcVlGX2FvODZzV0c3ZTJHU1hmb0pMVXhPUEVtNG1Kc2F3TWNQYmJMeXZPemZ1NVZnel81WW5jUGdnaXZ2QTBUOA?oc=5",
+   "sort_key": "Mon, 21 Dec 2026 00:50:01 GMT"
+  },
+  {
+   "id": "news:232dfd8a031fa91d",
+   "kind": "news",
+   "company": "교보생명",
+   "title": "상품도, 설계사 효율도 밀리지 않는데…'태생적 자금력 한계'에 발목 잡힌 교보생명",
+   "source": "보험저널",
+   "date": "Mon, 21 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJUXh4cFZrTnhsU2YzRVNJMzd4SnlzTmRILUN1MklzYmdZX0pQWTBYb1NyTERFdWlLWGRtekdPWndnTXczQjI4U1hfcHpuVWdvWUl6OFMwNjVkbGVNMU0tVDM3SEZBUHVtYV9XMjdxaw?oc=5",
+   "sort_key": "Mon, 21 Dec 2026 00:50:13 GMT"
+  }
+ ],
  "initialized": true,
  "last_digest": "2026-12-21"
 }
