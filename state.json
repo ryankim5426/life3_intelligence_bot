@@ -1,5 +1,19 @@
 {
  "seen": {
+  "news:c5b92c5b54e37622": 1797908087,
+  "news:00bc862bd9d1a1ff": 1797908087,
+  "news:00e6d825b58891b2": 1797908087,
+  "news:ede0d7a24bc406b1": 1797908087,
+  "news:184f1e5300ae13f2": 1797908087,
+  "news:a585664c7bfb52c8": 1797908087,
+  "news:51d12bef582a5f1e": 1797908087,
+  "news:1f621429fb82127f": 1797908087,
+  "news:3621297059bf4983": 1797908087,
+  "news:fcf4b1f98484133c": 1797908087,
+  "news:30d686692ef5c4c9": 1797908087,
+  "news:91531380ec34ba37": 1797908087,
+  "news:1b18eb5a1d74c167": 1797908084,
+  "news:8dde840eef853f66": 1797908084,
   "news:d73d8a6e812a4d49": 1797889450,
   "news:31772f698d103662": 1797889450,
   "news:80f785a9d36e7842": 1797889450,
@@ -2985,21 +2999,7 @@
   "news:6720aaa01ecfff1b": 1790758613,
   "news:4b37b9d43a70f152": 1790758612,
   "news:a82b279baf9da236": 1790758612,
-  "news:70b0d94e065e3435": 1790758612,
-  "news:ece8910866d483f0": 1790758612,
-  "news:a252dca068f701e9": 1790758612,
-  "news:4e7965318b94210e": 1790758612,
-  "news:93a0ce80e1b4423e": 1790757569,
-  "news:601808df0dd5404f": 1790757569,
-  "news:7290654ed83c4ced": 1790757569,
-  "news:2538af82c2d93e7c": 1790757569,
-  "news:3d15ec0ed174ac3d": 1790757569,
-  "news:0dbabc619b7dd7ac": 1790757569,
-  "news:b700d0a71fbd004f": 1790756298,
-  "news:58310693af5fd2d1": 1790756298,
-  "news:bd8c19f7a9454c1b": 1790756298,
-  "news:54450b517fd681d7": 1790756298,
-  "news:9ba292996cadd07c": 1790756297
+  "news:70b0d94e065e3435": 1790758612
  },
  "stories": {
   "[수비수의 시선] 최상의 전반전, 버티지 못한 후반전 … 삼성생명이 받은 성적표는?": 1797656177,
@@ -3066,240 +3066,21 @@
   "현대해상 3000원, 한화생명 150원?… 준비금 완화에 엇갈리는 배당 봉투": 1797858917,
   "삼성생명, 삼성자산운용 사모펀드에 5992억 투자 추진": 1797889450,
   "24일 서울 여의도공원에서 열린 '서울 플러스 10K'에서 왕서윤 선수(왼쪽)와 박찬혁 한화생명 PLUS 부문 미디어&마케팅실장이 후원금 전달 기념촬영을 하고 있다.(사진=한화금융)": 1797889450,
-  "[올해의 CEO] 이경근 한화생명 사장, 신계약 CSM 지속 성장": 1797889450
+  "[올해의 CEO] 이경근 한화생명 사장, 신계약 CSM 지속 성장": 1797889450,
+  "한화생명·현대해상, 올해 결산배당 재개 가능성 ‘솔솔’": 1797908087,
+  "[2026 행동주의 분석] 삼성생명 지분 팔라는 요구에…이마트의 영구채 해법": 1797908087,
+  "삼성생명, '위워크타워' 평당 4,400만원에 인수 완료 .. ‘남경센타’는 다음달 26일 입찰 - SPI": 1797908087,
+  "사랑의달팽이·교보생명, 청각장애 아동 가족에 성탄 선물…인공와우·언어재활 466명 지원": 1797908087,
+  "서울 종로구 교보생명빌딩에서 청각장애 아동 가족에게 크리스마스 선물 전달": 1797908087,
+  "교보생명, 청각장애 아동에 희망 선물…'다솜이 소리빛 산타' 개최": 1797908087,
+  "[포토 직썰] 청각장애 아동에 희망의 선율…교보생명, 8년째 크리스마스 나눔": 1797908087,
+  "[포토] 교보생명, 청각장애아동 크리스마스 오르골 선물": 1797908087,
+  "사랑의달팽이·교보생명, 청각장애 아동과 연말 나눔 행사": 1797908087,
+  "교보생명, 청각장애 아동에 오르골 선물…꿈 향한 도전 응원": 1797908087,
+  "연패 끊은 용인 삼성생명, 연말 2연전서 ‘선두 탈환’ 승부수": 1797908087,
+  "삼성생명, 27만원대 하락세…배당기준일 변경 등 공시": 1797908087
  },
- "news_queue": [
-  {
-   "id": "news:b5d2b8ca06b9e6ad",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "신한투자증권 \"한화생명 현대해상, 해약환급금준비금 개선되면 배당 재개 가능\"",
-   "source": "비즈니스포스트",
-   "date": "Mon, 21 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfN2U2Z1d5OE90NVNPOGlwemR4NWN4MXQxeHVnQXNDRlhYQUp2UVVKMGhZR3IyVmswTllvM01tWlBiZ2g4NUpzVEw0bk5CRjdjSU5HVTZHZGJoZFR6NVMwLVZTaDdocXJ0U01uRDVCZUk5d2c?oc=5",
-   "sort_key": "Mon, 21 Dec 2026 00:12:05 GMT"
-  },
-  {
-   "id": "news:7e52b506fb9903c2",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "삼성생명보험, 계열사 삼성자산운용 사모펀드 수익증권에 4억5000만달러 투자",
-   "source": "디지털투데이",
-   "date": "Mon, 21 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5fVzBHU0hUMmI5NDY0MThHZjFUck1yMkZCRm5HVXVUaUp5TlJYbHl0MExFNTZvNnFwVFdlcVlGX2FvODZzV0c3ZTJHU1hmb0pMVXhPUEVtNG1Kc2F3TWNQYmJMeXZPemZ1NVZnel81WW5jUGdnaXZ2QTBUOA?oc=5",
-   "sort_key": "Mon, 21 Dec 2026 00:50:01 GMT"
-  },
-  {
-   "id": "news:232dfd8a031fa91d",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "상품도, 설계사 효율도 밀리지 않는데…'태생적 자금력 한계'에 발목 잡힌 교보생명",
-   "source": "보험저널",
-   "date": "Mon, 21 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJUXh4cFZrTnhsU2YzRVNJMzd4SnlzTmRILUN1MklzYmdZX0pQWTBYb1NyTERFdWlLWGRtekdPWndnTXczQjI4U1hfcHpuVWdvWUl6OFMwNjVkbGVNMU0tVDM3SEZBUHVtYV9XMjdxaw?oc=5",
-   "sort_key": "Mon, 21 Dec 2026 00:50:13 GMT"
-  },
-  {
-   "id": "news:d472d0be5045c29f",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "[장중수급포착] 삼성생명, 기관 7일 연속 순매수행진... 주가 +2.46%",
-   "source": "뉴스핌",
-   "date": "Mon, 21 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RY0xqY1NfM1YtUDZwN09razRmX0RlRml3YXBJYThtZnU3SWZoNy1lVGtwZEJ2bDNJYzNBa3N4dXdydmVFY19XZGQ2eWE4YS1ha3lMR1RFaG1VLXZ5?oc=5",
-   "sort_key": "Mon, 21 Dec 2026 01:15:00 GMT"
-  },
-  {
-   "id": "news:3065ea78538b8c41",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "[금융계 동향] 교보생명·한국투자증권·토스뱅크",
-   "source": "민주신문",
-   "date": "Mon, 21 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFZDNRTGRMS3Q0cWs0MDgxUnducDhxQzVKbnlmQVpxa29sMGJIT2R4eGtxTVlETnpWdlRYRDhsckhpYmNoUGYzd2dERkZjZXFyaGUwWUttbGxwSEpKc0htYkFqQXFhcTTSAWtBVV95cUxOV1VhRmJKX3VkRnZsdHUzT25GMjV4QzJ1R2tpelA3X3JZcGdTTmJBZzZoaFBlOHNDZGVZZVhfbDZYNEVKR0d5ZE9fc1JQRkF5ODJlZkNaY3p5OFhMX1VzMEV2Wl9RUFZxUkdNcw?oc=5",
-   "sort_key": "Mon, 21 Dec 2026 03:49:54 GMT"
-  },
-  {
-   "id": "news:0a2dabab997164f0",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "교보생명 대산농촌재단, 농촌의 지속가능성 모색…농지·의료·도농 연대 해법 논의",
-   "source": "메가경제",
-   "date": "Mon, 21 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Xem5yVWVwN2FLcTE3QVNCOGNzT0JlaTZHNWlnX3JDQW01cV92RUtVVklETHRHbElUc0EtQkdxaGRncEpwRy14d29tT0Y0b25HNFpDVHhqdjF1QjdTNnBjcGhSNmxFWlA0cndnZ25RbkRNZ9IBckFVX3lxTE9Xem5yVWVwN2FLcTE3QVNCOGNzT0JlaTZHNWlnX3JDQW01cV92RUtVVklETHRHbElUc0EtQkdxaGRncEpwRy14d29tT0Y0b25HNFpDVHhqdjF1QjdTNnBjcGhSNmxFWlA0cndnZ25RbkRNZw?oc=5",
-   "sort_key": "Mon, 21 Dec 2026 05:10:52 GMT"
-  },
-  {
-   "id": "news:7beafdda1a5c2886",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "보험사 9곳, 흑자에도 세금 돌려받았다…삼성생명은 2년 연속 환급, 왜?",
-   "source": "엠투데이",
-   "date": "Mon, 21 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJV1NFNWtHalZZTFQ2X3ZVQ19LYWg2MGl0R3o3ajFtT3VUekFOMFRtOFJBcGxDeHFJcWZpVWFvVnJWQS1CV24zbXdBTXo5SUEzUDhhZ3lxQVpKU0E2c1h3bFBOaEx3eUwyTzlIc2piSQ?oc=5",
-   "sort_key": "Mon, 21 Dec 2026 05:43:35 GMT"
-  },
-  {
-   "id": "news:0e3060a53502e3d1",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "삼성생명, 장중 고가 28만4000원…7.37% 상승",
-   "source": "잡포스트",
-   "date": "Mon, 21 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5kbmFTQmZhZktJdmlVcUtLRlRBQzBGalVqS0hTWTdRZDl6SkVYNlpwQXVzbDIxQnZVMjBZcVlOVUNTeU5TaXg2Z3o5ZGlSbWg4Uk1FWEt0cDdqZXdvZUd6cm9lTW82S3FhZXZtNi1n0gFyQVVfeXFMTW9xa0pUeFp3eUszRWtXcU1LZTltLXJ2clpOOXF1cnFJVTFDb3FSX0syV2FLTGhmR3Bsd2U1aDRpSG5pX1NFREh4Q3R1VGFodjBIZnVtOTFvMWYxWU54SUZEbUx4SlBscjZxcHhDWkY0TGxR?oc=5",
-   "sort_key": "Mon, 21 Dec 2026 06:07:57 GMT"
-  },
-  {
-   "id": "news:d358c4cf4ecfb059",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "한전·삼성생명 주주확정일 내년으로…유가증권시장 38사 동참",
-   "source": "자본시장뉴스",
-   "date": "Mon, 21 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qbHRZNUdBdFNETlJuamp5ckEtZ0xpSDk3MkQ0SjJJb0dtZjVZSWNoU0RweE1hZ3FNTEpVbDdFeXN2SktlZjFVNGtkc2wxQ25hMzNfdEpFNk5xaFhVRC1SdEZpY2JoUVg5?oc=5",
-   "sort_key": "Mon, 21 Dec 2026 06:30:00 GMT"
-  },
-  {
-   "id": "news:b4d7ceda914136b8",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "한화생명 주가 55원 상승 후 장마감",
-   "source": "아시아뉴스통신",
-   "date": "Mon, 21 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE04MFA0alhLb2lMRDFsWjBiMm0zdVFmVVFqQmhxdHU4Mm12UkZ3b2ZIY1Q2Tm9CZ0dPNlNmWGpqanF6bnh3ZlFfb19ON29YVWtJcjRzbjdBZVV3Q3p6QkdlTVdvRUNVUzg0YlJrQVV0dmszcG1I?oc=5",
-   "sort_key": "Mon, 21 Dec 2026 06:42:09 GMT"
-  },
-  {
-   "id": "news:a60f34b71d277600",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "삼성생명 주가 19,500원 상승 후 장마감",
-   "source": "아시아뉴스통신",
-   "date": "Mon, 21 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CM0lZWVRFN0dqek1WWkZyTGFHRnN4UXhZSVF6ZU1WTS1GOWZRamNKLWluSDZocllocjkwQ3NSaDUxQTJZcmNvdmJJTEFQWThES1RFQV90aHpLajJwTlcwVTBNaldjTk9RZ0ljRDJ3X09HWnBK?oc=5",
-   "sort_key": "Mon, 21 Dec 2026 06:46:27 GMT"
-  },
-  {
-   "id": "news:df5c3efe487f0e5e",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "[마감분석] 삼성생명 7%대 급등 28만4000원 마감",
-   "source": "재경일보",
-   "date": "Mon, 21 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE14VWlYaXR1d1k4ZmlNTzlYVllKOWNnN00zUkhRTkJYcTM1SkhEdUdlYjdleVJ2blQwbGYtMDNETG5pQm1vWDE5ZVBZYw?oc=5",
-   "sort_key": "Mon, 21 Dec 2026 06:46:45 GMT"
-  },
-  {
-   "id": "news:0582d06190c180e7",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "[21일 보험주 마감시황] 삼성생명 7.37% 급등…인카 4.39%·에이플러스 4.26% 상승세 확대",
-   "source": "보험저널",
-   "date": "Mon, 21 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BVEhneHNwOEM4UUplU1laQWFXaWZrQXNFVTNDbDVNWF9DTE5Vdkd5dTFSaGpOUVlxd0JPbk41eWs3T2huY3o4THFBV1BiR0lhMGlFUlcweTR3ZjBqdVB6NVNpYlhzVXJNQ1VrTWZ2dw?oc=5",
-   "sort_key": "Mon, 21 Dec 2026 06:53:40 GMT"
-  },
-  {
-   "id": "news:7ebbffe7fa5919ce",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "교보생명 대산농촌재단, 농지·지역의료 전환 포럼…200여명 참석",
-   "source": "중앙이코노미뉴스",
-   "date": "Mon, 21 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9USjlRZjlDbmRqc0duVGRIRTg0QklMZUxjcmpWNTYyeDdRaHQ2Tlppc1hUXzd5RktnX2RMaVJKdGV2Zkt6b3MyNUp3TUdldHNMYUVoblZJU3YySTdMeTN4VmFKeGxaUTFXVl9lLWNQcXZwZw?oc=5",
-   "sort_key": "Mon, 21 Dec 2026 07:05:28 GMT"
-  },
-  {
-   "id": "news:ae0bcdab24cd28dc",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "美 훈풍, 코스피 '급등'...삼성생명·LG전자도 '껑충'",
-   "source": "초이스경제",
-   "date": "Mon, 21 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBWVhxdHd5SGhSb1ltUDY1MEVHZm84cjFXbG5XZllLdElmZ0ZNaXpBYlZ6anY2WE5saGYyNVpvZ0VYck1ockNhc0tlMWc2Z0RGcEtIYWJfelAwNWl4QU52UHdzRTVfVFd2OVBpaEw3UdIBc0FVX3lxTE5tcjNabXBYS21IaDFmUm9wSXcxbDNibWtiOTFlZG5OYjVwWWIyN3R4Tm13U0Zkei1KaWgzSDhLdFZEd3UyQk5BRTcxZG5SaXo1SEl0RzlQUEcxREgtejI0eVpLVnp6dmw5VGZuSUFldXV2SEU?oc=5",
-   "sort_key": "Mon, 21 Dec 2026 07:17:03 GMT"
-  },
-  {
-   "id": "news:1f92d0d0241f42d3",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "교보생명 대산농촌재단, 농촌 지속 가능성 주제로 제2회 농촌포럼 개최",
-   "source": "로이슈",
-   "date": "Mon, 21 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1xalZ3Q0I1Wi1CM1ZnUlplOWlsQmkzaWJxTTg2eUZxanh6Vk5QSE16bEJRd1BoNmQybXZLYWdMVDUxUnpwUUtSVXRIelRmRlhPLTdTTTRrMlhiYVZmN2NhT0Z1MGwzNnBvSmdlZFpJS1ROVENkcV9nMnJB?oc=5",
-   "sort_key": "Mon, 21 Dec 2026 07:20:41 GMT"
-  },
-  {
-   "id": "news:178712ef70485033",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "사진=삼성생명",
-   "source": "전자신문",
-   "date": "Mon, 21 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMigARBVV95cUxQQ3RXSGZBeWNEaC1OcnVhT21VTnJJcFUxN1k1dU9nOTRJcThMZmg2bkdGV3RTbHdPOUlxZmlIQmpFRXNKOHhza0dKdVZjTUJpd2xKLXgxQUFTNnduTGs1TnNoV2NuSzR3ZjJJZEpOTXNKc095VDMzRWxNWWNFR2ExaEJRUDExU0Z0VEh2eUotbHR5U19QaERUbkhpam03alk3eFl4REM1V1pjcVpIV0puT29QUUE5eGE4VFpQWjMxV2gyWHlQQk00X05pbk1lS0ptRk9MX2ZQUk52MUkwY0ZFMGc1OThoWGltNkpGUGVNZ0JxbU5CZnJCTGdDUGltTk9OUHZmNzFNeU9Od28taDQ5c01XSmZFUjVCWFZhb2c5dm9FU18yQ1VRVVNvbHktcWVyVXpzOEdDaGhka3JXNnhPY0NxNmxjUzllNkc4TGpQcll0YVh2aEJzclo2ZllIYkczRVkzdWkweDVRZW5tZGpJM2tMYTlsXzVmWTRHSU55RGZ4ajh6NWFiazFoYVhqcEZ4azZHazVRQ0ZOeThUREh3TzRlOGNEajgybTFmS2ZWYzZlem5DZlVVaWZnR1UybmhwRnhNMkN1MkgtT2ZtOUVWQ3N3UVZkUzdTQjlGWTFvaTZBZDdfR1lIQXczUmUxelIyaWQtbllBT0NIcTZkYkwtYg?oc=5",
-   "sort_key": "Mon, 21 Dec 2026 07:57:54 GMT"
-  },
-  {
-   "id": "news:13624052009f5964",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "교보생명 대산농촌재단, 제2회 포럼 진행",
-   "source": "이뉴스투데이",
-   "date": "Mon, 21 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jQW9LRVNTRjg3b0w3N1UyeE1aZlc3RW9pN2J4U2lpaTQxU0Q3ZE5pR3YyQ21OOHI5YjlSSkh1WXJkaUV6bmJjWUxtTS14SnpaTHd4clZJNTFrWXQ4bjFvUnFqOFhMQzhRUlNELWFWUm_SAXRBVV95cUxQNzRHWkpMMlNLSzBGQl9hX3cyUGxvcGZFUHYwVTRPRXdCampSS0h2YjlURWcyRlFIN28tTi1SOUhmdl9vLWJ6ZFpyYi0wN0djUUxIVy03MUloQmw2WlZoMWpFMU53QTBHbERNZHFYa19jQlc2TA?oc=5",
-   "sort_key": "Mon, 21 Dec 2026 08:39:09 GMT"
-  },
-  {
-   "id": "news:c8c43355ece48640",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "30일 광화문 교보생명빌딩에서 김문석 교보SBI저축은행 대표이사(가운데)가 사명 변경식을 진행하고 있다. (사진=교보SBI저축은행)",
-   "source": "전자신문",
-   "date": "Sun, 20 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiqwlBVV95cUxOOVNPNy04Z3VUZm1RdFk2bmVnclR1U0lJWFVaQ1VlVzAyWHpnVFB3aW1aN0F1eWFzU2JEbHA3X0Y0SlZuY290VmJjNmFodkd3SWJFa3NLN2FwUzhtZzVmb2tiV1Jia09ZekhLZlZUVV83akNmb19ndkU5VUY2QnZEOU93Uk1iRTRDSHYyYnZzSW5Xa3FYS0hfMnBuNWJtaWJzdEFuQk5TR21WM3VKaFJZV2JjOXdMZlR5Nzk4cjlGdlJjVzBJWVFDNHFVYWlfQVVHZVhRbXhMeVNpVHJlZllWMnRFRTItQkFoNUNBNlRKenU4bHYyLUhBLUtlc2RvaUpoeFNEVUR6cjE4cnlfQkp1OVA5SVV5MmI2bXZaQXNwQ05taVRVTTVSS05SRTlUa3hfQWd2dDdBdHg3ZzlrZXcyczBOekN6dUJWejdYQzVrcWw5aEZXa1FfNWxUeTJ6VEZnTEpqYXpyZUxSZVRQVnV6eVhyVFdZMHdWOHVaN1phblBkYmVidlhxUmNEd2JvbHVOTGs4dVZaV0VCMDZzWkwwRHdOV0h3RTBveEwwMmhIcjE1WEpGdnhPR0lZSXcteUNRVFFIZ250UW5hWWd2LUhZWVF3bnlVWVlveThlSWZYNTZ1WTFyMXJuR1dHZ1htOVJSczVBVFVvS0NIN2hKa2ZTMDF3RTh6UVM5OFFENG00Wk5lanJTMExFMGtHUXI3TXRULVVuVm5icnNLUE9EbFY5T1B5Sjk0eUlhQWxFZjlrZzBzRVRzNEl6QjRUWXY5Q0N2NXlDTU8tdWszSkhwRGMxd29DYjE4WEVHUy1YcW9fdnR1OFlGeG9VUWNhTE5vT2dma3VNWU9hUHZFT2Z1azdpVTUxVm5CeUpzdUdKTl9SU1l6MUg5a0RqOTM1ZVIzSGxheGc4QklWcVlJcUtHNnp1aDB5dUN5aTdqU3FxSVJsTnhhODRWd2ZNbm5lQWpyelluMkxXUDdqYzg2YkVuekt0Yy14dkZnaEJoN1VWN2VDUjRpZUlvZC1vODl2UGpsN1lUQXo2QVhMZzZURGlxM1A3Qko5aldUYjd4VjJfLU1vY1BRX3FWM0ItZWRLbVlfWWs0a05pblRKUlR1aHFCOFlRMXZ4alhsU0xvOTRhektuSVllLVZqRUgzdEdTU05wWmVjeVlGcUpsV0R3ZU5nY3VPbE5VM0Zfc1hMTDNsQzM5VFZQLWZFbmt3T29JbEE1emp3ZE5sTkJWTmVVUXp1Z1JXNEF6cUhNeFY0S29FT1ZUaTR3UVVqUGFfVGVqT0dqMWZXTmtZbDVNbVdsOGY4R3o5eHJpaGxMYmVDTUJCT3RxQ1hLQnUzOEVGdmF6YlJwXzlObW9JOUlXU2FxX3QweVRYQW9QdlowYXYyT2tDV2ZmZ0pPZk5VQVotSUVzMnhtbENQNjdlOXZEWlJ2UXJJNnl3X1dnTVA3VkduZHhQZnNhZ0wydzJlVjVKeE5Fa1MtYmV3YVYybnlVcUgteTFKbHZMZUwwUEF5SDhycUJxNTBkbjhGQWtmbUhCdVpzTE41aXVZOEVIMlNlR3l2eF9meWQtcGR3c1dLWlhmNVo4?oc=5",
-   "sort_key": "Sun, 20 Dec 2026 13:34:50 GMT"
-  },
-  {
-   "id": "news:84c64ebd35b92cab",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "현대해상 3000원, 한화생명 150원?… 준비금 완화에 엇갈리는 배당 봉투",
-   "source": "금융경제신문",
-   "date": "Sun, 20 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zcUEtdzkyZUtpSi01WjZaTkE4VDkyRU9Yd1Rod3NpRDFoV3hrdGRQNldRQVNxX2RZb1luU1pVRTJHMEpueUk5OFdqRG82X1VIU0RabFdISFZUbVRfYk5HZmxZYk42QkJDRlB5OdIBb0FVX3lxTFBydTdfeC1XM0Y4aUNQV01NYjRobXBfNlh1S0VTd2RiMG1vSmZPRHpfLTRQVTJlUlhlcEdQZ1lkOUFuWlplb3pWeWsxTzNnNTJqQjNWNFdmeDJpSHJ6bWNheDZoSzU3MnBCckk0c0locw?oc=5",
-   "sort_key": "Sun, 20 Dec 2026 23:02:25 GMT"
-  },
-  {
-   "id": "news:31772f698d103662",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "삼성생명, 삼성자산운용 사모펀드에 5992억 투자 추진",
-   "source": "토요경제",
-   "date": "Mon, 21 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qbHZsajlQQ3JwZk15U1FlT2p0TjNZbFFBLTFnUzJ4Wk5RMVdra2k1Ym5OS0lmdzJISFNFbzZXWU9uUG9qVUVhNUpTelBjOVhCWmpfV1hzUGlhVGptRS1DMtIBb0FVX3lxTE5JLS1iVVdMWHowLURfaFUxeEk0VzRXZ3VLaC1kQnVYMXJMVG9yMEVIOWxxTmtTVWE5cmRwdXN2bERKWW1VWEthclRMSWNGMGVBSDc2NnJfUVYzR1M0ZGF2bm04X01maW4tOURuX3JfRQ?oc=5",
-   "sort_key": "Mon, 21 Dec 2026 05:12:12 GMT"
-  },
-  {
-   "id": "news:80f785a9d36e7842",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "24일 서울 여의도공원에서 열린 '서울 플러스 10K'에서 왕서윤 선수(왼쪽)와 박찬혁 한화생명 PLUS 부문 미디어&마케팅실장이 후원금 전달 기념촬영을 하고 있다.(사진=한화금융)",
-   "source": "전자신문",
-   "date": "Mon, 21 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMisgtBVV95cUxQWjhWckdnbXlMWnJmLUZ5bHVPYkVmcjFjaTFpLVJzNDBLTTFOaHpHV0tXeXJnQUVtaDF6a2Y0c3p4ZUgxR1o0U3piREFNdDkyS1RnalNGcDU5YjJKd1VkZE5ZNV9YWnZnZGY4VEFQY3Zub3d3d0lkX0V5dlYxY2hoVktjSWoyWVEzSmxfQWRuU1FYelNNRFZtWXF6Smk2RmpkUURoT1Fvai01djJ3TWlsV21IQ2RleFp0ZExVcDdKTUxhUjNGdXVaN3hmYloxMVR2ZHJLTWFobVptWENjWWFZLVV1OGJtZ19wLWhuclR1ZF90aUNBTFNlUnlWQ19MUnhKM1lGOElYMDJ6QU1SbS1uZGdkaHRLWENnOVdaa0d5XzNHUlVWMENFTDVtTGJpSXFET1czVnBHTnhXaEtXcnYzaGtOTjF1MDkyb0NkTlN0bEFPX2dhdnRXc3FhRnpRWHpBR3BmMUZtWFRFbkFYcVdIZTdubVc3dFZxVkoyN0EyeVEyOUhIaUowQjZPaW80NmQxbThJSmFXaDNUX2VzSWU1RWl1Z01TTEV1NC1IWFN0eE5yRmdzX1NUVHBWUVV2bHNOcUpOV3pKQzdVMG5XNTNlLWtndWd3OVVfSXNVdE9wTTZuYzBnMkdOOXRKTThSQnlKU21NYVVIRzhfOUJSQTVONnZnaEZTZ0pOcjFCakE5OVEtcVZ1dFY3NzFvQWQya24ydXB5TUlMUHcyYTJxZXNmMi1paTZDWmRoV1p0RzVKWDZSUm9oSUJzS0d3Q1dLSHB1NVpiWkJUYnU4Rm9EcmJrc19ZaDR4QzljV0ZTbnJxaHJvYlhOX3A5clJmWC03SExBYmpSWlI5M3ozcjB6d3FYd29EcldXaUpOaVdNazZuSlBaVTlTa1NSM3NMdXBzMGVxa2Rna1MxcTFFLUFiU2tGQmpTbDluR3c5bnhGendUQnJwVmJuTk56VTN5WG1xcHBXeWN1QU1qUDdPYi1DUVF1dmp5cFlBTnhVY2xQc0VIaVBVekp4bkVwbW9lVVpFS19HWEFGakdyaHBxTGxPRjB0RS1YbE1iUGM0aG8zNFowU0lwUTBWSWlVSUI4X0hWVHFXWjZLbzB0a2xGeTExQXBCQk5NdW9nRF91ZUIyUXU1RjRaZjZPQWxCZ1BqcGlnWGM1cjRVUV8xZV8ydDFETmdYcEs5RkZ3ai1uTnU3dDczanhUbV90UmVuTHRZRGtvSlB0VENmcmVMY0tDU1ZNOTc3eUpMYW53RkdnLVVkamt3TFZfUnlObkhQd0c2Rzdac1pzaHQyOFp1RjA4M3ZSenpmV2lYcUNJN3EzT3RaV19lZEZaMWM2MXJycHBJalVMM0gtRkdGei1YczhjYUw5V1gxQURmbjRYVXRuVV9VNHhmRldadUNQcEs2elVONk1sM3lqeEVTY0NKREpoRFVMOUNQQ1c5RjlNaHNQNThhN2hNUHpFeTFLTmdyWUNXZDIyOEczcEswN2lZYWhtRzdNcF8zRzd4ZnZ3Z1hObllneW5XSjhMc1V3SjJDTWF5ZjRwTDRmby1VcHBBaHp0NDN5Y3FySzctUV94Zmh1cnRSSnE5TGNxMHM0NzZteWNzT2ZiMGp0cmVaZ3JJbXBpUEVLSDVOZTU1VEtsN2ZLUC1pNXpJZEMzMnRzS1NxeFF5VnJCQXRweXJFbUdneGlha3ZPQ2RGZzBkcVFld2hmZmViQjA4MDFacjR2ZFpFSUdVUGgxX18zZ3FKVzhiMnJYQ2F6ZmtzOEw3ZW9OOWFBRDVkaWNOMC0tMFJIak13TmFneDFMZkNmSFFaMUpNeWY4SUJ0aDZjRnRkUEZ4eURFdldRTTJCclVlQkQtZzZOX1ZmVWNZMUlvbmpWVy11N09uNFlBTTJZbzJLUGNUVFZIWUM4YnVxOTFldWZuUzR1Umw0Vld1SGdaQnc?oc=5",
-   "sort_key": "Mon, 21 Dec 2026 17:11:40 GMT"
-  },
-  {
-   "id": "news:bbc090b7c5129bb8",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "[올해의 CEO] 이경근 한화생명 사장, 신계약 CSM 지속 성장",
-   "source": "FETV",
-   "date": "Mon, 21 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEUURCYW9aRTVJTWt2NU53T0tybUh1MlFtS1JkMlc0cFR5MEQ0VjFaMnpXUmM0YWJZZlB3c0REQXJxd2s1RHU3M2FMczNDRG90TmxSNUN4WG5mUmJ1X1Z4a2RHemlfbjFF?oc=5",
-   "sort_key": "Mon, 21 Dec 2026 21:00:00 GMT"
-  }
- ],
+ "news_queue": [],
  "initialized": true,
- "last_digest": "2026-12-21"
+ "last_digest": "2026-12-22"
 }
