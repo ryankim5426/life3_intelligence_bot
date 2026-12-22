@@ -1,5 +1,7 @@
 {
  "seen": {
+  "news:eb301293e67b6dc5": 1797978197,
+  "news:069f9dc3e69cbc4e": 1797978197,
   "news:ba72d3a1771e06a1": 1797960565,
   "news:b991c866d8240d6e": 1797960565,
   "news:e1edea30b07e3397": 1797960565,
@@ -2997,15 +2999,9 @@
   "news:29024c11c6bcc97b": 1790814244,
   "news:b9ba02e06fcb25d9": 1790814244,
   "news:25504768b90a757b": 1790814244,
-  "news:3187baef17e5c7ae": 1790812251,
-  "news:b27870d149e4b453": 1790812251,
-  "news:7f95a392c92f6623": 1790811157
+  "news:3187baef17e5c7ae": 1790812251
  },
  "stories": {
-  "20일 서울 강동구 강동경희대학교병원에서 조규식 교보생명 부사장(오른쪽)과 이형래 강동경희대학교병원장이 업무협약 체결 기념촬영을 하고 있다.(사진=교보생명)": 1797707873,
-  "교보생명, 퇴직연금 운용 경쟁력 보험업계 1위": 1797707873,
-  "이미지=한화생명": 1797707873,
-  "한국장애인고용공단-한화생명보험(주) ‘장애인 고용을 통한 ESG경영 실천’ 업무협약 체결": 1797718971,
   "31일 서울 중구 충무스포츠센터에서 열린 '위케어리셋 크루 운동회'에서 참가자들이 기념촬영을 하고 있다.(사진=한화생명)": 1797729572,
   "[BK 프리뷰] ‘백투백’ 치르는 우리은행과 ‘3연패’ 삼성생명, 단독 3위가 될 팀은?": 1797729572,
   "롯데마트, ‘끝전기부금 나눔 행사’→한화생명, ‘2026 오렌지 산타’": 1797729572,
@@ -3115,7 +3111,8 @@
   "한화생명, 군 장병 금융사기 예방·자산형성 돕는다": 1797960565,
   "[보험업계 동향] 한화생명ㆍ현대해상ㆍDB생명 (12.22)": 1797960565,
   "[ESG] KB국민은행·교보생명, 미래세대를 위한 연말 사회공헌.. 양육시설과 청각장애 아동에 나눔": 1797960565,
-  "교보생명, 청각장애 아동 466명 지원…소리 찾고 꿈 키우도록 돕는다": 1797960565
+  "교보생명, 청각장애 아동 466명 지원…소리 찾고 꿈 키우도록 돕는다": 1797960565,
+  "보험사 배타적사용권 40건, 생보 늘고 손보 ‘뒷걸음’…삼성생명·한화손보 7건 '최다'": 1797978197
  },
  "news_queue": [
   {
@@ -3557,6 +3554,16 @@
    "date": "Tue, 22 Dec 2026",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcktpUlp0RU8zOHNkUzV6N3RERl96dDBIMEwxOE5SVXZPMFNjV1JUVzNEQTRDYWd1OWRyOE16dE1RLW5rM3JXVmhWZlBmOEtScVg3am9CeHZMVW5xc0JFRFk0NURTeFNXN1FLZFZqZnBzLWpPQXdieGxzbE9sOWV6LWxHSlM?oc=5",
    "sort_key": "Tue, 22 Dec 2026 12:24:25 GMT"
+  },
+  {
+   "id": "news:069f9dc3e69cbc4e",
+   "kind": "news",
+   "company": "삼성생명",
+   "title": "보험사 배타적사용권 40건, 생보 늘고 손보 ‘뒷걸음’…삼성생명·한화손보 7건 '최다'",
+   "source": "소비자가 만드는 신문",
+   "date": "Tue, 22 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1DU0Z2WHJZajZQQ0JabW5VNzdmN0I3c0Etc3VmTEIzalFHX0VWR29kSkJOVFJtSFpMdTBmdUwyM1Eza1djaHhMZ0hMZ1BPUTB6V0hqUGQ1NzhZUlNoZjFxRXp4X2RINEFhbVFHV2RGc2sxdmc?oc=5",
+   "sort_key": "Tue, 22 Dec 2026 21:10:00 GMT"
   }
  ],
  "initialized": true,
