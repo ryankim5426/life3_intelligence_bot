@@ -1,5 +1,16 @@
 {
  "seen": {
+  "news:ba72d3a1771e06a1": 1797960565,
+  "news:b991c866d8240d6e": 1797960565,
+  "news:e1edea30b07e3397": 1797960565,
+  "news:ea9027be835dfe75": 1797960565,
+  "news:d1f27a02bb286fed": 1797960565,
+  "news:5b57e38311e55071": 1797960565,
+  "news:7be0fb2befad89cb": 1797960565,
+  "news:5db553f70688706c": 1797960564,
+  "news:e0870188be0f52b7": 1797960564,
+  "news:2ae13abb7b770973": 1797960564,
+  "news:8e9f822f792b9b7e": 1797960564,
   "news:cd1d50c8fb224bfa": 1797933457,
   "news:02105bc396256b49": 1797933457,
   "news:90eb0f4b284889f8": 1797933457,
@@ -2988,23 +2999,9 @@
   "news:25504768b90a757b": 1790814244,
   "news:3187baef17e5c7ae": 1790812251,
   "news:b27870d149e4b453": 1790812251,
-  "news:7f95a392c92f6623": 1790811157,
-  "news:04f57772c5e209b0": 1790805264,
-  "news:ef89ac1c169a0d8b": 1790805264,
-  "news:678fc2ae7d5d87ed": 1790804144,
-  "news:348345be843a9581": 1790804144,
-  "news:c7c0fea98e2dc792": 1790802922,
-  "news:20e7a8d33b6b6fa5": 1790801504,
-  "news:eed078c1c2cc61c4": 1790795813,
-  "news:c448751e9cc10d57": 1790795813,
-  "news:cdd0376f070b7eab": 1790795813,
-  "news:7f955e57c6d08925": 1790781603,
-  "news:ecbfc23ed6487648": 1790778608
+  "news:7f95a392c92f6623": 1790811157
  },
  "stories": {
-  "14일 여의도 63빌딩에서 열린 'WE CARE DREAM 저축보험 계약 체결 및 약정식'에서 안준상 함께만드는세상 상임이사(왼쪽 첫번째), 김중원 한화생명 경영지원부문장(왼쪽 여섯번째), 김순이 월드비전 국내사업 본부장(왼쪽 여덟번째) 및 관계자들이 기념촬영을 하고": 1797676590,
-  "DB생명, 소비자보호 평가 2회 연속 ‘양호’…한화생명, 상품설명서 개선": 1797676590,
-  "삼성생명·삼성화재·삼성카드·삼성증권 애플리케이션을 하나로 합친 통합 앱 '모니모'가 제공하는 간편결제 서비스 '모니모페이'에서 삼성페이를 통한 현장결제가 가능해졌다. 서울의 한 카페에서 모니모페이 사용자가 삼성페이 서비스로 결제하고 있다. 이동근기자 foto": 1797694582,
   "20일 서울 강동구 강동경희대학교병원에서 조규식 교보생명 부사장(오른쪽)과 이형래 강동경희대학교병원장이 업무협약 체결 기념촬영을 하고 있다.(사진=교보생명)": 1797707873,
   "교보생명, 퇴직연금 운용 경쟁력 보험업계 1위": 1797707873,
   "이미지=한화생명": 1797707873,
@@ -3111,7 +3108,14 @@
   "한화생명, 장병 월급 관리·투자 교육 나선다…삼프로TV에도 콘텐츠 공개": 1797933457,
   "한화생명, 국군 장병 금융역량 강화 나선다…45만 장병 대상 교육 확대": 1797933457,
   "한화생명, 국군 장병 대상 금융교육 방송 제작 추진": 1797933457,
-  "[함께가자 우리ESG] 한화생명, 국방홍보원·이브로드캐스팅과 장병 금융교육 맞손": 1797933457
+  "[함께가자 우리ESG] 한화생명, 국방홍보원·이브로드캐스팅과 장병 금융교육 맞손": 1797933457,
+  "교보생명, ‘2026 다솜이 소리빛 산타’ 행사 개최": 1797960565,
+  "[보험브리핑]AIA생명·NH농협손보·라이나손보·교보생명·DB생명": 1797960565,
+  "한화생명, 방송 콘텐츠 통해 군 장병 금융교육 확대": 1797960565,
+  "한화생명, 군 장병 금융사기 예방·자산형성 돕는다": 1797960565,
+  "[보험업계 동향] 한화생명ㆍ현대해상ㆍDB생명 (12.22)": 1797960565,
+  "[ESG] KB국민은행·교보생명, 미래세대를 위한 연말 사회공헌.. 양육시설과 청각장애 아동에 나눔": 1797960565,
+  "교보생명, 청각장애 아동 466명 지원…소리 찾고 꿈 키우도록 돕는다": 1797960565
  },
  "news_queue": [
   {
@@ -3483,6 +3487,76 @@
    "date": "Tue, 22 Dec 2026",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Ba0NPNXZRb3RKcXBHRTd2MUxKd2dyaGJCNmRUUmxUblF3YkM3NUFsWWNIMUxyNlZKeXZqR1RKQ09CWVBZdHlZalVvQXI3YnpHdkI5TnhOOVk2T3dyV2xEMlZCbjQzcjB6b1hvag?oc=5",
    "sort_key": "Tue, 22 Dec 2026 09:41:28 GMT"
+  },
+  {
+   "id": "news:ba72d3a1771e06a1",
+   "kind": "news",
+   "company": "교보생명",
+   "title": "교보생명, ‘2026 다솜이 소리빛 산타’ 행사 개최",
+   "source": "보험신보",
+   "date": "Tue, 22 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kUUQ5N1NieFdlbU9sOXE0TGJVWERMNU1sbXJ2c0tZVDBvY2wya0IydExvY2tmQUtrTXY4SXhQUTg1YmNCelUzWFBCOXoxOFhjUWJBWWh6bTNZXzJleTdGVVV5eGlDdXlNRWpr?oc=5",
+   "sort_key": "Tue, 22 Dec 2026 01:00:00 GMT"
+  },
+  {
+   "id": "news:b991c866d8240d6e",
+   "kind": "news",
+   "company": "교보생명",
+   "title": "[보험브리핑]AIA생명·NH농협손보·라이나손보·교보생명·DB생명",
+   "source": "메트로신문",
+   "date": "Tue, 22 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82QXlwcjgxODZUdVpfOFltTVpBd19XRzFwbktDUWNJRDRRM2JVbm42NGY1Q3FGNFhLcjlkNGNTQ25ZWENWckVGcHJKdldEWXNUMHEybHBRcFE3bThGRllJMA?oc=5",
+   "sort_key": "Tue, 22 Dec 2026 06:10:06 GMT"
+  },
+  {
+   "id": "news:e1edea30b07e3397",
+   "kind": "news",
+   "company": "한화생명",
+   "title": "한화생명, 방송 콘텐츠 통해 군 장병 금융교육 확대",
+   "source": "팝콘뉴스",
+   "date": "Tue, 22 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDTTF6ZHVMN3hyZUc1S01Tb2FNVmFlNFBMRTBDY09NNURPS09uX2haSGdMZVNENHB3Ung5aWZVRnUyU09Obi1NVDI4Yk9jMURvZnpkM3Z0SldfcXA2TXB1UWIwRTlWUUVIN3A1d2VBQdIBckFVX3lxTE93MHV3OVlwMFlhZDdVNUFESURYYlBlS2s1UFFudDZEUWQybEtaTTdYSDNrLTNmbXdZcF96emR4dzVOaHBINFdmbVBlQThkSndjV0FaVHdNcVBtekc5UzRRLVZtRFJvbDU0dlN1Q1hMeVF3dw?oc=5",
+   "sort_key": "Tue, 22 Dec 2026 08:07:05 GMT"
+  },
+  {
+   "id": "news:ea9027be835dfe75",
+   "kind": "news",
+   "company": "한화생명",
+   "title": "한화생명, 군 장병 금융사기 예방·자산형성 돕는다",
+   "source": "한국보험신문",
+   "date": "Tue, 22 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MVWp2OFBheWJrUnNxOWlWaVJEdGFEZXB2N0o5cTlJYV80bklYOVZ5ZmVZUWhGWTJNNXY1SHJDUzBNQXdPQ3pUczZ5anpEME8tQzQ1M3ZIMEUzajBtQ0ExRFRkeEw3YXBWaGNZ0gFvQVVfeXFMTy1XUTdHR1A3QXQ0Y3ZfQTMtYkNCZkJZS1c4b19KRVNCNEVzRlBsdEM0aWo0NlFaWGFSTWxpeEZmeDlrTDEtQjd5Ri15X3JTbGt3MmViUTN0Sk9XY2xNOUZ6bjg4S005WlB0c0JremVJ?oc=5",
+   "sort_key": "Tue, 22 Dec 2026 10:22:43 GMT"
+  },
+  {
+   "id": "news:d1f27a02bb286fed",
+   "kind": "news",
+   "company": "한화생명",
+   "title": "[보험업계 동향] 한화생명ㆍ현대해상ㆍDB생명 (12.22)",
+   "source": "위클리오늘",
+   "date": "Tue, 22 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HOGhDWExkd2hhODktTERTcUg1bTRpMGNsRHJva3RYb2hZZzgzTG8zWlBWckdxRDUtYlE4QV9ZbmVuZlVhLWlORHB3RGVBcUhvXzA2UjJCUjVWVUFWQnFwWnJFcDlwd0dSQ1U1YTVUNA?oc=5",
+   "sort_key": "Tue, 22 Dec 2026 10:55:57 GMT"
+  },
+  {
+   "id": "news:5b57e38311e55071",
+   "kind": "news",
+   "company": "교보생명",
+   "title": "[ESG] KB국민은행·교보생명, 미래세대를 위한 연말 사회공헌.. 양육시설과 청각장애 아동에 나눔",
+   "source": "가치소비뉴스 컨슈머와이드",
+   "date": "Tue, 22 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYd0N1X09oalJYM2thTzJYaEF5b0VTZjNROFFQRUJ3WFQ2YXFPTzdsWml3OElYTFQxN2tFekw1cXREWVBrbFNsNUxEZ0o5M1FRYlIxV0hJeFBQN3pxd005U3RZUDRpUzRNUFBtNkdmRdIBc0FVX3lxTE5uVEwweEE1R0RzWWtwMkZWQ1J2eVFodnFsUVZfU3FwckZySkhCc0hHVGYySjUwUVY5NDlTS01tb1JQbmM2UXdlbWtuRDR0NWVYMkdfVEJTUkZhT0J6dHpSenllSDYxV1JSTk5LN3owVWtoVGs?oc=5",
+   "sort_key": "Tue, 22 Dec 2026 11:01:43 GMT"
+  },
+  {
+   "id": "news:7be0fb2befad89cb",
+   "kind": "news",
+   "company": "교보생명",
+   "title": "교보생명, 청각장애 아동 466명 지원…소리 찾고 꿈 키우도록 돕는다",
+   "source": "글로벌이코노믹",
+   "date": "Tue, 22 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcktpUlp0RU8zOHNkUzV6N3RERl96dDBIMEwxOE5SVXZPMFNjV1JUVzNEQTRDYWd1OWRyOE16dE1RLW5rM3JXVmhWZlBmOEtScVg3am9CeHZMVW5xc0JFRFk0NURTeFNXN1FLZFZqZnBzLWpPQXdieGxzbE9sOWV6LWxHSlM?oc=5",
+   "sort_key": "Tue, 22 Dec 2026 12:24:25 GMT"
   }
  ],
  "initialized": true,
