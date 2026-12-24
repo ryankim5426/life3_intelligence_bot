@@ -1,5 +1,12 @@
 {
  "seen": {
+  "news:6c100262a47cfcba": 1798127801,
+  "news:ab1a551968da1ee4": 1798127801,
+  "news:f703e1b47bc79878": 1798127801,
+  "news:f6660fe45d9403d3": 1798127800,
+  "news:85295d76361d7ca5": 1798127800,
+  "news:cb673124baa7663c": 1798127800,
+  "news:603bca7994abe3f4": 1798127800,
   "news:e3d3c0171299beb8": 1798101605,
   "news:563c78f47c6b87d0": 1798101605,
   "news:41e8f7bc85b6faec": 1798101605,
@@ -2992,33 +2999,9 @@
   "news:50f3fd0b73110230": 1790900567,
   "news:e93e9dff2286e6b2": 1790898690,
   "news:045365db3f81b742": 1790898690,
-  "news:63c4e0f2ab038fee": 1790896394,
-  "news:0bfa965d12a25901": 1790895265,
-  "news:cdbff75235e1b310": 1790894308,
-  "news:4d9c4d6ef13d17bc": 1790891196,
-  "news:41ec74cf5a911163": 1790874980,
-  "news:7e25560332eb86cd": 1790866295,
-  "news:cf9d4c6153683063": 1790865002,
-  "news:a7c39b766ae25a3f": 1790853996
+  "news:63c4e0f2ab038fee": 1790896394
  },
  "stories": {
-  "[장중수급포착] 삼성생명, 기관 7일 연속 순매수행진... 주가 +2.46%": 1797858917,
-  "[금융계 동향] 교보생명·한국투자증권·토스뱅크": 1797858917,
-  "교보생명 대산농촌재단, 농촌의 지속가능성 모색…농지·의료·도농 연대 해법 논의": 1797858917,
-  "보험사 9곳, 흑자에도 세금 돌려받았다…삼성생명은 2년 연속 환급, 왜?": 1797858917,
-  "삼성생명, 장중 고가 28만4000원…7.37% 상승": 1797858917,
-  "한전·삼성생명 주주확정일 내년으로…유가증권시장 38사 동참": 1797858917,
-  "한화생명 주가 55원 상승 후 장마감": 1797858917,
-  "삼성생명 주가 19,500원 상승 후 장마감": 1797858917,
-  "[마감분석] 삼성생명 7%대 급등 28만4000원 마감": 1797858917,
-  "[21일 보험주 마감시황] 삼성생명 7.37% 급등…인카 4.39%·에이플러스 4.26% 상승세 확대": 1797858917,
-  "교보생명 대산농촌재단, 농지·지역의료 전환 포럼…200여명 참석": 1797858917,
-  "美 훈풍, 코스피 '급등'...삼성생명·LG전자도 '껑충'": 1797858917,
-  "교보생명 대산농촌재단, 농촌 지속 가능성 주제로 제2회 농촌포럼 개최": 1797858917,
-  "사진=삼성생명": 1797858917,
-  "교보생명 대산농촌재단, 제2회 포럼 진행": 1797858917,
-  "30일 광화문 교보생명빌딩에서 김문석 교보SBI저축은행 대표이사(가운데)가 사명 변경식을 진행하고 있다. (사진=교보SBI저축은행)": 1797858917,
-  "현대해상 3000원, 한화생명 150원?… 준비금 완화에 엇갈리는 배당 봉투": 1797858917,
   "삼성생명, 삼성자산운용 사모펀드에 5992억 투자 추진": 1797889450,
   "24일 서울 여의도공원에서 열린 '서울 플러스 10K'에서 왕서윤 선수(왼쪽)와 박찬혁 한화생명 PLUS 부문 미디어&마케팅실장이 후원금 전달 기념촬영을 하고 있다.(사진=한화금융)": 1797889450,
   "[올해의 CEO] 이경근 한화생명 사장, 신계약 CSM 지속 성장": 1797889450,
@@ -3126,7 +3109,10 @@
   "[오늘의 보험] 예금보험공사·AIA생명·교보생명": 1798101605,
   "[보험사 풍향계] 한화생명 임직원 60%, AI 에이전트 제작 外": 1798101605,
   "[사회공헌] 어린이 선물부터 유기동물 보호까지…신한은행·SK인텔릭스·교보생명 등 기업들의 연말 나눔": 1798101605,
-  "[보험 NOW] AIA생명·한화생명": 1798101605
+  "[보험 NOW] AIA생명·한화생명": 1798101605,
+  "개인정보로 테스트하고 사본으로 계좌 트고…한화생명·하나은행 무더기 제재": 1798127801,
+  "조대규 교보생명 대표, 포용금융 캠페인 참여…취약계층 지원 강화": 1798127801,
+  "교보생명, 불법사금융 예방·포용금융 확산 나서…조대규 대표 캠페인 참여": 1798127801
  },
  "news_queue": [
   {
@@ -3258,6 +3244,36 @@
    "date": "Thu, 24 Dec 2026",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpZ1l2REF2VHFOb2FzdVoyZWR0cGdidlJ2MExtTVRHSGVqOWNubEdibWhLNkJ1dzhvYnJBYWh3YmdFbFAtZGdJS1FJYXR6QjRYUkYyZnRhUi1NTFhYcnJTV0RzMnRzN0hWYUNma016d0I?oc=5",
    "sort_key": "Thu, 24 Dec 2026 08:06:23 GMT"
+  },
+  {
+   "id": "news:6c100262a47cfcba",
+   "kind": "news",
+   "company": "한화생명",
+   "title": "개인정보로 테스트하고 사본으로 계좌 트고…한화생명·하나은행 무더기 제재",
+   "source": "미디어이슈",
+   "date": "Thu, 24 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1YT1AwMTBqYVIyWlh6R3Z4cVlYb1ZYZldKbm80UUwwMmFjMURxY1drcUdTRlRQUy1hcTczT0lHUTgwWWM1S3I0OQ?oc=5",
+   "sort_key": "Thu, 24 Dec 2026 08:58:00 GMT"
+  },
+  {
+   "id": "news:ab1a551968da1ee4",
+   "kind": "news",
+   "company": "교보생명",
+   "title": "조대규 교보생명 대표, 포용금융 캠페인 참여…취약계층 지원 강화",
+   "source": "데일리한국",
+   "date": "Thu, 24 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wT1ZCeTEyWHpQby1VWHY3U2NqaGZmb0x0QnpfMTNuT2pLbElYN2kwVmZnbEFtczRscWo0REpMcnlJS0tOd3BFRmJQa2d5MGkxNmRpM2RuM2QzUWZRSjU5cUlxRWR6MzRmNmZ2bnZzTdIBc0FVX3lxTE1IRkZXSE02dmxhQnZFRGIxTlRFeExxY1ZtTVVVLXdkWVQ4d3Zmd3dhYkRzd20xSHZkVzRqcnF0TnQ0VmZCeTRyNjJacWlzSFVBaUxEUGk5OXRsSHZYdHBrOFBVSnJfNnJxZnE2NEJkVG9jNEk?oc=5",
+   "sort_key": "Thu, 24 Dec 2026 09:17:21 GMT"
+  },
+  {
+   "id": "news:f703e1b47bc79878",
+   "kind": "news",
+   "company": "교보생명",
+   "title": "교보생명, 불법사금융 예방·포용금융 확산 나서…조대규 대표 캠페인 참여",
+   "source": "시사캐스트",
+   "date": "Thu, 24 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wbjJYaWs4R3M3Q1BWYU56MXJEdjlpeS1HQWJSRWJDRnVFM1NTSEtiY0lHSmNJMnc0Mmh3blV1SGVQMllwWFRyZnpVZ3V6Vi1SNl9hSWNfUUQzT0twUkFNd1g0a2Myb1Nz?oc=5",
+   "sort_key": "Thu, 24 Dec 2026 09:59:26 GMT"
   }
  ],
  "initialized": true,
