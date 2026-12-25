@@ -1,5 +1,7 @@
 {
  "seen": {
+  "news:aa4e01c43c00f76d": 1798232181,
+  "news:852c04ed1dd993e1": 1798232181,
   "news:68870c1884d6a3dd": 1798213236,
   "news:21c636dcfa5a6560": 1798213236,
   "news:9d8fce3f52c73242": 1798213236,
@@ -2997,18 +2999,9 @@
   "news:984e5e6194c227e4": 1790911598,
   "news:0fcc1242c23fb751": 1790911598,
   "news:23ddca9e68093803": 1790911598,
-  "news:1fb4ee9f88165948": 1790910058,
-  "news:6b6604484da80ff2": 1790910058,
-  "news:b6ab9d62460f49b7": 1790910058
+  "news:1fb4ee9f88165948": 1790910058
  },
  "stories": {
-  "교보생명, ‘2026 다솜이 소리빛 산타’ 행사 개최": 1797960565,
-  "[보험브리핑]AIA생명·NH농협손보·라이나손보·교보생명·DB생명": 1797960565,
-  "한화생명, 방송 콘텐츠 통해 군 장병 금융교육 확대": 1797960565,
-  "한화생명, 군 장병 금융사기 예방·자산형성 돕는다": 1797960565,
-  "[보험업계 동향] 한화생명ㆍ현대해상ㆍDB생명 (12.22)": 1797960565,
-  "[ESG] KB국민은행·교보생명, 미래세대를 위한 연말 사회공헌.. 양육시설과 청각장애 아동에 나눔": 1797960565,
-  "교보생명, 청각장애 아동 466명 지원…소리 찾고 꿈 키우도록 돕는다": 1797960565,
   "보험사 배타적사용권 40건, 생보 늘고 손보 ‘뒷걸음’…삼성생명·한화손보 7건 '최다'": 1797978197,
   "[행동주의 펀드의 역습 ①] 영국계 펀드 팰리서…\"신세계 삼성생명 지분 소각해야\"": 1797994046,
   "교보생명 교보교육재단, 한국관광공사 공로 표창 수상": 1797994046,
@@ -3084,7 +3077,8 @@
   "[스포츠 영상] 김아름 '알토란 3점포'‥삼성생명, 신한은행 상대 12연승!": 1798213236,
   "시즌 네 번째 맞대결 승리…삼성생명, 공동 2위로": 1798213236,
   "직원이 직접 만든 AI 비서 - 한화생명 2시간 일이 13분, 한진 정산 88% 줄었다": 1798213236,
-  "용인 삼성생명, 천적 본능 과시하며 신한은행 70-66 제압… 올 시즌 4전 전승으로 공동 2위 도약": 1798213236
+  "용인 삼성생명, 천적 본능 과시하며 신한은행 70-66 제압… 올 시즌 4전 전승으로 공동 2위 도약": 1798213236,
+  "‘신한은행만 만나면 펄펄’ 삼성생명, 상대 전적 4전 전승…매진된 성탄절 혈투 끝 공동 2위 도약": 1798232181
  },
  "news_queue": [
   {
@@ -3286,6 +3280,16 @@
    "date": "Fri, 25 Dec 2026",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1oWFhndEFEcDhZRjk5a3dQMDlsdTVfamJJM01PZV9HUFFmS3BIdTZ4eG9rQlJ4WkEwSmZKQ3hKbEtUZy1WdnhKVjRFelQ2V1F5UzlYX21PbU5PUmg1UUdQdmlrLXdwWndqb1FTQTVoZm96eXpqMC1hN0tXY9IBf0FVX3lxTFB4QTNROXlGRWlwSzRiRkpCZFE2dXF3b0VyRkltU3Q5RHBEcHJyNmsydUw3VmcwdG55TnlpR3B5UVhGRHdXZ3ZYTHBSbG9EM2l5ejFyMWhvd01GaTdQZHZiREpEeXNicENvZ3BBSmtOY2IzQTZfc0VfX0dpY3Q1Rzg?oc=5",
    "sort_key": "Fri, 25 Dec 2026 13:11:16 GMT"
+  },
+  {
+   "id": "news:852c04ed1dd993e1",
+   "kind": "news",
+   "company": "삼성생명",
+   "title": "‘신한은행만 만나면 펄펄’ 삼성생명, 상대 전적 4전 전승…매진된 성탄절 혈투 끝 공동 2위 도약",
+   "source": "파이트타임즈",
+   "date": "Fri, 25 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WRGxmTUhyTnRzeW8yTm0yTUk1Sk4zaWxOU3NtOEhKemRZWTJjdmRVNjV0algtOTF2WHR3QjBjY2hBQ3hDZ01maTBSNFZxY1kxVDVwTEVNSHZBV3ROdjFkNmJjcVZNdw?oc=5",
+   "sort_key": "Fri, 25 Dec 2026 20:01:19 GMT"
   }
  ],
  "initialized": true,
