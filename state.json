@@ -1,5 +1,10 @@
 {
  "seen": {
+  "news:52d82f30e8eca284": 1798185633,
+  "news:43d1b5c1d1e64d9d": 1798185633,
+  "news:a4c0ae3ad6accb26": 1798185633,
+  "news:3eebe691e8a83708": 1798185633,
+  "news:f39fec48f0640ef4": 1798185633,
   "news:5baba36942d9e78e": 1798162079,
   "news:48330def8f66199b": 1798162079,
   "news:911ea2855cd8e8b4": 1798162079,
@@ -2994,26 +2999,9 @@
   "news:4d82b8a907a1465f": 1790904424,
   "news:1b80967184122ad2": 1790904424,
   "news:ce7ebbf568a5a7f2": 1790904424,
-  "news:9d4db3485367cc1c": 1790903152,
-  "news:0b38e7e7c26e106a": 1790903152,
-  "news:c7ffcaf7c31c2a42": 1790903152,
-  "news:14ba2137e2495f4e": 1790902179,
-  "news:bf9da926ded8a628": 1790902179,
-  "news:90035bdb2d959139": 1790902179
+  "news:9d4db3485367cc1c": 1790903152
  },
  "stories": {
-  "한화생명·현대해상, 올해 결산배당 재개 가능성 ‘솔솔’": 1797908087,
-  "[2026 행동주의 분석] 삼성생명 지분 팔라는 요구에…이마트의 영구채 해법": 1797908087,
-  "삼성생명, '위워크타워' 평당 4,400만원에 인수 완료 .. ‘남경센타’는 다음달 26일 입찰 - SPI": 1797908087,
-  "사랑의달팽이·교보생명, 청각장애 아동 가족에 성탄 선물…인공와우·언어재활 466명 지원": 1797908087,
-  "서울 종로구 교보생명빌딩에서 청각장애 아동 가족에게 크리스마스 선물 전달": 1797908087,
-  "교보생명, 청각장애 아동에 희망 선물…'다솜이 소리빛 산타' 개최": 1797908087,
-  "[포토 직썰] 청각장애 아동에 희망의 선율…교보생명, 8년째 크리스마스 나눔": 1797908087,
-  "[포토] 교보생명, 청각장애아동 크리스마스 오르골 선물": 1797908087,
-  "사랑의달팽이·교보생명, 청각장애 아동과 연말 나눔 행사": 1797908087,
-  "교보생명, 청각장애 아동에 오르골 선물…꿈 향한 도전 응원": 1797908087,
-  "연패 끊은 용인 삼성생명, 연말 2연전서 ‘선두 탈환’ 승부수": 1797908087,
-  "삼성생명, 27만원대 하락세…배당기준일 변경 등 공시": 1797908087,
   "[SV 리포트] 삼성생명, ESG 투자 잔액 2022년比 67%↑…운용자산 5% 넘어": 1797933457,
   "삼성생명, 역삼동 '위워크타워' 매입 완료": 1797933457,
   "교보생명, 수술비 지원 넘어 청각장애 아동의 꿈 응원": 1797933457,
@@ -3113,9 +3101,54 @@
   "코스피 '봄 배당' 대세 굳어졌다...삼성생명·증권도 올해 첫 합류": 1798146817,
   "교보생명, 포용금융 앞장…금융권 연말 나눔 행보 이어져": 1798162079,
   "삼성생명, 간편심사보험 부당인수 등…과징금·과태료 25억8520만 원": 1798162079,
-  "크리스마스의 기적 일어날까⋯신한은행, 삼성생명전 11연패 탈출 도전": 1798162079
+  "크리스마스의 기적 일어날까⋯신한은행, 삼성생명전 11연패 탈출 도전": 1798162079,
+  "[보험업계기상도]한화생명 ‘맑음’…DB·한화·KB손보 ‘구름 조금’": 1798185633,
+  "[금융 HOT 뉴스] 교보생명, 청각장애 아동에 오르골 선물…수술·재활 466명 지원": 1798185633,
+  "‘718일 만의 승리 도전 vs 맞대결 12연승’…신한은행·삼성생명, 크리스마스 맞대결": 1798185633,
+  "교보생명, 금융취약층 보호 강화…금융권 나눔 확산": 1798185633
  },
- "news_queue": [],
+ "news_queue": [
+  {
+   "id": "news:43d1b5c1d1e64d9d",
+   "kind": "news",
+   "company": "한화생명",
+   "title": "[보험업계기상도]한화생명 ‘맑음’…DB·한화·KB손보 ‘구름 조금’",
+   "source": "NSP통신",
+   "date": "Fri, 25 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXWXRsU3BnX05OR1BETjZkV01velVSUjlKZDBhcHNDNG9KLUplQUFOd2hHY1B6ZTQ2dWtlNnJnV09kS3prTDFQZ3pkTUFqVlV1Y0RDWjVCYlNKal9rMzFsdw?oc=5",
+   "sort_key": "Fri, 25 Dec 2026 00:35:21 GMT"
+  },
+  {
+   "id": "news:a4c0ae3ad6accb26",
+   "kind": "news",
+   "company": "교보생명",
+   "title": "[금융 HOT 뉴스] 교보생명, 청각장애 아동에 오르골 선물…수술·재활 466명 지원",
+   "source": "비즈월드",
+   "date": "Fri, 25 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBER01NUnZOZ0FOZVF6NzN1alZtRWdXUm9aVkJScVphU0VmR2FaSFpTZGY5c2x6ZlI3bDFCeWw2dnh3MGhaVk9VWk9pdFlWbTZIaEZjUGhqVmozcXN6Tzk5V1BSRkpIaEN6ckY0?oc=5",
+   "sort_key": "Fri, 25 Dec 2026 01:48:00 GMT"
+  },
+  {
+   "id": "news:3eebe691e8a83708",
+   "kind": "news",
+   "company": "삼성생명",
+   "title": "‘718일 만의 승리 도전 vs 맞대결 12연승’…신한은행·삼성생명, 크리스마스 맞대결",
+   "source": "제민일보",
+   "date": "Fri, 25 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOb0plXzgtZHdvVWEwaEhXQU9YR25HR1VqY1JXU0tuUzRYZEFMVW1LUXN0OE1xUzE3ZFkzZmI4QkUyTE5wbXkzYjk3QnhNZ21SWjRrLVhIa3h4alNLN1JjSUQwMzJDeDQ?oc=5",
+   "sort_key": "Fri, 25 Dec 2026 04:08:02 GMT"
+  },
+  {
+   "id": "news:f39fec48f0640ef4",
+   "kind": "news",
+   "company": "교보생명",
+   "title": "교보생명, 금융취약층 보호 강화…금융권 나눔 확산",
+   "source": "스페셜경제",
+   "date": "Fri, 25 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52S3VGb0hoemxIZGhnLUR3QnBLejFmWW8taG50SWYtWjZvR0NCZ19IRkNXTkQ5SGlPNzhmMWY1NlVMSS1OUDMwOVJUT3YwaDRIMlYzbXFfaHA5eHdtNE5SQUpDeUlHZXozZXhfRQ?oc=5",
+   "sort_key": "Fri, 25 Dec 2026 05:52:17 GMT"
+  }
+ ],
  "initialized": true,
  "last_digest": "2026-12-25"
 }
