@@ -1,5 +1,9 @@
 {
  "seen": {
+  "news:5baba36942d9e78e": 1798162079,
+  "news:48330def8f66199b": 1798162079,
+  "news:911ea2855cd8e8b4": 1798162079,
+  "news:54107b58a995b7c5": 1798162079,
   "news:274bba26e7e64625": 1798146817,
   "news:7e29245fd64d0091": 1798146817,
   "news:6c100262a47cfcba": 1798127801,
@@ -2995,16 +2999,9 @@
   "news:c7ffcaf7c31c2a42": 1790903152,
   "news:14ba2137e2495f4e": 1790902179,
   "news:bf9da926ded8a628": 1790902179,
-  "news:90035bdb2d959139": 1790902179,
-  "news:ec2f9cee72227c92": 1790902179,
-  "news:c0f1ced641d3e492": 1790900567,
-  "news:50f3fd0b73110230": 1790900567,
-  "news:e93e9dff2286e6b2": 1790898690
+  "news:90035bdb2d959139": 1790902179
  },
  "stories": {
-  "삼성생명, 삼성자산운용 사모펀드에 5992억 투자 추진": 1797889450,
-  "24일 서울 여의도공원에서 열린 '서울 플러스 10K'에서 왕서윤 선수(왼쪽)와 박찬혁 한화생명 PLUS 부문 미디어&마케팅실장이 후원금 전달 기념촬영을 하고 있다.(사진=한화금융)": 1797889450,
-  "[올해의 CEO] 이경근 한화생명 사장, 신계약 CSM 지속 성장": 1797889450,
   "한화생명·현대해상, 올해 결산배당 재개 가능성 ‘솔솔’": 1797908087,
   "[2026 행동주의 분석] 삼성생명 지분 팔라는 요구에…이마트의 영구채 해법": 1797908087,
   "삼성생명, '위워크타워' 평당 4,400만원에 인수 완료 .. ‘남경센타’는 다음달 26일 입찰 - SPI": 1797908087,
@@ -3113,180 +3110,12 @@
   "개인정보로 테스트하고 사본으로 계좌 트고…한화생명·하나은행 무더기 제재": 1798127801,
   "조대규 교보생명 대표, 포용금융 캠페인 참여…취약계층 지원 강화": 1798127801,
   "교보생명, 불법사금융 예방·포용금융 확산 나서…조대규 대표 캠페인 참여": 1798127801,
-  "코스피 '봄 배당' 대세 굳어졌다...삼성생명·증권도 올해 첫 합류": 1798146817
+  "코스피 '봄 배당' 대세 굳어졌다...삼성생명·증권도 올해 첫 합류": 1798146817,
+  "교보생명, 포용금융 앞장…금융권 연말 나눔 행보 이어져": 1798162079,
+  "삼성생명, 간편심사보험 부당인수 등…과징금·과태료 25억8520만 원": 1798162079,
+  "크리스마스의 기적 일어날까⋯신한은행, 삼성생명전 11연패 탈출 도전": 1798162079
  },
- "news_queue": [
-  {
-   "id": "news:e3d3c0171299beb8",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "조대규 교보생명 사장, 취약계층 보호·포용금융 가치 확산에 ‘한뜻’",
-   "source": "한국보험신문",
-   "date": "Thu, 24 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pZHBTZ0xSRnp3dy1JWmE4SXNXTDNUcm01WEJ0LURNRkRBSUJQN1RSaGhoekdXMlR6WURxRVlTbF81Q002M1ZUUkNTcjF2QXBsV19QTjVhUEZOOE1uaG4zQmVxVVlPUlM1SDY00gFvQVVfeXFMT09hN2dHS1E1bE1kd04xWW5uVG5abFdFRE00T3hveGlySnlwaGsyaUh6UmFvYW5PWEhkbF9UOS1jNkdYUGw4RGJLWWRCOWZBTVJzOE9QSFF5dmljLTJQWm1wLUtGeFU2T2RwU3hLbE0w?oc=5",
-   "sort_key": "Thu, 24 Dec 2026 00:57:59 GMT"
-  },
-  {
-   "id": "news:563c78f47c6b87d0",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "[CEO 직썰] 조대규 교보생명 대표 “누구나 역경 극복하고 안정적인 삶 이어가도록 돕겠다”",
-   "source": "직썰",
-   "date": "Thu, 24 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KVUt3WE1NdlEzYmk4V0FZMXRKbENURndNRmZjSVhSdkFvVDFsWlNSOGFNQnRpX3R5Unl0TkZ5bFVVRURsM1FUcGZuakpLUkFUd2QxbEViaEVOd3g1M3FYU2dCaHJac04z0gFsQVVfeXFMT1c5OGRwSGU5UkhGQ1VYcUVYR3V3aUExVjJFUGxac0xXXzZ2RGUtMzlFS3luaEhSdjhTdWRZZ1R2ZGs0Q2JOcmpvTE1FUzFQZHREb2Fta0pINWlLcERqVF9rVWdFalJ4T2t4clBu?oc=5",
-   "sort_key": "Thu, 24 Dec 2026 01:53:32 GMT"
-  },
-  {
-   "id": "news:41e8f7bc85b6faec",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "“2시간 교육자료 13분 만에 뚝딱”… 한화생명, 직원 62.8%가 AI 에이전트 빚어냈다",
-   "source": "스마트경제",
-   "date": "Thu, 24 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xYnFTT2xzeXdjN2JmaFFZYjhJbmF1dE5kWHdnQmZBb2ZHdHBGa1ZnVEEyekVNbEZyNEhFMEpXYTJUZm84WWJvbzVJS3l4NXJMLUFidHgwbWpzS0pOc29nRW5ZeHhQSlZvbG9nbFJ2VHY?oc=5",
-   "sort_key": "Thu, 24 Dec 2026 01:53:41 GMT"
-  },
-  {
-   "id": "news:936ea7b712e10052",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "임직원 60%가 AI 활용하는 한화생명",
-   "source": "중소기업신문",
-   "date": "Thu, 24 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42X01rcGktRUZnOEMtWHZYYTBpMkc2bkdWdUxSNl9LWVFuZDJoUVlVNk51aGRmV1dESkVjLWdHVEFfNHdWVHlTY2Q3YWtmem9WOVYyYjU2dWZINGNDcDctcEd4YWhESmdZRlBPdVRn?oc=5",
-   "sort_key": "Thu, 24 Dec 2026 02:01:36 GMT"
-  },
-  {
-   "id": "news:8f2b5569c7b2a10b",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "한화생명, 임직원이 만든 AI 에이전트 3400개 돌파…업무혁신 속도",
-   "source": "전자신문",
-   "date": "Thu, 24 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBzZUdLYzRFTDRQTUk5Z2JZNXZoZ1VyN1RPV3B3cWc1Ynk0dUhkWGZ6dFFKZ015NEtWa0RHYWQ2WGVJTTZNVUU0dU5KSi0?oc=5",
-   "sort_key": "Thu, 24 Dec 2026 03:02:14 GMT"
-  },
-  {
-   "id": "news:f35c94bfcdd2bd8a",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "한화생명, AI로 업무 효율 높인다…임직원 활용률 85%",
-   "source": "KPI뉴스",
-   "date": "Thu, 24 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xSTVaNkFENU85UFU1R19ibjVDeFZnSXRJRjBzZ1BRMHlLcnc4WVdpSUVpN2RSbEpIVjhUZTBLYU9wTU5XblhmYm90VmlrZ1hLMXoySDJuRdIBU0FVX3lxTE9zNUFaZ3JpbUZoM1RKRXAzcVlDX2N5aElYT2Y1REgxWG9aRFZDRi0tNHdwdTdKS0ctQVhBSkdxdFdJcTl5X1VYVFQ0SDRlSGYzZzR3?oc=5",
-   "sort_key": "Thu, 24 Dec 2026 04:07:59 GMT"
-  },
-  {
-   "id": "news:602c9fdf5e51a5b0",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "자회사가 번 돈으로 버티는 한화생명…'본체 34%' 수익 구조, 이대로 괜찮나",
-   "source": "보험저널",
-   "date": "Thu, 24 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBQNkF5enh1dE5XV3p4ZlowTV80TnZJRVIzZGFoQ05NbkEzSHlFUUhzYWFPZE5XN2RYdDdJUTFUUTNUNFM1Z09SakwwTHN1RVQxMDBlX1c4WW1rUHU5aUhLNjkyTHpvbWlyTUlxWGNlZw?oc=5",
-   "sort_key": "Thu, 24 Dec 2026 05:51:00 GMT"
-  },
-  {
-   "id": "news:c044acf833908df5",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "시장에서 주주들이 불만의 목소리를 높히는 한화생명의 구조적인 한계",
-   "source": "보험저널",
-   "date": "Thu, 24 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wcEZyMVloT1p4eDliMFd0ZmxtX21OS2swNHVEMVp1QTVzUTVoMnh1aU1VT2J0aEw1OHRYcF80M09yUm5xZHdsM0EyN01aUWJOdTZ1VmdQclZOanFXVjdOLTBiWHQ0SDk4VVcxNkxNTQ?oc=5",
-   "sort_key": "Thu, 24 Dec 2026 06:40:00 GMT"
-  },
-  {
-   "id": "news:f2583eb1e41546aa",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "한화생명·하나은행, 금융당국 제재…개인정보 관리·실명확인 의무 위반",
-   "source": "메디컬투데이",
-   "date": "Thu, 24 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yOTFoaUhzWFNfX2NhZ3RWa0lWdjNOdW9xaS1mR2FwNTdpQmIzTnI2LVRXbUdVMTZlYlpOT3VWa3pTNlRZTTJid0FfakZaT3FzMnRIamNyNnZUMzVMNXM1LW9tSllKTXBEcmhjMA?oc=5",
-   "sort_key": "Thu, 24 Dec 2026 07:15:01 GMT"
-  },
-  {
-   "id": "news:3aa2e176d513d0d3",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "[오늘의 보험] 예금보험공사·AIA생명·교보생명",
-   "source": "파이낸셜리뷰",
-   "date": "Thu, 24 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QVFNTdk9jMWlYOVhSYXRXSnp0Z3N5S1NSMWZDOHE4a3Q3UURoNkNKWEZ3VE9mdkZyTTRoV2hyY1p3cTBCUlI4VWNqa0g1SDBLNFdnNmNDUW9hS3lDbGJsdGltSlFZRnk2eC02RmdxUjdOTHBGR1E?oc=5",
-   "sort_key": "Thu, 24 Dec 2026 07:22:52 GMT"
-  },
-  {
-   "id": "news:c0d56fced4713816",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "[보험사 풍향계] 한화생명 임직원 60%, AI 에이전트 제작 外",
-   "source": "에너지경제신문",
-   "date": "Thu, 24 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NM09SNzZ2Q2hXOUxPQmF6UVY3ZGRMdVFobkZKUDFBRGt1OURQVVYxVjNMMlRzcW85MDdmQng4ZFdzS01XLXp2NlYxRm94ZGFJcHJEeDdsanJNNUU?oc=5",
-   "sort_key": "Thu, 24 Dec 2026 07:25:15 GMT"
-  },
-  {
-   "id": "news:fe374d107640427b",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "[사회공헌] 어린이 선물부터 유기동물 보호까지…신한은행·SK인텔릭스·교보생명 등 기업들의 연말 나눔",
-   "source": "데일리팝",
-   "date": "Thu, 24 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JZ0E4RnY1T1A0SHlkZVRSM0t2bm1GM0h0d1NJelowRkpPSWdxd3F1WUhueW5wNUpEMS12RDF3Z2ZjVG9lWHh4OTFyNUVkbDUzdHRNSUNIbnFGaktJMm5MMkp6ZUhwdTgw?oc=5",
-   "sort_key": "Thu, 24 Dec 2026 07:27:00 GMT"
-  },
-  {
-   "id": "news:01edbb0a5fb1cdad",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "[보험 NOW] AIA생명·한화생명",
-   "source": "위키리크스한국",
-   "date": "Thu, 24 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpZ1l2REF2VHFOb2FzdVoyZWR0cGdidlJ2MExtTVRHSGVqOWNubEdibWhLNkJ1dzhvYnJBYWh3YmdFbFAtZGdJS1FJYXR6QjRYUkYyZnRhUi1NTFhYcnJTV0RzMnRzN0hWYUNma016d0I?oc=5",
-   "sort_key": "Thu, 24 Dec 2026 08:06:23 GMT"
-  },
-  {
-   "id": "news:6c100262a47cfcba",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "개인정보로 테스트하고 사본으로 계좌 트고…한화생명·하나은행 무더기 제재",
-   "source": "미디어이슈",
-   "date": "Thu, 24 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1YT1AwMTBqYVIyWlh6R3Z4cVlYb1ZYZldKbm80UUwwMmFjMURxY1drcUdTRlRQUy1hcTczT0lHUTgwWWM1S3I0OQ?oc=5",
-   "sort_key": "Thu, 24 Dec 2026 08:58:00 GMT"
-  },
-  {
-   "id": "news:ab1a551968da1ee4",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "조대규 교보생명 대표, 포용금융 캠페인 참여…취약계층 지원 강화",
-   "source": "데일리한국",
-   "date": "Thu, 24 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wT1ZCeTEyWHpQby1VWHY3U2NqaGZmb0x0QnpfMTNuT2pLbElYN2kwVmZnbEFtczRscWo0REpMcnlJS0tOd3BFRmJQa2d5MGkxNmRpM2RuM2QzUWZRSjU5cUlxRWR6MzRmNmZ2bnZzTdIBc0FVX3lxTE1IRkZXSE02dmxhQnZFRGIxTlRFeExxY1ZtTVVVLXdkWVQ4d3Zmd3dhYkRzd20xSHZkVzRqcnF0TnQ0VmZCeTRyNjJacWlzSFVBaUxEUGk5OXRsSHZYdHBrOFBVSnJfNnJxZnE2NEJkVG9jNEk?oc=5",
-   "sort_key": "Thu, 24 Dec 2026 09:17:21 GMT"
-  },
-  {
-   "id": "news:f703e1b47bc79878",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "교보생명, 불법사금융 예방·포용금융 확산 나서…조대규 대표 캠페인 참여",
-   "source": "시사캐스트",
-   "date": "Thu, 24 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wbjJYaWs4R3M3Q1BWYU56MXJEdjlpeS1HQWJSRWJDRnVFM1NTSEtiY0lHSmNJMnc0Mmh3blV1SGVQMllwWFRyZnpVZ3V6Vi1SNl9hSWNfUUQzT0twUkFNd1g0a2Myb1Nz?oc=5",
-   "sort_key": "Thu, 24 Dec 2026 09:59:26 GMT"
-  },
-  {
-   "id": "news:7e29245fd64d0091",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "코스피 '봄 배당' 대세 굳어졌다...삼성생명·증권도 올해 첫 합류",
-   "source": "우먼타임스",
-   "date": "Thu, 24 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MTlUxa1Q4NjhFWHpTQXY3UExFcjUwd1NTYUg4Wl96ek8tR045Q3d1cV92MmJxYzdpODVCRC04akhoN2JWaUIyNjduUm5FRjJJZXhUSGVIQmJhNV93dkRXQmF2T0V0T1UyZnRGWFNZQ0I?oc=5",
-   "sort_key": "Thu, 24 Dec 2026 11:31:48 GMT"
-  }
- ],
+ "news_queue": [],
  "initialized": true,
- "last_digest": "2026-12-24"
+ "last_digest": "2026-12-25"
 }
