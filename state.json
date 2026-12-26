@@ -1,5 +1,6 @@
 {
  "seen": {
+  "news:3def7facdbee1908": 1798311473,
   "news:113364faab98e04b": 1798294637,
   "news:865a54b578807486": 1798294637,
   "news:9e1a00d9e9e5509b": 1798269210,
@@ -2998,8 +2999,7 @@
   "news:a380e05ea82ace48": 1790918727,
   "news:df51f42589778999": 1790918727,
   "news:fde923758db3913b": 1790918727,
-  "news:981b22c770d35a46": 1790917292,
-  "news:144d7ec2e0abb20d": 1790917292
+  "news:981b22c770d35a46": 1790917292
  },
  "stories": {
   "한화생명, 국 장병 금융역량 강화 나서…KFN TV·삼프로TV서 동시 공개": 1798061959,
@@ -3068,7 +3068,8 @@
   "생명보험주 종목별 온도차…한화생명 3%대 상승, 미래에셋생명 9%대 하락": 1798246905,
   "[BK 리뷰] ‘신한은행에 또 이겼다’ 삼성생명, 신한은행 상대로 12연승 질주 성공!": 1798269210,
   "삼성생명·현대해상, 보험업법 위반으로 금융당국 제재": 1798294637,
-  "삼성생명 70-66 승리…신한은행 상대 정규리그 12연승": 1798294637
+  "삼성생명 70-66 승리…신한은행 상대 정규리그 12연승": 1798294637,
+  "박진영 신한은행 11득점·7리바운드…팀은 삼성생명에 패배": 1798311473
  },
  "news_queue": [
   {
@@ -3100,6 +3101,16 @@
    "date": "Sat, 26 Dec 2026",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9KQVFwYVcydlBBRldyVEtqQTFwelc4TDhSa1NJajQ2NnhJaTNsTm0yNlJnUjhkWHdfUXhBQjhUeU5EZzg2Ym9NY3lKQQ?oc=5",
    "sort_key": "Sat, 26 Dec 2026 09:37:28 GMT"
+  },
+  {
+   "id": "news:3def7facdbee1908",
+   "kind": "news",
+   "company": "삼성생명",
+   "title": "박진영 신한은행 11득점·7리바운드…팀은 삼성생명에 패배",
+   "source": "재경일보",
+   "date": "Sat, 26 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBDNG5qT0J1Y2ZCSk0wYjBRUFN5S0JjWWJxVUx4V0RVdmlsWlRfSnBVMHJZSjAwZUQ1bDM5alJkLTY1ZFQ0QS1XQVRGdw?oc=5",
+   "sort_key": "Sat, 26 Dec 2026 14:04:21 GMT"
   }
  ],
  "initialized": true,
