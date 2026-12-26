@@ -1,5 +1,11 @@
 {
  "seen": {
+  "news:63be4298a38b11cf": 1798246905,
+  "news:1b60dd94b24b090a": 1798246905,
+  "news:46350d7d020c6612": 1798246905,
+  "news:3629ee97ce1d78aa": 1798246905,
+  "news:dbfe44f386dbb26a": 1798246905,
+  "news:b722b3de8194fe74": 1798246905,
   "news:aa4e01c43c00f76d": 1798232181,
   "news:852c04ed1dd993e1": 1798232181,
   "news:68870c1884d6a3dd": 1798213236,
@@ -2993,16 +2999,9 @@
   "news:abec4f660a0dea46": 1790915213,
   "news:e3ce6be83ec50648": 1790915213,
   "news:1878832664f4a0e7": 1790913703,
-  "news:6da1aab92a3868dd": 1790912880,
-  "news:ae61f9ada0835735": 1790912880,
-  "news:0a120e5f9e1fe61b": 1790912879,
-  "news:984e5e6194c227e4": 1790911598,
-  "news:0fcc1242c23fb751": 1790911598,
-  "news:23ddca9e68093803": 1790911598,
-  "news:1fb4ee9f88165948": 1790910058
+  "news:6da1aab92a3868dd": 1790912880
  },
  "stories": {
-  "보험사 배타적사용권 40건, 생보 늘고 손보 ‘뒷걸음’…삼성생명·한화손보 7건 '최다'": 1797978197,
   "[행동주의 펀드의 역습 ①] 영국계 펀드 팰리서…\"신세계 삼성생명 지분 소각해야\"": 1797994046,
   "교보생명 교보교육재단, 한국관광공사 공로 표창 수상": 1797994046,
   "[보험톡톡] 한화생명 '군 장병 금융역량' 강화·DB손보 '수출중기 기술분쟁' 지원·NH농협생명 '지역사회공헌' 5년 연속 인정·AXA손보 '보육원 아동' 크리스마스 선물": 1797994046,
@@ -3078,220 +3077,12 @@
   "시즌 네 번째 맞대결 승리…삼성생명, 공동 2위로": 1798213236,
   "직원이 직접 만든 AI 비서 - 한화생명 2시간 일이 13분, 한진 정산 88% 줄었다": 1798213236,
   "용인 삼성생명, 천적 본능 과시하며 신한은행 70-66 제압… 올 시즌 4전 전승으로 공동 2위 도약": 1798213236,
-  "‘신한은행만 만나면 펄펄’ 삼성생명, 상대 전적 4전 전승…매진된 성탄절 혈투 끝 공동 2위 도약": 1798232181
+  "‘신한은행만 만나면 펄펄’ 삼성생명, 상대 전적 4전 전승…매진된 성탄절 혈투 끝 공동 2위 도약": 1798232181,
+  "김단비·박지수 다음이 강유림? ‘평균 1.7블록’ 3&B로 거듭난 삼성생명 에이스": 1798246905,
+  "역전의 3점 그리고 끝난 징크스, 만원 관중이 함께한 삼성생명의 ‘해피 크리스마스’": 1798246905,
+  "생명보험주 종목별 온도차…한화생명 3%대 상승, 미래에셋생명 9%대 하락": 1798246905
  },
- "news_queue": [
-  {
-   "id": "news:43d1b5c1d1e64d9d",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "[보험업계기상도]한화생명 ‘맑음’…DB·한화·KB손보 ‘구름 조금’",
-   "source": "NSP통신",
-   "date": "Fri, 25 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXWXRsU3BnX05OR1BETjZkV01velVSUjlKZDBhcHNDNG9KLUplQUFOd2hHY1B6ZTQ2dWtlNnJnV09kS3prTDFQZ3pkTUFqVlV1Y0RDWjVCYlNKal9rMzFsdw?oc=5",
-   "sort_key": "Fri, 25 Dec 2026 00:35:21 GMT"
-  },
-  {
-   "id": "news:a4c0ae3ad6accb26",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "[금융 HOT 뉴스] 교보생명, 청각장애 아동에 오르골 선물…수술·재활 466명 지원",
-   "source": "비즈월드",
-   "date": "Fri, 25 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBER01NUnZOZ0FOZVF6NzN1alZtRWdXUm9aVkJScVphU0VmR2FaSFpTZGY5c2x6ZlI3bDFCeWw2dnh3MGhaVk9VWk9pdFlWbTZIaEZjUGhqVmozcXN6Tzk5V1BSRkpIaEN6ckY0?oc=5",
-   "sort_key": "Fri, 25 Dec 2026 01:48:00 GMT"
-  },
-  {
-   "id": "news:3eebe691e8a83708",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "‘718일 만의 승리 도전 vs 맞대결 12연승’…신한은행·삼성생명, 크리스마스 맞대결",
-   "source": "제민일보",
-   "date": "Fri, 25 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOb0plXzgtZHdvVWEwaEhXQU9YR25HR1VqY1JXU0tuUzRYZEFMVW1LUXN0OE1xUzE3ZFkzZmI4QkUyTE5wbXkzYjk3QnhNZ21SWjRrLVhIa3h4alNLN1JjSUQwMzJDeDQ?oc=5",
-   "sort_key": "Fri, 25 Dec 2026 04:08:02 GMT"
-  },
-  {
-   "id": "news:f39fec48f0640ef4",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "교보생명, 금융취약층 보호 강화…금융권 나눔 확산",
-   "source": "스페셜경제",
-   "date": "Fri, 25 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52S3VGb0hoemxIZGhnLUR3QnBLejFmWW8taG50SWYtWjZvR0NCZ19IRkNXTkQ5SGlPNzhmMWY1NlVMSS1OUDMwOVJUT3YwaDRIMlYzbXFfaHA5eHdtNE5SQUpDeUlHZXozZXhfRQ?oc=5",
-   "sort_key": "Fri, 25 Dec 2026 05:52:17 GMT"
-  },
-  {
-   "id": "news:68870c1884d6a3dd",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "한화생명, 직원이 만든 AI 에이전트만 3415개…일하는 방식 바꿨다",
-   "source": "AP신문",
-   "date": "Fri, 25 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJdm9RMGNDY05Yc0FCdE5MLW5Pa1VDVnViZUpidnQtSUFWZUJIQ0ZCRzlPNUk1d3FrMWVjc3JnSFUwRzVwbEJJaWVweUI1WU9JeDZDZ3E2bkw0aVVZc2V1SVNlR1ZrV1Q10gFsQVVfeXFMTXVtclRyeEhfQkxKeTFYVVVTeFVLc05sQkdqUE9XeXJzU29aQUR0Y05hN2FwckkzeVAtMGFlM3R4U0ZvR28yUW1NTjByeXBidEhvcmF3c2pOVzZTMk5VTklldU5tQ21VZG54U3U2?oc=5",
-   "sort_key": "Fri, 25 Dec 2026 01:23:55 GMT"
-  },
-  {
-   "id": "news:21c636dcfa5a6560",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "[BK 프리뷰] 계속되는 천적 관계, 삼성생명과 신한은행의 맞대결 승자는?",
-   "source": "바스켓코리아",
-   "date": "Fri, 25 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5EbmVMVmV0QTlIS2xQa1hvSTYwRk5pc0VuazhOSzFyMFJrSldhY1UwejI4ZkZUOEw2Ujc0emY0VnJqZkoybHplU3hkei1sZzJPR0JibEc5Q0VzMy13Z2M3Vm1WdEVvWXhIeXVlczB5Z0lhNlVmdXM4?oc=5",
-   "sort_key": "Fri, 25 Dec 2026 04:05:47 GMT"
-  },
-  {
-   "id": "news:9d8fce3f52c73242",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "[웜업터뷰] 삼성생명 하상윤 감독 ＂이주연 복귀, 15분 정도 뛸 것＂",
-   "source": "점프볼",
-   "date": "Fri, 25 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1TXVSaGxtcHFWdmV5Y3BuTmFQa2pfSm1EZHd2dndfZGs0S2ppWnZOZmhJc3ZrT3lSeld2bThKOGd0OExOV1BqTGZFX2tYZnYyNGN5RkJZck91VjJwajA4enZfd1p2UzlYMlpEZ0JBbTk?oc=5",
-   "sort_key": "Fri, 25 Dec 2026 05:27:24 GMT"
-  },
-  {
-   "id": "news:517267ced2fdc526",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "[포토] 삼성생명 치어리더, 메리 크리스마스!",
-   "source": "폴리뉴스 Polinews",
-   "date": "Fri, 25 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnYmVCS0FDVmw3aVVZUER5M2NiZ19yTGNJS1RkTFRXV2ZvY0NDUExTX3RIYW5LV0R2SkVNa3ZjSW1GWkl3RHBFYlBlZEp0SU5WVEFDWEc3NGZrSFRKMjQ1WWZud3Y5S1REYzRWMTJ3?oc=5",
-   "sort_key": "Fri, 25 Dec 2026 07:57:34 GMT"
-  },
-  {
-   "id": "news:b664d3f5bacb26fa",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "‘21년 만에 처음’ 크리스마스 특수 누린 삼성생명, 승리로 챙긴 최고의 성탄절",
-   "source": "점프볼",
-   "date": "Fri, 25 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ucWRmcllFS3NYSEFkVlRSSEtjS3gyTURsbGkwYTR2RENZTllfYy1CRXlaLXpoNXJTYy1PYi1nMEFZak5pRDRkcGg5Q01MQ2pFMTBSTjc4aWNWUWdXOUVEeHFSMVFkUm1nZlFiTmY2QkhWdWxJTVE?oc=5",
-   "sort_key": "Fri, 25 Dec 2026 08:51:01 GMT"
-  },
-  {
-   "id": "news:9732bf81445ba944",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "‘12연승’ 또 다시 천적 입증한 삼성생명, 신한은행 잡고 선두 경쟁 재점화",
-   "source": "루키",
-   "date": "Fri, 25 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xWVRzUkR1RDdPeWFFSzhoQlA5VUVVQUc3NzQ5ZXZuNVgzLXpweENfdXNjNjNmN1FrSlJqc1JSWXRPOFI3SHJ1NlpiV2IwN2h3R0FRVjRnLVlKTDZaM2JtMU41WFZ6WmZwd0VF?oc=5",
-   "sort_key": "Fri, 25 Dec 2026 09:03:33 GMT"
-  },
-  {
-   "id": "news:7331bfd9044a23bb",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "[포토] 삼성생명, '올시즌 신한은행에 4연승'",
-   "source": "폴리뉴스 Polinews",
-   "date": "Fri, 25 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XWkNQX1ZOSm1acFhycDJkaXNOajVtdmFPQ1dINjRqaFByNGVxSml6MHlNYkpGYUJYVHk0S0c3WTBnMTNGdnVxb3UwbmZpMnYxXzlBbU1Id2N5cGxST0JrbUQ4V0REd2ZjdjV4Z2pn?oc=5",
-   "sort_key": "Fri, 25 Dec 2026 09:14:24 GMT"
-  },
-  {
-   "id": "news:a14b584238e783b4",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "델라로사 출전 가능성 커져…신한은행 삼성생명전 동행",
-   "source": "재경일보",
-   "date": "Fri, 25 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9VZllqVnYzeEt4dWo4QUVYR1N0aEdiQVdnT3ZoZmw5a2ZIclRNM2dqOFFaM0pNMmNmalZKam1tSEpBWkJ1SDhyQTVoQQ?oc=5",
-   "sort_key": "Fri, 25 Dec 2026 09:21:42 GMT"
-  },
-  {
-   "id": "news:3aba6a7603979b4a",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "[AI상보] '성탄절 만원 관중' 삼성생명, 신한은행 70-66 제압…맞대결 12연승",
-   "source": "뉴스핌",
-   "date": "Fri, 25 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyd2lpaFBaVmg5LVZNWnFOU0Z2WmcweW85cUdhd2xmckJVaDFsdFJpYmxmQng4OUkzSGhtY0VxVkJlT1N5R1hyY2VRVDBBWUp2UWVuaEVFbnlJNXJJ?oc=5",
-   "sort_key": "Fri, 25 Dec 2026 09:40:00 GMT"
-  },
-  {
-   "id": "news:a20bc57efd25dea6",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "삼성생명 상대 12연패에 빠진 최윤아 감독 “다음 경기에서 반드시 끊겠다”",
-   "source": "www.rookie.co.kr",
-   "date": "Fri, 25 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zUVlzZ1NxTm5yUkhCNG41TFkzeDB4T3Q0b01sRU1VTVFVRDFNaUdQTDBzYnNGNWpTWURYdTNoWjZlNW52RGRkeVR5MU9HUmNoTUJqVDlTTlh2bnJ2anNlWURkcTFWX2tfUDVB?oc=5",
-   "sort_key": "Fri, 25 Dec 2026 09:42:20 GMT"
-  },
-  {
-   "id": "news:92476f2144b7f2ae",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "“부진은 영원하지 않다” 3점슛 회복세에 접어든 삼성생명 강유림의 비결은?",
-   "source": "루키",
-   "date": "Fri, 25 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOQU93QjlSX3RsSWpfQlVKb1RYYmJWMEJ5UFpLV0d6U19rbUhOZW5kdm5DRlF5dkVGQ09nem81RG9XVTkxSjltSjNnejJYVEd2OVF4WFFzcUJodGNCN3pzb0RZczlmRVQxOWVz?oc=5",
-   "sort_key": "Fri, 25 Dec 2026 10:05:54 GMT"
-  },
-  {
-   "id": "news:9fcee2cba0823f02",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "‘맞대결 전승’ 삼성생명, 신한은행 또 꺾고 공동 2위 도약",
-   "source": "데일리안",
-   "date": "Fri, 25 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPOHdHS0pTNVJHbnlfS01UZ0pPOUJOLV9rYm1ka2NfOUhSMDRuQW5WQVZKWHVueVBJblFWSXNOVlJKWTMyMWpheVJoTDctaENjUFg4akoxMjQzSVVkN1lGOHRoSFlmbzNXNUVnN2tZV3ByZ1dWcVA1OFFaVHpvdTlRb00yaEtkTTJJTFpmajJrZmxsVGFNMjN6TDY4TU5KLXc0MGhtSHhmdi1IYy1BeTlfMUNCOWV3ZkZ0SVR0Vl8tUTdyV3ZERDRzY2RnYTcwOHFHZzhpZ1QxNVk5eDFzYzdPSlkwMzJqVzhPOUJGbERnS3NOZmZMWXp4eVE5MEVHS1NUcVdNU2pFYTZKRTNxZjRFSHEyTlBxU3JkNzM0TUFJbGhjSzg?oc=5",
-   "sort_key": "Fri, 25 Dec 2026 11:00:00 GMT"
-  },
-  {
-   "id": "news:a0a9c7ee54fe7ea7",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "[스포츠 영상] 김아름 '알토란 3점포'‥삼성생명, 신한은행 상대 12연승!",
-   "source": "MBC 뉴스",
-   "date": "Fri, 25 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5QMXg4THpzZzJfcldqVF9kY3M3aUV3RVJoMjBDQjZZaHVqa3VDTmo2YkpHVXJnQmh5MW9kdkNtQ3RyVVlXTTN3aVp0eEFSbVpwa0YxZkN5TzliMllxRXU2b19BamNibGRKNzFWTzIySlFZUC00LXh6OFZB0gF6QVVfeXFMTUhmRzlGeGREQXFlUnJZbjN0R25HS2hDc3BuRzVVUXFfcDJFUzBWVGhRdWpRbmhzeXpLQ3h5RGsyWTZFU05ZSTJzY3M0dUsxTTg4Uk9VY05jT2ZPdUhLVFZCM2xQb1hLRFdBX3NVY3l3X2ZuOFR6TExfeGc?oc=5",
-   "sort_key": "Fri, 25 Dec 2026 11:41:17 GMT"
-  },
-  {
-   "id": "news:82e3b5aa91dbe5fd",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "시즌 네 번째 맞대결 승리…삼성생명, 공동 2위로",
-   "source": "SBS 뉴스",
-   "date": "Fri, 25 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb2EzSzR1NVlvaFRyc1dlb0Vqenp3RENYcHMxLWcwUC1jcldaT05sdzhNYTlBVXJtcjRJSWRiRjZKNFdsZFdxd1ZyZDdhc01sbDRBYlh3TDUyamFEWkF3N1hUUi1rX2JCQklfZzVJWF9NcDNtc2pnOWJwSUl3Q1FfN0VHQWpLUzVBUGluSzQ3a9IBZkFVX3lxTFBtaFVXeGdhM29zMEZFSjRQRWF4UWc4ODBsWXg0Q2N6MklNNkpHRm82eGJrVmpXSG5QZ1RRSzBTWERibnZyVUR3RG45NFIxZnZ3QzBEV0liVUhFTTlJbUJMV1VLYV9nZw?oc=5",
-   "sort_key": "Fri, 25 Dec 2026 12:47:14 GMT"
-  },
-  {
-   "id": "news:2da21fd9591b2018",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "직원이 직접 만든 AI 비서 - 한화생명 2시간 일이 13분, 한진 정산 88% 줄었다",
-   "source": "뉴스N연합",
-   "date": "Fri, 25 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Ram05RG50VUJMaEhjRVJiXzB6UDg2c0YtbmJwYTF3d0FFOEpKck16b0Q3Sk43OWNoV1Jkcno3T3phOUJyc1RXRkVB?oc=5",
-   "sort_key": "Fri, 25 Dec 2026 12:56:15 GMT"
-  },
-  {
-   "id": "news:d154b973eca8814d",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "용인 삼성생명, 천적 본능 과시하며 신한은행 70-66 제압… 올 시즌 4전 전승으로 공동 2위 도약",
-   "source": "데일리스포츠한국",
-   "date": "Fri, 25 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1oWFhndEFEcDhZRjk5a3dQMDlsdTVfamJJM01PZV9HUFFmS3BIdTZ4eG9rQlJ4WkEwSmZKQ3hKbEtUZy1WdnhKVjRFelQ2V1F5UzlYX21PbU5PUmg1UUdQdmlrLXdwWndqb1FTQTVoZm96eXpqMC1hN0tXY9IBf0FVX3lxTFB4QTNROXlGRWlwSzRiRkpCZFE2dXF3b0VyRkltU3Q5RHBEcHJyNmsydUw3VmcwdG55TnlpR3B5UVhGRHdXZ3ZYTHBSbG9EM2l5ejFyMWhvd01GaTdQZHZiREpEeXNicENvZ3BBSmtOY2IzQTZfc0VfX0dpY3Q1Rzg?oc=5",
-   "sort_key": "Fri, 25 Dec 2026 13:11:16 GMT"
-  },
-  {
-   "id": "news:852c04ed1dd993e1",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "‘신한은행만 만나면 펄펄’ 삼성생명, 상대 전적 4전 전승…매진된 성탄절 혈투 끝 공동 2위 도약",
-   "source": "파이트타임즈",
-   "date": "Fri, 25 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WRGxmTUhyTnRzeW8yTm0yTUk1Sk4zaWxOU3NtOEhKemRZWTJjdmRVNjV0algtOTF2WHR3QjBjY2hBQ3hDZ01maTBSNFZxY1kxVDVwTEVNSHZBV3ROdjFkNmJjcVZNdw?oc=5",
-   "sort_key": "Fri, 25 Dec 2026 20:01:19 GMT"
-  }
- ],
+ "news_queue": [],
  "initialized": true,
- "last_digest": "2026-12-25"
+ "last_digest": "2026-12-26"
 }
