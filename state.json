@@ -1,5 +1,8 @@
 {
  "seen": {
+  "news:64ba787221eec8e2": 1798386260,
+  "news:519df68ae1babbde": 1798386260,
+  "news:ac64736963366b45": 1798386260,
   "news:f398a0676eefc858": 1798360869,
   "news:bf9a9fed14df6546": 1798360869,
   "news:c13bd095be01fc2a": 1798336798,
@@ -2996,10 +2999,7 @@
   "news:d5d075d286ee0281": 1790924209,
   "news:51a6f5110d39dd26": 1790922671,
   "news:0d1aa18d69767167": 1790920823,
-  "news:9403a6e07a88ce60": 1790920823,
-  "news:6fbfd1a86ee34f57": 1790919931,
-  "news:b5ba051c1e9d8723": 1790919931,
-  "news:d1d37c8b65121a94": 1790918727
+  "news:9403a6e07a88ce60": 1790920823
  },
  "stories": {
   "개인정보로 테스트하고 사본으로 계좌 트고…한화생명·하나은행 무더기 제재": 1798127801,
@@ -3041,7 +3041,10 @@
   "홍원학 삼성생명 대표, AI로 영업 전 과정 혁신…고객 맞춤형 상담 강화 [보험사 AI 영업 혁신]": 1798324932,
   "2시간 업무가 13분으로…한화생명, AI 에이전트 3415개 가동": 1798336798,
   "'혼복 세계 1위' 임종훈X신유빈, 종합탁구선수권 가볍게 준결승행 \"2연패 도전\"...한국거래소 김가온X삼성생명 최예서 신예 반란[종합탁구선수권]": 1798360869,
-  "보험료 더 받고 보험금 안 준 삼성생명…25억원 제재": 1798360869
+  "보험료 더 받고 보험금 안 준 삼성생명…25억원 제재": 1798360869,
+  "한화생명이 투자한 노부은행, 업비트 인도네시아 입금 채널로 합류": 1798386260,
+  "삼성생명금융서비스, ‘금융 커리어 스쿨’ 2기 교육": 1798386260,
+  "한화생명금융서비스, 고객관리 플랫폼 기능활용 이벤트": 1798386260
  },
  "news_queue": [
   {
@@ -3063,6 +3066,36 @@
    "date": "Sun, 27 Dec 2026",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ibkxfRFJLdy1SZjVJbS1TUF9LMkZKUVQ5Y1lxeXZJa1RRZXpWTmRHemxCd0RlQ0ZodEM2cEU0eTNvN3ZPM0NhU3hROEw4VXlEdkZCQnA4anJRcnY4NldTaWVqY1Y?oc=5",
    "sort_key": "Sun, 27 Dec 2026 06:08:59 GMT"
+  },
+  {
+   "id": "news:64ba787221eec8e2",
+   "kind": "news",
+   "company": "한화생명",
+   "title": "한화생명이 투자한 노부은행, 업비트 인도네시아 입금 채널로 합류",
+   "source": "Traders Union",
+   "date": "Sun, 27 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPemVFWlpVendHYTgxWXFCOHJaM0FVNXV0QUtvOWV1SER6RDFya294RHRzNldEa1oxRVhwYWU1WUgweHptRUJkRHFuRWtvUGhRVjdySTRKUzduZE8zRnNqcVpxNlMwV3dCbmE4UWJrWlBTd0FFdkZDcGs0WHBwLWIwdlZjdUZ0LTU1dkdnWk41cVNqS2pDanU4SHVXaXpyamMwNFhLRnhRa2RkNU9I?oc=5",
+   "sort_key": "Sun, 27 Dec 2026 08:48:28 GMT"
+  },
+  {
+   "id": "news:519df68ae1babbde",
+   "kind": "news",
+   "company": "삼성생명",
+   "title": "삼성생명금융서비스, ‘금융 커리어 스쿨’ 2기 교육",
+   "source": "보험신보",
+   "date": "Sun, 27 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GXzFxNll4bDJDS2hkWEFseFRlbjJzTF9OVFFObkpsLUE1NFROTm1wb3RlVGY0eEpOV20xMkhYZkdqUnJtQzlZNWx6UTVETGc5WGF3R0Y5aURSOGNneUpJTjBpZHpHSi1YRDVB?oc=5",
+   "sort_key": "Sun, 27 Dec 2026 15:00:00 GMT"
+  },
+  {
+   "id": "news:ac64736963366b45",
+   "kind": "news",
+   "company": "한화생명",
+   "title": "한화생명금융서비스, 고객관리 플랫폼 기능활용 이벤트",
+   "source": "보험신보",
+   "date": "Sun, 27 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsUHNDYXQ1Z29jQVFaaUx2MHVsa0VHemJjZ29ob0prRW5tZEF1UTkzV3ZoU010VUhCcVhTSjBYY1VBclUzNU9XZmZISVVXa2lYYnBkcENPbmVZemJYaXA3Vm9GbVFxaGtxOE9z?oc=5",
+   "sort_key": "Sun, 27 Dec 2026 15:00:00 GMT"
   }
  ],
  "initialized": true,
