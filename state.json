@@ -1,5 +1,6 @@
 {
  "seen": {
+  "news:c13bd095be01fc2a": 1798336798,
   "news:8afad6477a25a1b7": 1798324932,
   "news:fae2e708fb5f8490": 1798324932,
   "news:3def7facdbee1908": 1798311473,
@@ -2998,28 +2999,9 @@
   "news:b5ba051c1e9d8723": 1790919931,
   "news:d1d37c8b65121a94": 1790918727,
   "news:86c6d08ced28f1a3": 1790918727,
-  "news:a380e05ea82ace48": 1790918727,
-  "news:df51f42589778999": 1790918727
+  "news:a380e05ea82ace48": 1790918727
  },
  "stories": {
-  "하나증권 \"한화생명 한화손보 현대해상, 해약환급금준비금 제도 개선 따른 배당 기대감 유효\"": 1798077419,
-  "[CEO 직썰] 이경근 한화생명 대표 “직원들의 창의적인 아이디어, 더 나은 고객 서비스로 연결하겠다”": 1798077419,
-  "한화생명, 임직원 주도 AI 혁신…보험 업무 전반으로 확대": 1798077419,
-  "한화생명, 임직원 62.8% AI 에이전트 제작…2시간 업무 13분으로 단축": 1798077419,
-  "“금융 안전망이 흔들릴 때 가장 먼저 손 내민다”… 교보생명, ‘사람 살리는 금융’ 릴레이 합류": 1798077419,
-  "한화생명, 업무용 생성형 AI 도입 후 누적 활용률 85.1%...보험 업무 전반 확산": 1798077419,
-  "한화생명, ‘코파일럿 커넥트 데이’ 개최": 1798077419,
-  "한화생명, 임직원 발굴 'AI 업무혁신 사례'...현장적합성 눈길": 1798077419,
-  "한화생명, 임직원 10명 중 6명 AI 에이전트 직접 제작": 1798077419,
-  "AI 직접 만드는 한화생명 임직원…업무혁신 가속": 1798077419,
-  "조대규 교보생명 사장, '사람 살리는 금융' 캠페인 동참": 1798077419,
-  "이경근의 한화생명, AI 에이전트 3400개 구축…설계사 교육자료 제작시간 89% 단축": 1798077419,
-  "삼성생명, 27만 8000원에 거래…0.89% 하락세": 1798077419,
-  "[카드] 한화생명, 설계사 교육자료 제작 '120분→13분'": 1798077419,
-  "한화생명, AI 에이전트 3415개 개발…보험업무 효율화 속도": 1798077419,
-  "“설계사 교육자료 제작, 13분이면 ‘뚝딱’” 한화생명, AI에이전트 활용": 1798077419,
-  "[生기업TALK] 삼성생명, 14조 CSM 기반 해외사업 판 키운다": 1798077419,
-  "보험사 배당 재개 앞당겨진다…하나증권 \"현대해상·한화생명 주목\"": 1798077419,
   "조대규 교보생명 사장, 취약계층 보호·포용금융 가치 확산에 ‘한뜻’": 1798101605,
   "[CEO 직썰] 조대규 교보생명 대표 “누구나 역경 극복하고 안정적인 삶 이어가도록 돕겠다”": 1798101605,
   "“2시간 교육자료 13분 만에 뚝딱”… 한화생명, 직원 62.8%가 AI 에이전트 빚어냈다": 1798101605,
@@ -3069,70 +3051,10 @@
   "삼성생명 70-66 승리…신한은행 상대 정규리그 12연승": 1798294637,
   "박진영 신한은행 11득점·7리바운드…팀은 삼성생명에 패배": 1798311473,
   "한화생명, 설계사 교육자료 제작 시간 13분으로 단축...AI 업무혁신 공유": 1798324932,
-  "홍원학 삼성생명 대표, AI로 영업 전 과정 혁신…고객 맞춤형 상담 강화 [보험사 AI 영업 혁신]": 1798324932
+  "홍원학 삼성생명 대표, AI로 영업 전 과정 혁신…고객 맞춤형 상담 강화 [보험사 AI 영업 혁신]": 1798324932,
+  "2시간 업무가 13분으로…한화생명, AI 에이전트 3415개 가동": 1798336798
  },
- "news_queue": [
-  {
-   "id": "news:1492c576a48d94df",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "[BK 리뷰] ‘신한은행에 또 이겼다’ 삼성생명, 신한은행 상대로 12연승 질주 성공!",
-   "source": "바스켓코리아",
-   "date": "Sat, 26 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11WGtsUGNmeGtva3YzM3MyYlgtTWVUd2EzMWd3SHBkMmpsRVpQTFhVb3d0R2d5MHEwNS16NHJNOVVGLTViWUJqZTZtYmYzTzg2V18xQWY3eFJSbEx3S1FvcFM1SU95eXE1RkhrYXpPVi1WMVVES3NV?oc=5",
-   "sort_key": "Sat, 26 Dec 2026 04:36:09 GMT"
-  },
-  {
-   "id": "news:113364faab98e04b",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "삼성생명·현대해상, 보험업법 위반으로 금융당국 제재",
-   "source": "보험매일",
-   "date": "Sat, 26 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3T0I2TjBGUURXVU1wcnNLSTY2SkxGamswS2hubHRMZVlBMHFGZVJWSU4wYUpIT3gtNjF2eGdoZ0FsYVg2UFp2OEgyb1duT0dKaC1pRjlwckpMdzBTTXRBMjFmVUFtdGlz?oc=5",
-   "sort_key": "Sat, 26 Dec 2026 07:08:26 GMT"
-  },
-  {
-   "id": "news:865a54b578807486",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "삼성생명 70-66 승리…신한은행 상대 정규리그 12연승",
-   "source": "재경일보",
-   "date": "Sat, 26 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9KQVFwYVcydlBBRldyVEtqQTFwelc4TDhSa1NJajQ2NnhJaTNsTm0yNlJnUjhkWHdfUXhBQjhUeU5EZzg2Ym9NY3lKQQ?oc=5",
-   "sort_key": "Sat, 26 Dec 2026 09:37:28 GMT"
-  },
-  {
-   "id": "news:3def7facdbee1908",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "박진영 신한은행 11득점·7리바운드…팀은 삼성생명에 패배",
-   "source": "재경일보",
-   "date": "Sat, 26 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBDNG5qT0J1Y2ZCSk0wYjBRUFN5S0JjWWJxVUx4V0RVdmlsWlRfSnBVMHJZSjAwZUQ1bDM5alJkLTY1ZFQ0QS1XQVRGdw?oc=5",
-   "sort_key": "Sat, 26 Dec 2026 14:04:21 GMT"
-  },
-  {
-   "id": "news:8afad6477a25a1b7",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "한화생명, 설계사 교육자료 제작 시간 13분으로 단축...AI 업무혁신 공유",
-   "source": "아시아에이",
-   "date": "Fri, 25 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42RTZiZGZ5bE9hOFFwYUxmNmxpMU5wUDZrNHZoUDk1clFtdmVrLWM4YUpZU21NZ00zLUF3ZU9kUWRsRjFISG1lLUtIT01WOXMyc2g0VWQwMkt3ZS1qNnA2OTFCQ1ZITmVrQ0HSAW5BVV95cUxPU3lhNkpPdWdhZlVPM3o1TERsX0tUMTZCMjYxNkJRNFhnU1k0ektubnNwellTd0lSR21tbV9wOXNCMnFyZWxsd2hEZzhPTEJKc2VLZElhV3dHak9OVTdtX0VzeTljOGxuVDVqNXFvUQ?oc=5",
-   "sort_key": "Fri, 25 Dec 2026 00:00:00 GMT"
-  },
-  {
-   "id": "news:fae2e708fb5f8490",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "홍원학 삼성생명 대표, AI로 영업 전 과정 혁신…고객 맞춤형 상담 강화 [보험사 AI 영업 혁신]",
-   "source": "한국금융신문",
-   "date": "Sat, 26 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5fOHlwWFBRZW5DcFF4SlR5ZHlkYW1UckcwMG9XanZIWklQRTN1R0lNbHdjb3RXamZDTXVuWGlDUG1FWGxHU0hWOUJldEFPM0Vma2J3bGJkOENaZzJxdXlWd2JiMXdwNmlqOGZndFgzRFJtSTNHZDc1MERR?oc=5",
-   "sort_key": "Sat, 26 Dec 2026 21:00:00 GMT"
-  }
- ],
+ "news_queue": [],
  "initialized": true,
- "last_digest": "2026-12-26"
+ "last_digest": "2026-12-27"
 }
