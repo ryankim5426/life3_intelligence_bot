@@ -1,5 +1,6 @@
 {
  "seen": {
+  "news:433f41ebc0a90717": 1798416100,
   "news:64ba787221eec8e2": 1798386260,
   "news:519df68ae1babbde": 1798386260,
   "news:ac64736963366b45": 1798386260,
@@ -2998,11 +2999,9 @@
   "news:aef129eb2b60eea9": 1790925622,
   "news:d5d075d286ee0281": 1790924209,
   "news:51a6f5110d39dd26": 1790922671,
-  "news:0d1aa18d69767167": 1790920823,
-  "news:9403a6e07a88ce60": 1790920823
+  "news:0d1aa18d69767167": 1790920823
  },
  "stories": {
-  "코스피 '봄 배당' 대세 굳어졌다...삼성생명·증권도 올해 첫 합류": 1798146817,
   "교보생명, 포용금융 앞장…금융권 연말 나눔 행보 이어져": 1798162079,
   "삼성생명, 간편심사보험 부당인수 등…과징금·과태료 25억8520만 원": 1798162079,
   "크리스마스의 기적 일어날까⋯신한은행, 삼성생명전 11연패 탈출 도전": 1798162079,
@@ -3041,60 +3040,10 @@
   "보험료 더 받고 보험금 안 준 삼성생명…25억원 제재": 1798360869,
   "한화생명이 투자한 노부은행, 업비트 인도네시아 입금 채널로 합류": 1798386260,
   "삼성생명금융서비스, ‘금융 커리어 스쿨’ 2기 교육": 1798386260,
-  "한화생명금융서비스, 고객관리 플랫폼 기능활용 이벤트": 1798386260
+  "한화생명금융서비스, 고객관리 플랫폼 기능활용 이벤트": 1798386260,
+  "교보생명, SBI저축은행 품은 첫해…기업대출 규제 완화 기대": 1798416100
  },
- "news_queue": [
-  {
-   "id": "news:f398a0676eefc858",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "'혼복 세계 1위' 임종훈X신유빈, 종합탁구선수권 가볍게 준결승행 \"2연패 도전\"...한국거래소 김가온X삼성생명 최예서 신예 반란[종합탁구선수권]",
-   "source": "조선일보",
-   "date": "Sun, 27 Dec 2026",
-   "url": "https://support.google.com/websearch/answer/86640",
-   "sort_key": "Sun, 27 Dec 2026 05:13:00 GMT"
-  },
-  {
-   "id": "news:bf9a9fed14df6546",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "보험료 더 받고 보험금 안 준 삼성생명…25억원 제재",
-   "source": "포쓰저널",
-   "date": "Sun, 27 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ibkxfRFJLdy1SZjVJbS1TUF9LMkZKUVQ5Y1lxeXZJa1RRZXpWTmRHemxCd0RlQ0ZodEM2cEU0eTNvN3ZPM0NhU3hROEw4VXlEdkZCQnA4anJRcnY4NldTaWVqY1Y?oc=5",
-   "sort_key": "Sun, 27 Dec 2026 06:08:59 GMT"
-  },
-  {
-   "id": "news:64ba787221eec8e2",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "한화생명이 투자한 노부은행, 업비트 인도네시아 입금 채널로 합류",
-   "source": "Traders Union",
-   "date": "Sun, 27 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPemVFWlpVendHYTgxWXFCOHJaM0FVNXV0QUtvOWV1SER6RDFya294RHRzNldEa1oxRVhwYWU1WUgweHptRUJkRHFuRWtvUGhRVjdySTRKUzduZE8zRnNqcVpxNlMwV3dCbmE4UWJrWlBTd0FFdkZDcGs0WHBwLWIwdlZjdUZ0LTU1dkdnWk41cVNqS2pDanU4SHVXaXpyamMwNFhLRnhRa2RkNU9I?oc=5",
-   "sort_key": "Sun, 27 Dec 2026 08:48:28 GMT"
-  },
-  {
-   "id": "news:519df68ae1babbde",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "삼성생명금융서비스, ‘금융 커리어 스쿨’ 2기 교육",
-   "source": "보험신보",
-   "date": "Sun, 27 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GXzFxNll4bDJDS2hkWEFseFRlbjJzTF9OVFFObkpsLUE1NFROTm1wb3RlVGY0eEpOV20xMkhYZkdqUnJtQzlZNWx6UTVETGc5WGF3R0Y5aURSOGNneUpJTjBpZHpHSi1YRDVB?oc=5",
-   "sort_key": "Sun, 27 Dec 2026 15:00:00 GMT"
-  },
-  {
-   "id": "news:ac64736963366b45",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "한화생명금융서비스, 고객관리 플랫폼 기능활용 이벤트",
-   "source": "보험신보",
-   "date": "Sun, 27 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsUHNDYXQ1Z29jQVFaaUx2MHVsa0VHemJjZ29ob0prRW5tZEF1UTkzV3ZoU010VUhCcVhTSjBYY1VBclUzNU9XZmZISVVXa2lYYnBkcENPbmVZemJYaXA3Vm9GbVFxaGtxOE9z?oc=5",
-   "sort_key": "Sun, 27 Dec 2026 15:00:00 GMT"
-  }
- ],
+ "news_queue": [],
  "initialized": true,
- "last_digest": "2026-12-27"
+ "last_digest": "2026-12-28"
 }
