@@ -1,5 +1,8 @@
 {
  "seen": {
+  "news:497b6ba33ba768e9": 1798582933,
+  "news:d7561b5d64da5d72": 1798582933,
+  "news:1547f16c1973d747": 1798582933,
   "news:9929e597326f5ce9": 1798561810,
   "news:d50a45785f82d318": 1798561810,
   "news:89042c59eca12664": 1798561810,
@@ -2996,13 +2999,9 @@
   "news:d6d8bdd9aefcad5d": 1791278681,
   "news:7b26ce7a751b400d": 1791278681,
   "news:7361b8cf00d09dd1": 1791278681,
-  "news:ecbd8512bfa38e3d": 1791278681,
-  "news:6e200d4baa85de11": 1791278681,
-  "news:32e65c2820d88b06": 1791278681,
-  "news:8a6db7b97eee2cd7": 1791278681
+  "news:ecbd8512bfa38e3d": 1791278681
  },
  "stories": {
-  "박진영 신한은행 11득점·7리바운드…팀은 삼성생명에 패배": 1798311473,
   "한화생명, 설계사 교육자료 제작 시간 13분으로 단축...AI 업무혁신 공유": 1798324932,
   "홍원학 삼성생명 대표, AI로 영업 전 과정 혁신…고객 맞춤형 상담 강화 [보험사 AI 영업 혁신]": 1798324932,
   "2시간 업무가 13분으로…한화생명, AI 에이전트 3415개 가동": 1798336798,
@@ -3079,7 +3078,10 @@
   "[더밸류 브리핑] 오늘의 금융계 소식...교보생명·DB손해보험· 오픈에셋": 1798561810,
   "[보험 NOW] DB손보·삼성생명·삼성화재·AXA손보": 1798561810,
   "한화생명 배당 족쇄 풀려도 권혁웅은 고심 : 준비금 줄이면 세금, 배당 늘리면 자본비율 부담": 1798561810,
-  "코치로 다 이룬 뒤의 도전…한화생명 감독 '모글리' 이재하의 첫 시즌 [엑's 인터뷰]": 1798561810
+  "코치로 다 이룬 뒤의 도전…한화생명 감독 '모글리' 이재하의 첫 시즌 [엑's 인터뷰]": 1798561810,
+  "교보생명, 블록체인 활용 보험금 지급 인프라 구축 가능성 점검": 1798582933,
+  "제카 김건우, 한화생명 창단 첫 월즈 우승 목표": 1798582933,
+  "금감원 보험사 제재, 삼성생명·DB손보 6건씩 '최다'…10건 중 6건이 GA": 1798582933
  },
  "news_queue": [
   {
@@ -3301,6 +3303,36 @@
    "date": "Tue, 29 Dec 2026",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ETVE3UHNZa19oQVk2NUV3RUI2SE9BNDFxYVFZR3l1cmI0amVZM09iaFNMWUt0VUdJR0xReGpiSTY1NEtoZ2M0UzYxZ2RhcDZEZXpNMw?oc=5",
    "sort_key": "Tue, 29 Dec 2026 10:17:41 GMT"
+  },
+  {
+   "id": "news:497b6ba33ba768e9",
+   "kind": "news",
+   "company": "교보생명",
+   "title": "교보생명, 블록체인 활용 보험금 지급 인프라 구축 가능성 점검",
+   "source": "일요주간",
+   "date": "Mon, 28 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBxc1Rkek9CM2UxTVg5N3htUlJnTUZiNDdLTnJXc0xUNlhpbVhiVUVFSjhRdzRnU0RvcFlGSS1TdDJVd240UzdjaENMTlVBeVRKcDFMTGZnN3E3SnZiS1p1QVR3cjZRQ3JKM2RvcGF3QnMtMVZwaHdma9IBckFVX3lxTE81eTl6cFhTaEYyUjVaYi03Qm1LNEg3VlFVLUVEWEFxRGlya3g2VnZvUm5kZEFCQVdsekgyY3l4M3NUZE90VnJWR2tnMXVaM0g5TUFFOXJGSFVHdFFJVXU1alZxV1dHdnFkQUlOOS0wRnlodw?oc=5",
+   "sort_key": "Mon, 28 Dec 2026 09:15:57 GMT"
+  },
+  {
+   "id": "news:d7561b5d64da5d72",
+   "kind": "news",
+   "company": "한화생명",
+   "title": "제카 김건우, 한화생명 창단 첫 월즈 우승 목표",
+   "source": "데일리바이트",
+   "date": "Tue, 29 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLXdSRzZITkMtN1hMNWk5VEpESnVic0wxbVRnMDQzRXBSdEVsaXJxVUgzS1FBWmdreVYwZi1xQ0xKbl9XRGRTYjI0NEtoSHBVd2xPNXd3ZHZNWWxIVmpTWkRIRVJaNThOZHA1cF9ORVIzak84QkRUN1V1VThYQl9taWg2SnVidw?oc=5",
+   "sort_key": "Tue, 29 Dec 2026 07:58:27 GMT"
+  },
+  {
+   "id": "news:1547f16c1973d747",
+   "kind": "news",
+   "company": "삼성생명",
+   "title": "금감원 보험사 제재, 삼성생명·DB손보 6건씩 '최다'…10건 중 6건이 GA",
+   "source": "소비자가 만드는 신문",
+   "date": "Tue, 29 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBEVE9WWmhRdEVjMXBhZTU1OUhUVHdwT3ltN2ZkWXhsVVBmTnRFUjJheEtsOG5rc2ZCZkxWbTNwY0dVY1ZsZjQza2xsdjJvdExqZFFQYlp0ZHUzUTVueFdYS0wzazRSM09CWHpRdWdPYXlBUEU?oc=5",
+   "sort_key": "Tue, 29 Dec 2026 21:10:00 GMT"
   }
  ],
  "initialized": true,
