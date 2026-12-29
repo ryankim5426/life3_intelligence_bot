@@ -1,5 +1,21 @@
 {
  "seen": {
+  "news:4bda9826e939035c": 1798505861,
+  "news:aaea1221068d8e5a": 1798505861,
+  "news:d8dc3057ddc0d152": 1798505861,
+  "news:b74d9d800b3ac3f9": 1798505861,
+  "news:2405604acb4c5a41": 1798505861,
+  "news:49a721a992014138": 1798505861,
+  "news:318bfe9ddd3f8efb": 1798505861,
+  "news:1b14c688a82d5d57": 1798505861,
+  "news:659c02a40b68486e": 1798505861,
+  "news:c8d8f7fcbd44230d": 1798505861,
+  "news:d0a0a383223da25d": 1798505861,
+  "news:ab6ede98b5726062": 1798505861,
+  "news:94e134ed39b3f485": 1798505861,
+  "news:7cfcb8f3e0c3440f": 1798505857,
+  "news:89045c5b95ede6fd": 1798505857,
+  "news:4c4af708f95dd8c7": 1798505857,
   "news:4ec04edd6ff475ac": 1798477082,
   "news:713ac96ee081be10": 1798477082,
   "news:0c739715f4ccc3b5": 1798477082,
@@ -2983,26 +2999,9 @@
   "news:018aa677a6dd0a54": 1791240329,
   "news:7d4ebfa5899aa7b8": 1791216649,
   "news:5343b66138faca06": 1791216649,
-  "news:12a534e84da111fd": 1791216649,
-  "news:95b25e112d791655": 1791216649,
-  "news:50d820d0e2e1e3ec": 1791216649,
-  "news:6f3290e1e83a703f": 1791216649,
-  "news:d017236830eeea4f": 1791216649,
-  "news:d3b76e02eea43228": 1791184336,
-  "news:d7bd40865fccd321": 1791184336,
-  "news:312d937dac54a5b7": 1791184336,
-  "news:e49062ee44d5ea2d": 1791184336,
-  "news:37018bb8c1c4e675": 1791184336,
-  "news:4aff8ef6f4d19fb4": 1791184336,
-  "news:2e456a505f16cf0a": 1791162752,
-  "news:a6fc5a50a69461ac": 1791142187,
-  "news:085f504a9ec496fa": 1791112867,
-  "news:4cbdf87a81d1750c": 1791112867,
-  "news:3cf1ac8a3bd9599d": 1791092844,
-  "news:fedc2f6d7c8d9385": 1791072130
+  "news:12a534e84da111fd": 1791216649
  },
  "stories": {
-  "‘신한은행만 만나면 펄펄’ 삼성생명, 상대 전적 4전 전승…매진된 성탄절 혈투 끝 공동 2위 도약": 1798232181,
   "김단비·박지수 다음이 강유림? ‘평균 1.7블록’ 3&B로 거듭난 삼성생명 에이스": 1798246905,
   "역전의 3점 그리고 끝난 징크스, 만원 관중이 함께한 삼성생명의 ‘해피 크리스마스’": 1798246905,
   "생명보험주 종목별 온도차…한화생명 3%대 상승, 미래에셋생명 9%대 하락": 1798246905,
@@ -3051,340 +3050,22 @@
   "[현장인터뷰] 3연승 무산된 삼성생명 하상윤 감독, \"따라가다 끝났다\"": 1798477082,
   "대한항공, 3시간 45분 혈전 끝 삼성생명에 역전승…종합탁구선수권 여자단체전 2연패": 1798477082,
   "삼성생명 中企대출 절반 가량 '뚝'…생산적금융 기조 '엇박자?'": 1798477082,
-  "‘이이지마 23점·진안 22점 10R’ 하나은행, 삼성생명 79-63 제압…2연승·5위 BNK 추격": 1798477082
+  "‘이이지마 23점·진안 22점 10R’ 하나은행, 삼성생명 79-63 제압…2연승·5위 BNK 추격": 1798477082,
+  "이마트, 삼성생명 지분 담보 영구채…장부 밖 부채 부담[더시그널]": 1798505861,
+  "삼성생명 시총 74% 늘며 54.9조, 압도적 1위…미래에셋생명 63%, 롯데손보 52% ↑": 1798505861,
+  "대한항공 탁구 종합선수권 2연패…삼성생명 3-2 제압": 1798505861,
+  "하나증권 \"보험사 배당 재개 기대감, 손보사 넘어 생보사로…한화생명 주목\"": 1798505861,
+  "준비금 38.9조 준다…현대해상·한화생명 배당 재개 청신호": 1798505861,
+  "31일까지 넣어야 최대 148만원 공제…삼성생명, 연금계좌 점검 당부": 1798505861,
+  "삼성생명, 연말정산 앞두고 연금계좌 세액공제 유의사항 안내": 1798505861,
+  "삼성생명, 절세 혜택 넘어 장기 자금계획 강조..연말 연금계좌 납입 가이드": 1798505861,
+  "연금계좌 세액공제 최대 148만 5천원…삼성생명, 연말정산 D-2 점검": 1798505861,
+  "\"해준금 20% 환입 시 현대해상, 40%면 한화생명 배당 가능권\"": 1798505861,
+  "삼성생명 “연금계좌 세액공제 혜택, 31일까지 납입해야”": 1798505861,
+  "승장은 분노를, 패장은 수확을…엇갈린 하나은행·삼성생명 감독의 목소리": 1798505861,
+  "삼성생명, 연말정산 앞두고 연금계좌 '막차 절세' 수요 대비책 핵심 공개": 1798505861
  },
- "news_queue": [
-  {
-   "id": "news:38a7e1b04bcc864b",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "삼성생명, 상반기 42건 제재 이어 이번엔 25.8억 과태료에 임원 8명 장계",
-   "source": "데일리브리프",
-   "date": "Mon, 28 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80eUhZbWRkbDJMZGZKUnQ1cTJONmNlWDh1NUVaekpueURoTDlmdWtpQU51N3E1NWhFWmR1dTdMX3RybElXLU9WUFdtUXRqOUhTeUVvQUp1SVVZMm8yc3BkcThvQ01zVnQ0dTMwVmZR?oc=5",
-   "sort_key": "Mon, 28 Dec 2026 00:26:12 GMT"
-  },
-  {
-   "id": "news:bf7e4d118231c93e",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "[디깅노트] 이마트·신세계, 비상금 '삼성생명'은 여전히 필요한가",
-   "source": "블로터",
-   "date": "Mon, 28 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zUDg5b0hpYl9NMEFXb2tWcnNEV3RMc1Q5RkVoMUpaOGxFbTdRZF9zRHh2dTJsRFRIVGMzRkJEbTIzdHZDTmFKenRFNVJ4Zk1hQmY1RkxPWGVzMTFVSXJLZkp5VnFqemZ40gFsQVVfeXFMTkFjSFlwUGFqbkxYZlBLQ2VLbTdyUkJWOVhrZVBuVGM5WmM3UGtDU0F2eW1oM25FME85dmxHd0NxQU5pVVcydmc1d3R5dkQ2ZnZ4U1U2TWw2VWc4bjF3Rnk2MDNrRDhSOVY5eFU0?oc=5",
-   "sort_key": "Mon, 28 Dec 2026 00:30:00 GMT"
-  },
-  {
-   "id": "news:89a0c624c034613e",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "홍원학 삼성생명 대표, 금감원 제재 25억…간편심사보험 부당 판매",
-   "source": "CEO저널",
-   "date": "Mon, 28 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82LXhpN1RXN19oWWVQQnREN3NtVExyNWtCd3JySDktQ3RDVXdwSEVqSVY5MjN3MW1oQjFxR1R3ZFkzVUhady1pOGRTM0dLUHdEektySzI0NkwzVFYtWTYxOFZSeE1haHPSAWtBVV95cUxPQkhTZXdRNUg2RkQ0d3VFdnhRajB2bmNMcTdrcExLUFpDdHJkYzFmTmI1ZFlJT1hfckUwU3RraUJQUjY1d1hRWkc3aDVhSXZyZUJqVW9xc2ltQURyblBFaDhuNUw3WmJyWGJsVQ?oc=5",
-   "sort_key": "Mon, 28 Dec 2026 00:40:24 GMT"
-  },
-  {
-   "id": "news:c59bcf8bf7a06974",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "“스테이블코인 넘어 지급 안전망까지”… 교보생명, 보험업계 첫 전 과정 검증 마쳐",
-   "source": "스마트경제",
-   "date": "Mon, 28 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGQVVyVFBLQ3R2RXNmcEEtTzBPQzJCU2dLakl0dXpvbXA5dHFtYmZhWDFSdU5DTDJtRkFWNEVxNVBOb2gtM1BaWXY4SjNPdEFPcGlJcnZEZDNHWTFRY3VSWkZTc1l4ZFZwTTJNb2lPSEE?oc=5",
-   "sort_key": "Mon, 28 Dec 2026 01:13:39 GMT"
-  },
-  {
-   "id": "news:76b6ba859548bba1",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "교보생명, 스테이블코인 안전성·내부통제 체계까지 검증",
-   "source": "연합인포맥스",
-   "date": "Mon, 28 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00VHRBeW1OMVBrWUIzM2JZekhrc3V5d080c293RzIwTHBNWndWVHdFS0xFdDVBYjdWTzZwZVJDWHI5WG5MRzRXWUdfZnJzN3hNQ3Y2V3U3OEZ1Z1VxZ3hsTTVtTHhyTjZPcXczMFhfYnLSAXRBVV95cUxQZWxTYWJwbzVWSXZXY2xwV21ZbUZud3A1SHNrMHNSeEZEN29wRFNUcExCU1N4cDVtaUUtT2syRGd3aURyamg0YzQyWG9CWThhMGVZRF8xTHpocFBFTmhBb0NnMXFCdHlNTDd4MkZJWDFIX2Z5MQ?oc=5",
-   "sort_key": "Mon, 28 Dec 2026 01:20:58 GMT"
-  },
-  {
-   "id": "news:38e00796c97932c4",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "삼성생명, 장중 1.98% 하락세 지속",
-   "source": "재경일보",
-   "date": "Mon, 28 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yUEZUSEpyUmVpNlhsUFBIWnJqdi1nUnFJU3BrZ3J5SHh3YWprcF9vVjduNjc3eUgtZnhLTC1ISDRONWV2ZkM4MnlGMA?oc=5",
-   "sort_key": "Mon, 28 Dec 2026 01:21:32 GMT"
-  },
-  {
-   "id": "news:a8931f6fc0e241b9",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "교보생명, 스테이블코인 보험금 지급 넘어 이상거래 차단까지 검증",
-   "source": "디지털데일리",
-   "date": "Mon, 28 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vbWcyRThEYkh6M1pUanZUTnpGbGNTSFZNVGdsV3JLMVprTVFLRGgxMzlnbHd4N2t0ck93S1lEYkFnZ1BsYUczZmRMczlMc1VRejBiM3lOaTdkeVp1MFE0OUF0OEQ?oc=5",
-   "sort_key": "Mon, 28 Dec 2026 01:51:30 GMT"
-  },
-  {
-   "id": "news:5ca91329d382d188",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "[금융-라운지] KB국민은행 / 하나금융그룹 / 교보생명 / Sh수협은행",
-   "source": "비즈니스리포트",
-   "date": "Mon, 28 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WV0FOODdZMGtaTGE3TjNuMmFYalFzaDNjdlR0UDNEY1pNMmxKeExLdTFuRG11ZjA5UHRyV2l4QXNYNnZMVlMwclBVNDVWbDdKR3VCNEwzMXVUNzhGcnd5TjFfVUxmVEs0YWcyODdaMA?oc=5",
-   "sort_key": "Mon, 28 Dec 2026 02:51:33 GMT"
-  },
-  {
-   "id": "news:d971ef60858a977a",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "교보생명, '토큰화 자산 거래 내부통제 솔루션 검증' 프로젝트 완료...이상거래 사전 탐지",
-   "source": "중앙이코노미뉴스",
-   "date": "Mon, 28 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wR29PSEI4R3lpRk0wRWZaZ0dOdUZTcmctSlo3SmlIQzgxdXd5U19id3hsYWNGZUhaZ093S0phMm04M0lmUTk5SGxMNTgybnE3bjhZZnJqMzZWcDA3YmVaNzZRVG9waEhvcXpKbkI3c2FIQQ?oc=5",
-   "sort_key": "Mon, 28 Dec 2026 03:56:11 GMT"
-  },
-  {
-   "id": "news:e5b6b951f46bd1cd",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "보험업계 대표 상장사 밸류업 속도차···삼성생명, 내년 초 '주목'",
-   "source": "뉴스웨이",
-   "date": "Mon, 28 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TakhScFU0SlRkTE9EVF9VLVJHaXdST3FxVWlPZENsZzU5OXlEYmI2cENua0pmN29xT1NvUVMyZWwzSlhQZ2h4MFB5QzM3emt0eEZFa29oOGQ4WDdLUjdxd2hBSmg3Q3kyOEE?oc=5",
-   "sort_key": "Mon, 28 Dec 2026 04:44:45 GMT"
-  },
-  {
-   "id": "news:6c834129db27c60e",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "교보생명, ‘스테이블코인 활용 안전성 검증’ 완료…보험업계 최초",
-   "source": "글로벌이코노믹",
-   "date": "Mon, 28 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQjcxRWdtT2xnZGlsMElEX28xUlMtVXcyTE9ITnA0RkxGcmdYX0tqSEhHS0pMOXN3RnFWaEdzTl9tcDBLWHkyQnprYVE5U21vTzR6ZVh0UGp3dTRYTEJ4TzZXb0hNb0RMV1lwN0gzRUVlUG9hUS1SZEJyN3doM00yOV9DZVQ?oc=5",
-   "sort_key": "Mon, 28 Dec 2026 04:58:48 GMT"
-  },
-  {
-   "id": "news:de92c07edf2b1c92",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "한미반도체, 임직원에 삼성생명 암보험 전액 지원…최대 1.5억원",
-   "source": "서울경제",
-   "date": "Mon, 28 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GajVGdENzY0IzcUJZUzRua0c4QVJEbWYxZGoxVF9aR2RPQzQyVG9HYTNnVGZuNkg2NW1qdGdCVXBqUXd1b251a3BjT3FaMTNvSkHSAVNBVV95cUxObUVKM2VjN01xTnJjTld1YnF4T2hPYkRDVW9lRHNDdUp1bXQ3RnlqQ3Z6UGRkdlBBVzJUWmtLTUFwNlF2TkpDWEdhNkx6blNzUnRTNA?oc=5",
-   "sort_key": "Mon, 28 Dec 2026 05:07:42 GMT"
-  },
-  {
-   "id": "news:9e000d78066163bd",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "[BK 프리뷰] 최하위 탈출에 시동 건 하나은행, 선두를 바라보는 삼성생명",
-   "source": "바스켓코리아",
-   "date": "Mon, 28 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1HOWw4aDhPaG9Oc2FxcjAtNjJfVXpHdllXOHoxM2NPdEp4SmZuZ2hWWGN2NFZ5YUljOUVFZlh4Q09pSEljU3k3a0xlVnQ3LXhXZ004UnpIVHdyX29SbEw3N05EZ1A0dHA2NUI5NnlORlN3N0pCR2c0?oc=5",
-   "sort_key": "Mon, 28 Dec 2026 05:40:55 GMT"
-  },
-  {
-   "id": "news:d549faa34f3c53b4",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "교보생명, 스테이블코인 기반 디지털 보험금 지급 기술 고도화",
-   "source": "조세일보",
-   "date": "Mon, 28 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hN2NfcHJxWENoNnNieE5aR0h1NW9pZnlLMGhPN3ZwajFUSHpXd1B6NTV0UktQb1l0NVVfMzVYWVRhOU9BemthajJUSW5vcG5Jd29telZidm1ETkVMR2hkNGNReTczTl9jRkMwYzN2dUs0eGlX?oc=5",
-   "sort_key": "Mon, 28 Dec 2026 05:50:00 GMT"
-  },
-  {
-   "id": "news:4ec04edd6ff475ac",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "\"보험료 더 받고 보험금 덜 주고\"…삼성생명, 부당영업 무더기 적발",
-   "source": "더팩트",
-   "date": "Mon, 28 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFOUNJUTdpNG1uelBDSFRkNGRYX3g3cHhQWFVnNXg0QmQ3U0RHNHp3bTd5WXlNUHlYQlJkV0Fzc1RnRFhsS3RCV3ZvX0FtMHBOVTAtQ0s1NGp2QdIBVEFVX3lxTE1NWDNQNTJRdU1yd0xDMVhsdHNUZ2RVblQ5MFFyaGY3TTdOcDNLQkY3aGc2WFZ3MmxzVDREcWtreGM3WlZjNlEwU1NaMlNXLUFUV21QYQ?oc=5",
-   "sort_key": "Mon, 28 Dec 2026 06:42:23 GMT"
-  },
-  {
-   "id": "news:713ac96ee081be10",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "\"AI 혁신, 답은 직원에게 있었다\"...한화생명, '코파일럿 커넥트 데이' 개최",
-   "source": "소비자경제",
-   "date": "Mon, 28 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5PMmVQUVVZMXJKYUMzZFJEcmJtNHRXTC1ScmhObE1FeXhJeTVXZ25IdXhBV085UVJoLWlCN1VGdk9vNW9iNWkteWdZYmFWT1NjLWluMzZpeF9XVEo5UFM5U0Nab1VWcGw3czNZ?oc=5",
-   "sort_key": "Mon, 28 Dec 2026 06:47:05 GMT"
-  },
-  {
-   "id": "news:0c739715f4ccc3b5",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "2시간 교육자료 13분 만에 뚝딱… 한화생명 ‘AI 에이전트’의 역습",
-   "source": "저스트 이코노믹스",
-   "date": "Mon, 28 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBEMURtSGstRTdnUExZR0tyLWRUMWxyUFM1UzNMNkU3Mnh4M0Z5SkhnRkVDUlp6ZndiSHlXUTJNYmd2aUJMRFBJWWlMTnlieG1qOENadTFCQmRGYVdRVkhV?oc=5",
-   "sort_key": "Mon, 28 Dec 2026 07:02:00 GMT"
-  },
-  {
-   "id": "news:c3307d60f0c9de3c",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "[더밸류 브리핑] 오늘의 생명보험사 소식...교보생명·ABL생명",
-   "source": "더밸류뉴스",
-   "date": "Mon, 28 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OQUpmdzFrc1N1UUZ5LXV3NVJzWURmeGxta0Ixa1diRng1X2ZmWVJaeVVmM2tXV0poc05sWHlvQVNHUlRYekxnVEJFSWdVMmVha3pCdw?oc=5",
-   "sort_key": "Mon, 28 Dec 2026 08:00:04 GMT"
-  },
-  {
-   "id": "news:d41a27502bfb0bf5",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "삼성생명 보험계약 정산 오류에 25억8520만원 제재",
-   "source": "스페셜경제",
-   "date": "Mon, 28 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qZ2lHcVJybHRVMnpnbWl4WGxlOTk2TzItVmZhZmdaNm83eC1kTmVqWjNsMlZESW5lT0J6RS1scXFNc3B1UXo3Qnl1dDNCdm5FTlZNRzN0YVpDUng2UDdWcjdVaEJJeEMxZ3MwUQ?oc=5",
-   "sort_key": "Mon, 28 Dec 2026 08:12:31 GMT"
-  },
-  {
-   "id": "news:c8e83874cc84ff04",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "교보생명, 스테이블코인 지급 과정 내부통제 시험…보험업계 첫 사례",
-   "source": "시사캐스트",
-   "date": "Mon, 28 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfOGMxb1hrcXRuRUZJUC01MWxEV0xzNGszeHEtTzBQQmZrOTdqYUFLLUlsLXJIQW9wTXk1d3ptemRLaVBqeW8zSU9yV2RETm9neUhVZlpGSGhwamZyd05ob1B0RjhRblFp?oc=5",
-   "sort_key": "Mon, 28 Dec 2026 09:17:35 GMT"
-  },
-  {
-   "id": "news:18d908f606a09965",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "[웜업터뷰] “10점 차로 지고 있어도 충분히 따라간다” 삼성생명에 생긴 자신감",
-   "source": "점프볼",
-   "date": "Mon, 28 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9SQnRKSmxiMmZMbUo0R0UwbkliOS1ManpxMjNNQ1ZSNnZtV3RRdzR6QW4xV2ZmQjg2NWtMRzRuVG9wZnFEOWVvR3otdlRXOFp2c3IyN1BlMWE1NFloUS03YnVSemlLSXp5Zng2ek1xNjgyU1U0?oc=5",
-   "sort_key": "Mon, 28 Dec 2026 09:52:39 GMT"
-  },
-  {
-   "id": "news:809b9ddb0e59b586",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "풍양빌딩 조병국 대표·한화생명금융서비스 김현숙 명예이사, 해남군에 백미 100포 기탁",
-   "source": "서울뉴스통신",
-   "date": "Mon, 28 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16NkZRd2dUTngwZkZCdXZVaVRNcVNLZ2VSaWdycmxBZk1BSDNYS1Y2aXZqVTk4TTZmRzFIRVRITmlxRHQ0cUgyVzBJVnotazd0V0xaSDQ4Z2xEZDVoSEk3dU1SMWlCRzlENW1v?oc=5",
-   "sort_key": "Mon, 28 Dec 2026 11:38:00 GMT"
-  },
-  {
-   "id": "news:cff33fe0d77b45f0",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "진안-사키 쌍포 터진 하나은행, 삼성생명 꺾으며 2연승 질주",
-   "source": "루키",
-   "date": "Mon, 28 Dec 2026",
-   "url": "https://support.google.com/websearch/answer/86640",
-   "sort_key": "Mon, 28 Dec 2026 12:01:19 GMT"
-  },
-  {
-   "id": "news:e997135a0668d318",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "완전체는 다르다! 하나은행, 진안·사키 앞세워 삼성생명 제압…5위 추격",
-   "source": "점프볼",
-   "date": "Mon, 28 Dec 2026",
-   "url": "https://support.google.com/websearch/answer/86640",
-   "sort_key": "Mon, 28 Dec 2026 12:05:30 GMT"
-  },
-  {
-   "id": "news:e4b7838f044853bf",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "하나은행, 삼성생명 완파하고 탈꼴찌 눈앞…최근 5경기 4승 질주",
-   "source": "스포츠조선",
-   "date": "Mon, 28 Dec 2026",
-   "url": "https://support.google.com/websearch/answer/86640",
-   "sort_key": "Mon, 28 Dec 2026 12:11:06 GMT"
-  },
-  {
-   "id": "news:0566b5c0360c3258",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "삼성생명 하상윤 감독 \"전반에 흐름을 너무 많이 내줬다\"",
-   "source": "루키",
-   "date": "Mon, 28 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvdnI4MUlTWGJOaTdlU3VDWmpyWEM2Ri1fVmU3dC1lRWdRUmMwV1hWa01EUWhHa2QtUlFYSGFXT0p6XzNfRzU2bTBCcUxCb3M2TVUzakpDSmxCNlJmQzhCQmFvbWlfNjRPSkhN?oc=5",
-   "sort_key": "Mon, 28 Dec 2026 12:26:06 GMT"
-  },
-  {
-   "id": "news:6debabaea2f3e11c",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "'16점 차 완패' 삼성생명 하상윤 감독 \"따라가다가 끝났다\"...'45점 합작' 진안-사키에 대해서는 \"컨디션 많이 올라왔다\" [MD부천]",
-   "source": "마이데일리",
-   "date": "Mon, 28 Dec 2026",
-   "url": "https://support.google.com/websearch/answer/86640",
-   "sort_key": "Mon, 28 Dec 2026 12:29:43 GMT"
-  },
-  {
-   "id": "news:dd57536966866cc5",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "[AI상보] '사키·진안 45점 합작' 하나은행, 삼성생명에 16점 차 완승…2연승 질주",
-   "source": "뉴스핌",
-   "date": "Mon, 28 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xS2MwRThmd2hJamNnMXlValhCM05CaW1BRkIzZy1MMTBjeVZWX25HS1RTaE1nV1hWUVpDTjkyc0VzTXl6NklJRzJNc184LXFLSW5teTA4aGJxSmh0?oc=5",
-   "sort_key": "Mon, 28 Dec 2026 12:35:00 GMT"
-  },
-  {
-   "id": "news:bf3ef7bafe174c9a",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "하나은행, 삼성생명 꺾고 2연승…BNK에 0.5경기 차 추격",
-   "source": "재경일보",
-   "date": "Mon, 28 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEMXlCYXRlaERaZ2NXSnV0SUZuanBKZ29BU3F2WUlsdzZZNWtDT2FsMkVEVUhUUU93QXNBMmk0OFBWaTA2Vm0zSnJSZw?oc=5",
-   "sort_key": "Mon, 28 Dec 2026 12:39:50 GMT"
-  },
-  {
-   "id": "news:745e7050a5e6ab5f",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "[현장인터뷰] 3연승 무산된 삼성생명 하상윤 감독, \"따라가다 끝났다\"",
-   "source": "조선일보",
-   "date": "Mon, 28 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLW45TlNmTTJfUTAxVFZNZ0htQi12TTJ0NWxqNHVmWmpWelN1VWxFWlkzVUdmWDZxT3JyRk9ySXhtSVU3NHIxcnZCZlEtR3RLdVZHanlTMHoxVjBFcHUyVUQ0V1BrYnNKVWU4RjI2b3g2b1c0c1lJRlo0empsWkJIUHhibzFZdw?oc=5",
-   "sort_key": "Mon, 28 Dec 2026 13:38:00 GMT"
-  },
-  {
-   "id": "news:7dd02b5e3545a5a8",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "대한항공, 3시간 45분 혈전 끝 삼성생명에 역전승…종합탁구선수권 여자단체전 2연패",
-   "source": "일간스포츠",
-   "date": "Mon, 28 Dec 2026",
-   "url": "https://support.google.com/websearch/answer/86640",
-   "sort_key": "Mon, 28 Dec 2026 13:52:00 GMT"
-  },
-  {
-   "id": "news:e58b5b7ae708b4ae",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "삼성생명 中企대출 절반 가량 '뚝'…생산적금융 기조 '엇박자?'",
-   "source": "더팩트",
-   "date": "Mon, 28 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sejd5NVdhX09TTmFHTWwwV2lvdV9CaXIwOHVram1HYUdxbFI1Rkc1S0NHeFhmRDBkUDk3ckVTU2tlVXFxRFBpeU5RNENqYTF4MXZLMDRVVGV2Z9IBVEFVX3lxTFBvQ3VwWmtQUGp6RmVnajg3d1o3LVNueFBpSFVSMlBzS2FXYWNtSnlhSzBaZzZYdlAtTkZnQ3pYWjlVT0RxZVlxQ21pTmZDT1VCdVBwcg?oc=5",
-   "sort_key": "Mon, 28 Dec 2026 15:00:01 GMT"
-  },
-  {
-   "id": "news:fa22cddab4dc7de8",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "‘이이지마 23점·진안 22점 10R’ 하나은행, 삼성생명 79-63 제압…2연승·5위 BNK 추격",
-   "source": "제민일보",
-   "date": "Mon, 28 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wenZiMUpuenFpUjItVVhlRmtyS0JhT0tYWnlxUnhmS2xCYWxqZ1F0TXc1akZCeXhHaGt5WkhPNzNoanNlSVFISjloOUhaRkRCUmlPNlB1Y1BtaEhHV015YUt2dTdDV0k?oc=5",
-   "sort_key": "Mon, 28 Dec 2026 16:02:19 GMT"
-  }
- ],
+ "news_queue": [],
  "initialized": true,
- "last_digest": "2026-12-28"
+ "last_digest": "2026-12-29"
 }
