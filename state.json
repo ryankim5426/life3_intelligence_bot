@@ -1,5 +1,9 @@
 {
  "seen": {
+  "news:c361bc9f9fc369e3": 1798653406,
+  "news:54afa3ffe356a1cd": 1798653406,
+  "news:dd5fe4666c5df6a3": 1798653406,
+  "news:90bfd9dc62363dfa": 1798653406,
   "news:019c352bd45515df": 1798626552,
   "news:1951e91e72e7fa44": 1798626552,
   "news:66b2d59a3cb738b1": 1798626552,
@@ -2995,16 +2999,9 @@
   "news:a2f175e3d1d91ab6": 1791381303,
   "news:9805e68034e3d488": 1791381301,
   "news:d8a484755867094a": 1791381301,
-  "news:a42f2009eea6737f": 1791354725,
-  "news:a06b647e8a1d3f22": 1791354725,
-  "news:851c4e1157c49b36": 1791354725,
-  "news:7f6eba55be80efcf": 1791354725,
-  "news:4b581149ce783ad2": 1791354725
+  "news:a42f2009eea6737f": 1791354725
  },
  "stories": {
-  "한화생명이 투자한 노부은행, 업비트 인도네시아 입금 채널로 합류": 1798386260,
-  "삼성생명금융서비스, ‘금융 커리어 스쿨’ 2기 교육": 1798386260,
-  "한화생명금융서비스, 고객관리 플랫폼 기능활용 이벤트": 1798386260,
   "교보생명, SBI저축은행 품은 첫해…기업대출 규제 완화 기대": 1798416100,
   "삼성생명, 상반기 42건 제재 이어 이번엔 25.8억 과태료에 임원 8명 장계": 1798438367,
   "[디깅노트] 이마트·신세계, 비상금 '삼성생명'은 여전히 필요한가": 1798438367,
@@ -3116,7 +3113,10 @@
   "[오늘의 보험] 삼성생명·현대해상": 1798626552,
   "삼성생명보험, 사내근로복지기금에 300억원 증여": 1798626552,
   "삼성생명보험, 삼성자산운용 사모펀드 거래금액 630억원으로 변경": 1798626552,
-  "[보험 NOW] 한화손보·삼성생명·한화생명·현대해상": 1798626552
+  "[보험 NOW] 한화손보·삼성생명·한화생명·현대해상": 1798626552,
+  "\"하루 넘던 게 반나절\" 한화생명, 민원 신속처리 제도 효과": 1798653406,
+  "[더밸류 브리핑] 오늘의 생명보험사 소식...삼성생명· 한화생명": 1798653406,
+  "삼성생명, 내년 1월 3일 홈경기서 김단비 은퇴식": 1798653406
  },
  "news_queue": [
   {
@@ -3268,6 +3268,36 @@
    "date": "Wed, 30 Dec 2026",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwN3FfRjZFZHdMYkVnX1lJSEJLOGhvdWhmODQtU1dnRUdibUlHdU1oN1NWSE5iNzBqLWlHVEpYMkM4eVNjQl9MQ2hIT3RBVDZNc1l2WEt2Sl9rRXJtNFd4cFU0TnpET0dfS2NKYmpFUGw?oc=5",
    "sort_key": "Wed, 30 Dec 2026 08:56:46 GMT"
+  },
+  {
+   "id": "news:54afa3ffe356a1cd",
+   "kind": "news",
+   "company": "한화생명",
+   "title": "\"하루 넘던 게 반나절\" 한화생명, 민원 신속처리 제도 효과",
+   "source": "브레이크뉴스",
+   "date": "Wed, 30 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBZT0htMDJ4TGNzckJQSTJUZXBaTkx2NXZxZHZCTjUwN3Fkd1J4djJRNHhkdFNOb3g0Um1iRUxjMWNhQQ?oc=5",
+   "sort_key": "Wed, 30 Dec 2026 02:08:00 GMT"
+  },
+  {
+   "id": "news:dd5fe4666c5df6a3",
+   "kind": "news",
+   "company": "삼성생명 · 한화생명",
+   "title": "[더밸류 브리핑] 오늘의 생명보험사 소식...삼성생명· 한화생명",
+   "source": "더밸류뉴스",
+   "date": "Wed, 30 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92eTA1TzBtTU1vVl95RXhBcEhwRmFxMXZFQ1Z5QnFSTEotUzVDTWZFSjJzWVU1allVNmtCYlVjX1JjR2hhOWpaT3Q4MzZrVFExZGZ6QQ?oc=5",
+   "sort_key": "Wed, 30 Dec 2026 11:24:20 GMT"
+  },
+  {
+   "id": "news:90bfd9dc62363dfa",
+   "kind": "news",
+   "company": "삼성생명",
+   "title": "삼성생명, 내년 1월 3일 홈경기서 김단비 은퇴식",
+   "source": "MHN스포츠",
+   "date": "Wed, 30 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfZHdFZVlvT05WS0ZYamRuOWdQNmZkSEFWTDdBejVGU1NTVU5vWVAyRU1odE9GWTMzVHMxUlVmdXlKU04xVmRXRUZTM2phN2l2Y3c3S3NRMzZYQjRpRm1WRTFyVQ?oc=5",
+   "sort_key": "Wed, 30 Dec 2026 15:11:15 GMT"
   }
  ],
  "initialized": true,
