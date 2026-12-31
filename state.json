@@ -1,5 +1,14 @@
 {
  "seen": {
+  "news:d5069292131639ea": 1798743954,
+  "news:aac49859607dbc95": 1798743954,
+  "news:7fad5759eb46db57": 1798743954,
+  "news:8a7c60a9332f1d0f": 1798743954,
+  "news:02435851a0130f01": 1798743954,
+  "news:72d95ff3eff2de4d": 1798743954,
+  "news:ee43b5e9c9b61d7a": 1798743954,
+  "news:0e670b7d5f785006": 1798743954,
+  "news:efdc9f1c1a6bd5fe": 1798743954,
   "news:e8bb3fe668e3d5c2": 1798717565,
   "news:ef84f8611cdde18b": 1798717565,
   "news:dd6ea36bff29bd2f": 1798717565,
@@ -2990,37 +2999,9 @@
   "news:3a9243f8e82e3d13": 1791461571,
   "news:381e5acca3c5ca59": 1791461571,
   "news:6d35fcc8de526085": 1791461571,
-  "news:cef1d5b0bf79686a": 1791461571,
-  "news:da19136271f20963": 1791461571,
-  "news:26a373d890faa622": 1791461571,
-  "news:32e6e9449a5e5a32": 1791461571,
-  "news:316bf5c1a43dc24d": 1791461571,
-  "news:1db7f07ad94bcb16": 1791461567,
-  "news:a326d3b9ae6eda05": 1791461567,
-  "news:82e188feffb966b9": 1791437444,
-  "news:b2ddefb216e7732a": 1791437444,
-  "news:d12fdf81e4ca7ae6": 1791437444
+  "news:cef1d5b0bf79686a": 1791461571
  },
  "stories": {
-  "\"보험료 더 받고 보험금 덜 주고\"…삼성생명, 부당영업 무더기 적발": 1798477082,
-  "\"AI 혁신, 답은 직원에게 있었다\"...한화생명, '코파일럿 커넥트 데이' 개최": 1798477082,
-  "2시간 교육자료 13분 만에 뚝딱… 한화생명 ‘AI 에이전트’의 역습": 1798477082,
-  "[더밸류 브리핑] 오늘의 생명보험사 소식...교보생명·ABL생명": 1798477082,
-  "삼성생명 보험계약 정산 오류에 25억8520만원 제재": 1798477082,
-  "교보생명, 스테이블코인 지급 과정 내부통제 시험…보험업계 첫 사례": 1798477082,
-  "[웜업터뷰] “10점 차로 지고 있어도 충분히 따라간다” 삼성생명에 생긴 자신감": 1798477082,
-  "풍양빌딩 조병국 대표·한화생명금융서비스 김현숙 명예이사, 해남군에 백미 100포 기탁": 1798477082,
-  "진안-사키 쌍포 터진 하나은행, 삼성생명 꺾으며 2연승 질주": 1798477082,
-  "완전체는 다르다! 하나은행, 진안·사키 앞세워 삼성생명 제압…5위 추격": 1798477082,
-  "하나은행, 삼성생명 완파하고 탈꼴찌 눈앞…최근 5경기 4승 질주": 1798477082,
-  "삼성생명 하상윤 감독 \"전반에 흐름을 너무 많이 내줬다\"": 1798477082,
-  "'16점 차 완패' 삼성생명 하상윤 감독 \"따라가다가 끝났다\"...'45점 합작' 진안-사키에 대해서는 \"컨디션 많이 올라왔다\" [MD부천]": 1798477082,
-  "[AI상보] '사키·진안 45점 합작' 하나은행, 삼성생명에 16점 차 완승…2연승 질주": 1798477082,
-  "하나은행, 삼성생명 꺾고 2연승…BNK에 0.5경기 차 추격": 1798477082,
-  "[현장인터뷰] 3연승 무산된 삼성생명 하상윤 감독, \"따라가다 끝났다\"": 1798477082,
-  "대한항공, 3시간 45분 혈전 끝 삼성생명에 역전승…종합탁구선수권 여자단체전 2연패": 1798477082,
-  "삼성생명 中企대출 절반 가량 '뚝'…생산적금융 기조 '엇박자?'": 1798477082,
-  "‘이이지마 23점·진안 22점 10R’ 하나은행, 삼성생명 79-63 제압…2연승·5위 BNK 추격": 1798477082,
   "이마트, 삼성생명 지분 담보 영구채…장부 밖 부채 부담[더시그널]": 1798505861,
   "삼성생명 시총 74% 늘며 54.9조, 압도적 1위…미래에셋생명 63%, 롯데손보 52% ↑": 1798505861,
   "대한항공 탁구 종합선수권 2연패…삼성생명 3-2 제압": 1798505861,
@@ -3131,7 +3112,11 @@
   "교보생명, 관악구 겨울나기 식료품 100가구분 마련…전국 7개 권역서 봉사": 1798717565,
   "[더밸류 브리핑] 오늘의 보험사 소식...롯데손해보험· 교보생명": 1798717565,
   "교보생명, 다문화가정·독거 어르신 겨울나기 지원…전국 7개 권역서 나눔 활동": 1798717565,
-  "봉화 상운초, 삼성생명배 우수선수 초청 왕중왕전 탁구대회에서 7승 무패로 1위": 1798717565
+  "봉화 상운초, 삼성생명배 우수선수 초청 왕중왕전 탁구대회에서 7승 무패로 1위": 1798717565,
+  "스테이블코인에 진심인 교보생명, 계열사 간 시너지 낼까": 1798743954,
+  "[보험업계기상도]한화생명·DB손보 ‘맑음’…민원처리·주주환원 성과": 1798743954,
+  "이재근號 KB금융 세대교체에도 빈중일 KB캐피탈 대표 연임…애큐온캐피탈 한화생명 대주주로 [2026 캐피탈 뉴스]": 1798743954,
+  "교보생명, 다문화가정 겨울나기 지원…스테이블코인 보험금 지급 안전성 검증 / 교보교육재단 ‘우리쌤 자랑대회’ 4016건": 1798743954
  },
  "news_queue": [
   {
@@ -3223,6 +3208,46 @@
    "date": "Thu, 31 Dec 2026",
    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5ZSE1HUHhSRFZXQ3BnTTFlN3JXTm5xejlQZmE4T3ZpbmtIdVlKNGRnS3RzUkRvYlNVS1loc3NlU0ZHMkk3?oc=5",
    "sort_key": "Thu, 31 Dec 2026 09:13:00 GMT"
+  },
+  {
+   "id": "news:72d95ff3eff2de4d",
+   "kind": "news",
+   "company": "교보생명",
+   "title": "스테이블코인에 진심인 교보생명, 계열사 간 시너지 낼까",
+   "source": "시사오늘",
+   "date": "Thu, 31 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xTXpaS0lMSlNLRDJ5Y2wzdUt5SDBHS2VkSk5MRi1iRkh3eUpKNGpvNWZ3V08zWjBTajBSa1VSYTM1YVgwakR3b0E5WVJicUpwS1ZzS25wNmM5UUI3SzZ4ajN1UWpwRUlDeHBV?oc=5",
+   "sort_key": "Thu, 31 Dec 2026 05:51:19 GMT"
+  },
+  {
+   "id": "news:ee43b5e9c9b61d7a",
+   "kind": "news",
+   "company": "한화생명",
+   "title": "[보험업계기상도]한화생명·DB손보 ‘맑음’…민원처리·주주환원 성과",
+   "source": "NSP통신",
+   "date": "Thu, 31 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90M19aSkpMS09BZ2F1dTJzMHNmOW1acXNfMjhHVHFCQjJfZ3Y5Tjg4dkdFVmNVeTVlSE4xYXlqS0gyX2pUdUUtWDQ4R3hiUGo4UkhURXViQVJ0WTRDT05DYw?oc=5",
+   "sort_key": "Thu, 31 Dec 2026 07:38:46 GMT"
+  },
+  {
+   "id": "news:0e670b7d5f785006",
+   "kind": "news",
+   "company": "한화생명",
+   "title": "이재근號 KB금융 세대교체에도 빈중일 KB캐피탈 대표 연임…애큐온캐피탈 한화생명 대주주로 [2026 캐피탈 뉴스]",
+   "source": "한국금융신문",
+   "date": "Thu, 31 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vYWhkWUpBZEFJcFpRRTZ5SGpPUzJ2ODk0OFhuaDQ3WldHS1NobEl3MjhvTy0xYVFBQmF4Y25MampqcV90UnRselhNWDlaVUlFbG9VRlJWTWdwQlZiT1g4VTJQbjVyS19vM3BDelkxSDFBcVRZWFJzaGpxc2k?oc=5",
+   "sort_key": "Thu, 31 Dec 2026 14:09:18 GMT"
+  },
+  {
+   "id": "news:efdc9f1c1a6bd5fe",
+   "kind": "news",
+   "company": "교보생명",
+   "title": "교보생명, 다문화가정 겨울나기 지원…스테이블코인 보험금 지급 안전성 검증 / 교보교육재단 ‘우리쌤 자랑대회’ 4016건",
+   "source": "웹이코노미",
+   "date": "Thu, 31 Dec 2026",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE12WE53c0pfTWQzNDFjY1BONWdURl91dHFyczFEdU5ENi1KZjEwZXhpY25OVWYwUW9fdDNqYlhLQVJXb3NUVUFJWmVYSDFsb3Y2TTIwM3hWaUt6amdCRFN0bWdUbWJtTDl5cEptMlVlaHN4UQ?oc=5",
+   "sort_key": "Thu, 31 Dec 2026 14:12:35 GMT"
   }
  ],
  "initialized": true,
