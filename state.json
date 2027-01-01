@@ -1,5 +1,10 @@
 {
  "seen": {
+  "news:e587a663133ae00a": 1798763260,
+  "news:2958332bff84fb45": 1798763260,
+  "news:374ae1f18fb58ad9": 1798763260,
+  "news:5ae167b0d2e4c49b": 1798763260,
+  "news:3430fd44c196c3c6": 1798763260,
   "news:d5069292131639ea": 1798743954,
   "news:aac49859607dbc95": 1798743954,
   "news:7fad5759eb46db57": 1798743954,
@@ -2994,12 +2999,7 @@
   "news:a6ae8215c5e3071c": 1791461571,
   "news:0c33b0970922f70b": 1791461571,
   "news:05b3248519c37d61": 1791461571,
-  "news:222e016b74e41087": 1791461571,
-  "news:0a0d46127d3938dd": 1791461571,
-  "news:3a9243f8e82e3d13": 1791461571,
-  "news:381e5acca3c5ca59": 1791461571,
-  "news:6d35fcc8de526085": 1791461571,
-  "news:cef1d5b0bf79686a": 1791461571
+  "news:222e016b74e41087": 1791461571
  },
  "stories": {
   "이마트, 삼성생명 지분 담보 영구채…장부 밖 부채 부담[더시그널]": 1798505861,
@@ -3116,140 +3116,11 @@
   "스테이블코인에 진심인 교보생명, 계열사 간 시너지 낼까": 1798743954,
   "[보험업계기상도]한화생명·DB손보 ‘맑음’…민원처리·주주환원 성과": 1798743954,
   "이재근號 KB금융 세대교체에도 빈중일 KB캐피탈 대표 연임…애큐온캐피탈 한화생명 대주주로 [2026 캐피탈 뉴스]": 1798743954,
-  "교보생명, 다문화가정 겨울나기 지원…스테이블코인 보험금 지급 안전성 검증 / 교보교육재단 ‘우리쌤 자랑대회’ 4016건": 1798743954
+  "교보생명, 다문화가정 겨울나기 지원…스테이블코인 보험금 지급 안전성 검증 / 교보교육재단 ‘우리쌤 자랑대회’ 4016건": 1798743954,
+  "삼성생명, 초등 탁구 유망주 꿈의 무대…전국 왕중왕전": 1798763260,
+  "교보생명, 취약층 겨울나기 지원": 1798763260
  },
- "news_queue": [
-  {
-   "id": "news:e8bb3fe668e3d5c2",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "삼성생명 '美 보험사 투자설' 또 미확정…내년 6월 재공시",
-   "source": "데일리머니",
-   "date": "Thu, 31 Dec 2026",
-   "url": "https://support.google.com/websearch/answer/86640",
-   "sort_key": "Thu, 31 Dec 2026 03:45:33 GMT"
-  },
-  {
-   "id": "news:ef84f8611cdde18b",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "올해 생보사 배타적사용권 2배 증가…삼성생명·한화손보 업권 최다",
-   "source": "뉴시스",
-   "date": "Thu, 31 Dec 2026",
-   "url": "https://support.google.com/websearch/answer/86640",
-   "sort_key": "Thu, 31 Dec 2026 05:26:53 GMT"
-  },
-  {
-   "id": "news:dd6ea36bff29bd2f",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "삼성생명, 의료자문 생보업계 최다…보험금 일부 지급률도 업계 최고 - 경제 | 기사",
-   "source": "더팩트",
-   "date": "Thu, 31 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1SnNBTUFkWkNiQmdkdXdDS3Z3YmFpa2hId21CZG9KV2tITnZiMmF4ZUF6cVJ6UzZhVXpuRWdJY0hVSGczZ0hNWHhUWGgxNjQ0QmtnYkQyemZfdw?oc=5",
-   "sort_key": "Thu, 31 Dec 2026 05:33:57 GMT"
-  },
-  {
-   "id": "news:51faca5345ac38f8",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "[경제소식] 교보생명, 전국 7개 권역서 연말 나눔활동",
-   "source": "포쓰저널",
-   "date": "Thu, 31 Dec 2026",
-   "url": "https://support.google.com/websearch/answer/86640",
-   "sort_key": "Thu, 31 Dec 2026 05:55:32 GMT"
-  },
-  {
-   "id": "news:dd09af0821079674",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "‘세금 폭탄’ 피할 시간 벌었지만…교보생명 금융지주사 전환 선결 과제",
-   "source": "일요신문",
-   "date": "Thu, 31 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wcDNST1g5OXJ2dU1sN2lPS0FKcFp4QV92U19aaGlLcnIzMmxCNUNBbW9La0xXMkJ5dmtCQnphXzdzVGJ1MVBsZ29XSTJLalp6Vk15akhBU1NDMjJrWHZfWmRJcEswQQ?oc=5",
-   "sort_key": "Thu, 31 Dec 2026 06:19:37 GMT"
-  },
-  {
-   "id": "news:4b82a2f8be126345",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "교보생명, 관악구 겨울나기 식료품 100가구분 마련…전국 7개 권역서 봉사",
-   "source": "데일리팝",
-   "date": "Thu, 31 Dec 2026",
-   "url": "https://support.google.com/websearch/answer/86640",
-   "sort_key": "Thu, 31 Dec 2026 07:28:00 GMT"
-  },
-  {
-   "id": "news:9ae00731ccc224af",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "[더밸류 브리핑] 오늘의 보험사 소식...롯데손해보험· 교보생명",
-   "source": "더밸류뉴스",
-   "date": "Thu, 31 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91QV9oazBzazFIMVpmT21VaGRhejNVMExCYTBHRk5xbzR1Rk5IbTdCMWIxYnZmcUJNR2tYMVYtdkQ1djhKTE05UVR4RWFhRzhYVFQ4cQ?oc=5",
-   "sort_key": "Thu, 31 Dec 2026 07:47:00 GMT"
-  },
-  {
-   "id": "news:b23eb789569f9459",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "교보생명, 다문화가정·독거 어르신 겨울나기 지원…전국 7개 권역서 나눔 활동",
-   "source": "데일리한국",
-   "date": "Thu, 31 Dec 2026",
-   "url": "https://support.google.com/websearch/answer/86640",
-   "sort_key": "Thu, 31 Dec 2026 07:56:23 GMT"
-  },
-  {
-   "id": "news:d5f16804f5825d13",
-   "kind": "news",
-   "company": "삼성생명",
-   "title": "봉화 상운초, 삼성생명배 우수선수 초청 왕중왕전 탁구대회에서 7승 무패로 1위",
-   "source": "다경뉴스",
-   "date": "Thu, 31 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5ZSE1HUHhSRFZXQ3BnTTFlN3JXTm5xejlQZmE4T3ZpbmtIdVlKNGRnS3RzUkRvYlNVS1loc3NlU0ZHMkk3?oc=5",
-   "sort_key": "Thu, 31 Dec 2026 09:13:00 GMT"
-  },
-  {
-   "id": "news:72d95ff3eff2de4d",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "스테이블코인에 진심인 교보생명, 계열사 간 시너지 낼까",
-   "source": "시사오늘",
-   "date": "Thu, 31 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xTXpaS0lMSlNLRDJ5Y2wzdUt5SDBHS2VkSk5MRi1iRkh3eUpKNGpvNWZ3V08zWjBTajBSa1VSYTM1YVgwakR3b0E5WVJicUpwS1ZzS25wNmM5UUI3SzZ4ajN1UWpwRUlDeHBV?oc=5",
-   "sort_key": "Thu, 31 Dec 2026 05:51:19 GMT"
-  },
-  {
-   "id": "news:ee43b5e9c9b61d7a",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "[보험업계기상도]한화생명·DB손보 ‘맑음’…민원처리·주주환원 성과",
-   "source": "NSP통신",
-   "date": "Thu, 31 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90M19aSkpMS09BZ2F1dTJzMHNmOW1acXNfMjhHVHFCQjJfZ3Y5Tjg4dkdFVmNVeTVlSE4xYXlqS0gyX2pUdUUtWDQ4R3hiUGo4UkhURXViQVJ0WTRDT05DYw?oc=5",
-   "sort_key": "Thu, 31 Dec 2026 07:38:46 GMT"
-  },
-  {
-   "id": "news:0e670b7d5f785006",
-   "kind": "news",
-   "company": "한화생명",
-   "title": "이재근號 KB금융 세대교체에도 빈중일 KB캐피탈 대표 연임…애큐온캐피탈 한화생명 대주주로 [2026 캐피탈 뉴스]",
-   "source": "한국금융신문",
-   "date": "Thu, 31 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9vYWhkWUpBZEFJcFpRRTZ5SGpPUzJ2ODk0OFhuaDQ3WldHS1NobEl3MjhvTy0xYVFBQmF4Y25MampqcV90UnRselhNWDlaVUlFbG9VRlJWTWdwQlZiT1g4VTJQbjVyS19vM3BDelkxSDFBcVRZWFJzaGpxc2k?oc=5",
-   "sort_key": "Thu, 31 Dec 2026 14:09:18 GMT"
-  },
-  {
-   "id": "news:efdc9f1c1a6bd5fe",
-   "kind": "news",
-   "company": "교보생명",
-   "title": "교보생명, 다문화가정 겨울나기 지원…스테이블코인 보험금 지급 안전성 검증 / 교보교육재단 ‘우리쌤 자랑대회’ 4016건",
-   "source": "웹이코노미",
-   "date": "Thu, 31 Dec 2026",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE12WE53c0pfTWQzNDFjY1BONWdURl91dHFyczFEdU5ENi1KZjEwZXhpY25OVWYwUW9fdDNqYlhLQVJXb3NUVUFJWmVYSDFsb3Y2TTIwM3hWaUt6amdCRFN0bWdUbWJtTDl5cEptMlVlaHN4UQ?oc=5",
-   "sort_key": "Thu, 31 Dec 2026 14:12:35 GMT"
-  }
- ],
+ "news_queue": [],
  "initialized": true,
- "last_digest": "2026-12-31"
+ "last_digest": "2027-01-01"
 }
